@@ -1,7 +1,71 @@
 {
   "date": "2026-11-30",
-  "generatedAt": "2026-11-30T04:32:27.258720+00:00",
+  "generatedAt": "2026-11-30T08:36:38.970653+00:00",
   "items": [
+    {
+      "id": "09af840750bc71",
+      "title": "Puig to Acquire Stake in Parfums de Marly and Initio Parfums Privés",
+      "titleOriginal": "Puig to Acquire Stake in Parfums de Marly and Initio Parfums Privés",
+      "summary": "Puig to Acquire Stake in Parfums de Marly and Initio Parfums Privés",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "deals",
+      "source": "Global Cosmetics News",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-11-30T06:01:54+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSzY2bzFvV2h1NHVmS2FLU0EwRmlqV3FENVBINU4xWlhvVWVDUm9NQWhNdUVwUS12UHNMNS0wSi1wZG1KTWxBaW5XZ3B6VVlQTng1cGtOWmhSWVpXaFl5RnhEMW52QU1VNmp1U0dnU3lfUGx6U3FNR0M4THBDVmRMNWUzNVZWTnlRYnlGNXBnRUJoWjlQMlVYcFl4NllOLVc4MGFRMXBndw?oc=5",
+      "companies": [],
+      "tags": [
+        "Global Cosmetics News",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 8,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 8,
+        "actionability": 8
+      }
+    },
+    {
+      "id": "fbd0f0a27683b6",
+      "title": "K-Beauty Stocks Rally as South Korean Brands Top Amazon Bestseller Rankings",
+      "titleOriginal": "K-Beauty Stocks Rally as South Korean Brands Top Amazon Bestseller Rankings",
+      "summary": "K-Beauty Stocks Rally as South Korean Brands Top Amazon Bestseller Rankings",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "Global Cosmetics News",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-11-30T06:01:48+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTWR4dU5XQWpFQlAzWGhESTNfNU5DcTRsVjdmb3otNHJtem04SXotX212WVZJWGZSU3gwSkR2UXk4X0VOcGJHYWE2UXQxdUphWm9ETTB0bWdKRmtHSGhzZ3k4WDFGSzdsOUdXbTcxMTVodE11bWRkMFU1ZzBOcFRYLWRwdEk1cDdGM2xqR3Z0SVZLeHBxMzNkdFZudEJXOFdrLUIzVkpraTh3NzUyVWFoMjJR?oc=5",
+      "companies": [],
+      "tags": [
+        "Global Cosmetics News",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
     {
       "id": "f6434daa836237",
       "title": "一盘眼影背后的出海生意，中国彩妆卖家如何打开东南亚市场？",
@@ -163,32 +227,32 @@
       }
     },
     {
-      "id": "3c87343fd3a566",
-      "title": "“香水第一股”颖通想复制欧莱雅和科蒂的成功路",
-      "titleOriginal": "“香水第一股”颖通想复制欧莱雅和科蒂的成功路",
-      "summary": "“香水第一股”颖通想复制欧莱雅和科蒂的成功路",
+      "id": "f5aee2e7ebebd5",
+      "title": "Global fragrance makers hit with nearly $517 million EU fine for taking part in cartel",
+      "titleOriginal": "Global fragrance makers hit with nearly $517 million EU fine for taking part in cartel",
+      "summary": "Global fragrance makers hit with nearly $517 million EU fine for taking part in cartel",
       "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
       "analysis": {
         "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
         "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
       },
       "category": "brands",
-      "source": "界面新闻",
+      "source": "Reuters",
       "sourceTier": "B",
       "verification": "reported",
       "sourceCount": 1,
-      "publishedAt": "2026-11-26T18:29:00+00:00",
+      "publishedAt": "2026-11-25T15:27:44+00:00",
       "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yM05jTFpQOEUxbGdvd1cwd01ZNnlzX0l3em0tNzVLbHhQZzU0dWc5a1FFRlRJX1BQckl2XzZMWjhtZTg2U29wc3J0Nl96YkgyMk9Bbjdn?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNXdKc0Fib1ktQzJ1Umx4VE9DTjFjWHhQa3czVlJ6YVlTUVBxNG5IY2p5T3pGbVpkTDRXLV9GTWk5YXB3dHBUWTUyRVpVb1VPLTBfV1p2QUFjNnZqeFBWbE4zckpScDFnY2NtTzNQVVpadTdFcWZWMDNiM2RfVzZCZ3V1YVh3ZmhtbENaVGJvSG9yUFdZU0MySDA3LWZDNEt2U3BSY01RcExfT0lwWjdCMzlLNUZ5Mi1KdkYzaEpn?oc=5",
       "companies": [],
       "tags": [
-        "界面新闻",
+        "Reuters",
         "自动采集"
       ],
       "baseScore": 60,
       "signals": {
         "impact": 6,
-        "magnitude": 6,
+        "magnitude": 9,
         "china": 3,
         "novelty": 6,
         "actionability": 6
@@ -215,6 +279,38 @@
       "companies": [],
       "tags": [
         "聚美丽",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "3c87343fd3a566",
+      "title": "“香水第一股”颖通想复制欧莱雅和科蒂的成功路",
+      "titleOriginal": "“香水第一股”颖通想复制欧莱雅和科蒂的成功路",
+      "summary": "“香水第一股”颖通想复制欧莱雅和科蒂的成功路",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "界面新闻",
+      "sourceTier": "B",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-11-26T18:29:00+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yM05jTFpQOEUxbGdvd1cwd01ZNnlzX0l3em0tNzVLbHhQZzU0dWc5a1FFRlRJX1BQckl2XzZMWjhtZTg2U29wc3J0Nl96YkgyMk9Bbjdn?oc=5",
+      "companies": [],
+      "tags": [
+        "界面新闻",
         "自动采集"
       ],
       "baseScore": 60,
@@ -481,102 +577,6 @@
         "magnitude": 9,
         "china": 3,
         "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "e1166494cb2bb8",
-      "title": "Middle East Beauty Market: Growth, Social Commerce, and Global Expansion",
-      "titleOriginal": "Middle East Beauty Market: Growth, Social Commerce, and Global Expansion",
-      "summary": "Middle East Beauty Market: Growth, Social Commerce, and Global Expansion",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "BeautyMatter",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-26T19:26:02+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPenBSNkpzVlhmODE3YXIzNkhMeEdzTWpRbVVocXJXUDJqN05hcEpYVU5Zc3VtNnVSWDgtamZWY3VIMjM0UkNzaXIwUFJSNVV2ZnRHWXBFTjdhMEdZQmtVbFRvcERrOE9TRF84UGdOei10cUVQdG1pY2dPTVl4SzBOblBaQnliMGZoYUVZUDF4MA?oc=5",
-      "companies": [],
-      "tags": [
-        "BeautyMatter",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "c4273c63fe08ae",
-      "title": "How AI Is Transforming Hair Salons and Personalized Haircare",
-      "titleOriginal": "How AI Is Transforming Hair Salons and Personalized Haircare",
-      "summary": "How AI Is Transforming Hair Salons and Personalized Haircare",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "BeautyMatter",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-26T19:26:02+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcVdwX1pLVU1nOXBESlptV001b3lXbG9Ka3hvdDF3Wkh1Z2dGUUgwZFVHYnl0TWh1Q2JqVld6NDR5WHViSTJlSnFTejlaUUVQWlQwclcyVzZ1dkhXeHFidVN1czR2U0c4UU1IcWFlWDEwWkMzQlFyZEc1TFBUMlRNWUEySk5Id0tRVnNsRU95Z2sxNVVSbVhBaHF3?oc=5",
-      "companies": [],
-      "tags": [
-        "BeautyMatter",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "206f153b8087e0",
-      "title": "MAC Cosmetics Strengthens China Localisation Strategy with Market-Specific Product Launch",
-      "titleOriginal": "MAC Cosmetics Strengthens China Localisation Strategy with Market-Specific Product Launch",
-      "summary": "MAC Cosmetics Strengthens China Localisation Strategy with Market-Specific Product Launch",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "products",
-      "source": "Global Cosmetics News",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-26T06:00:42+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbndoenhZSmtlUEFHcTloMmFvZnFSVDV5R1JsQ3NKNWxEZEtDSGR3a0xxY2t2N1g1X29CZ2hNQWxQcmlXWDZmZDRPRjdsN3FqUnhQbS1qc3BpVGtaMGV1MlpYcnVsUVpqb3VDdTZCRVRrMnJGbERkQ01jdVV3a3lLajRfcHhuRThaZFVHbHQ3azhkLWJDMFNLaFJyUzZYcm1zdzAxUE95aFNBTDl5YmRTR2oxNDd4NGNPMTRxaVJzVllONXZx?oc=5",
-      "companies": [],
-      "tags": [
-        "Global Cosmetics News",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 10,
-        "novelty": 8,
         "actionability": 6
       }
     }
