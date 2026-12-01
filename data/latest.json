@@ -1,7 +1,135 @@
 {
-  "date": "2026-11-30",
-  "generatedAt": "2026-11-30T08:59:05.224296+00:00",
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T12:21:06.763747+00:00",
   "items": [
+    {
+      "id": "2c3f3062804719",
+      "title": "Romania’s Food Price Caps Put Pressure on Cosmetics Retail Margins and Pricing Strategies",
+      "titleOriginal": "Romania’s Food Price Caps Put Pressure on Cosmetics Retail Margins and Pricing Strategies",
+      "summary": "Romania’s Food Price Caps Put Pressure on Cosmetics Retail Margins and Pricing Strategies",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "channels",
+      "source": "Global Cosmetics News",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-01T06:04:28+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORDJFdFAyYkFyRmFDTVBzSlFLbFI2YmtteEZXcjF5VENTSDk2QWZlX2tOekstZWUteTJqeU5GZ3FVV19ENGRIRkdZX3dCWmtqSVZicmpIbVZkTklITXVCLUNjeDRCZHc3MUZOaURiOHJlb1B4eGlpczl0amdYZ1dlSTFiZTJQVEJrUURkb3hHQm5JSXFXVFJnSG9udWxLb2ZEeXpvMzhoQVV5eUhZa2ZfUE9XMWQ2WmlRcDdhQmRwTm1paVk?oc=5",
+      "companies": [],
+      "tags": [
+        "Global Cosmetics News",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 8
+      }
+    },
+    {
+      "id": "a986013318f8ec",
+      "title": "'There is still a little bit more risk aversion': How beauty M&A is shaping up for 2027",
+      "titleOriginal": "'There is still a little bit more risk aversion': How beauty M&A is shaping up for 2027",
+      "summary": "'There is still a little bit more risk aversion': How beauty M&A is shaping up for 2027",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "Glossy",
+      "sourceTier": "B",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-11-30T08:03:45+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa1VqZ25UT2t0QzhOdFd3SDh2dkI4bjByVWdBY0hDVWlYV05hdUZBMnBsYTcyRksxdTZ3cnlYUTV0cXFvWWR3bFZzSUItR3Y4ZVFtQWtOaW1ReG90TGpGeFJkNDFIX1RzbVlBMDh3WmltV29JLUttdmk1VktZZHRfUmlZN0VTVEJtNExralFwbWFJLXNYOTlsall5eUhBd0FKU2NITGZicVlrTkp5RDhBOGhLRQ?oc=5",
+      "companies": [],
+      "tags": [
+        "Glossy",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "b8f41d89e281bd",
+      "title": "Puig to Acquire Parfums de Marly and Initio in $1.3 Billion Deal",
+      "titleOriginal": "Puig to Acquire Parfums de Marly and Initio in $1.3 Billion Deal",
+      "summary": "Puig to Acquire Parfums de Marly and Initio in $1.3 Billion Deal",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "deals",
+      "source": "BeautyMatter",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-11-30T03:31:23+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ1JvaWVvajBEMllvNnJ5b2pldmc1OVdNMWNjWFBQekx3N2NBZmhZQTM4NmFCRVJnQTg2dlN2dHVyaVZPazg1aHlzZWFJM0xWMTh5YjVFcFpfQVE5ODBWTndFdEhzUmxxcXY2alVVQmxoQWswVEpuRHN5eWFhdm4wdXdoV3VhSWV1S1VIZldmZVFTQll4MC1iTDNlUTVPUQ?oc=5",
+      "companies": [],
+      "tags": [
+        "BeautyMatter",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 8,
+        "magnitude": 9,
+        "china": 3,
+        "novelty": 8,
+        "actionability": 8
+      }
+    },
+    {
+      "id": "c436ecdf07a126",
+      "title": "Prada Beauty brings 'Prada Piano' pop-up to King’s Cross following Paris success",
+      "titleOriginal": "Prada Beauty brings 'Prada Piano' pop-up to King’s Cross following Paris success",
+      "summary": "Prada Beauty brings 'Prada Piano' pop-up to King’s Cross following Paris success",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "TheIndustry.beauty",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-11-26T10:13:46+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPazNZZ1ZqcW9MSFZBNTI5OGlIcGV4bHM0ZFlDVjdqMmdwS254OHo5ekpQNnlkQ1E0bHI3M1RuMlVoTnJsdkpoQnVlOE1LRU5aR2FxeTFMQzloUExIMTkzY1kwVGxqVkNVRGlkQ1FLUzJLMEpfdDdIaTc4XzNLOEt5YzlQWEUtemtpRFNnMWpTeDllYXBFWGw2UHFhbXV1V0lRb2FDanhWank?oc=5",
+      "companies": [],
+      "tags": [
+        "TheIndustry.beauty",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
     {
       "id": "09af840750bc71",
       "title": "Puig to Acquire Stake in Parfums de Marly and Initio Parfums Privés",
@@ -447,134 +575,6 @@
       "signals": {
         "impact": 6,
         "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "7ee91987dbfbe6",
-      "title": "2026 Week 48: Beauty Brand and Product Launches",
-      "titleOriginal": "2026 Week 48: Beauty Brand and Product Launches",
-      "summary": "2026 Week 48: Beauty Brand and Product Launches",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "products",
-      "source": "BeautyMatter",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-27T09:35:56+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeEZVNWJwRV9JdlI3RWo3d0V5Y3BtMVZLV2ZuZGVtd0QtRjlVUkYxQ0hiMXBtcWZFNGlmTGZfeFlsaDZIMFhQS2R1TFlJam5ZeU9KbFJUVFhOUEZfbkZCRFc2aHNpb0V6UHFsbkdQSWE1WEh4Y01BME9BNmM5LWktdXY5YjhHRTA?oc=5",
-      "companies": [],
-      "tags": [
-        "BeautyMatter",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 8,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "b8e3176606b1a4",
-      "title": "Sephora China's Retail Strategy: C-Beauty, Curation, and Experience",
-      "titleOriginal": "Sephora China's Retail Strategy: C-Beauty, Curation, and Experience",
-      "summary": "Sephora China's Retail Strategy: C-Beauty, Curation, and Experience",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "channels",
-      "source": "BeautyMatter",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-27T09:35:56+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbk9US09lQnlPdUxnSHBNRkRQME9fZjRTZHVPV2loUzhGUDFZZDZYMmtHOF9idV92Z21CWHVNLTB5cWtYUlIyZ0xBcGk4djdIbURwcE5LbVlBa2FxcUxQbndKT0h0VXRNeTdoV0VaT3JJSEdGckZYNUxwNkg0REFJWV9oX1pqT1RDdVlIYWxHeVNickU?oc=5",
-      "companies": [],
-      "tags": [
-        "BeautyMatter",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 10,
-        "novelty": 6,
-        "actionability": 8
-      }
-    },
-    {
-      "id": "8fef0997c0d219",
-      "title": "How Beauty Founders Use Personal Style to Build Brand Identity",
-      "titleOriginal": "How Beauty Founders Use Personal Style to Build Brand Identity",
-      "summary": "How Beauty Founders Use Personal Style to Build Brand Identity",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "BeautyMatter",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-27T09:35:56+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVC1sQmJjekVwOVlNVlVxeDkzcnQ5U2hhb20wNkhjWnNwcFoxMzNIVkhRTkZZbk9OaDJ2U1FnbjdGa1Rabm15T2c1U0V0ZWpROWx2Vlc1OXhOZ0I0MVJGME9TT3JuRnRHaFBpblNXVEVINFBxQ1JWeE90dVlQVldHNVhVeE50NjlNdEViVA?oc=5",
-      "companies": [],
-      "tags": [
-        "BeautyMatter",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "dd039102e37147",
-      "title": "European Commission Fines Firmenich, Givaudan and IFF €471.9 Million Over Fragrance Cartel",
-      "titleOriginal": "European Commission Fines Firmenich, Givaudan and IFF €471.9 Million Over Fragrance Cartel",
-      "summary": "European Commission Fines Firmenich, Givaudan and IFF €471.9 Million Over Fragrance Cartel",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "Global Cosmetics News",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-27T06:00:40+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcDdXQnk2anBUTUJXWDZjaHZ3MVFsOVpUd3FudEgwelFiclZsTFhpS2xIX001TGptdWh1X3I2MUxJV3dBRXMydlRzRXowRHNvcHBTbmhCdzhjam1ZbWo3REtVUWEzZkVNTGRuX2dOcTJKRktqRm5oNjhybjFZNUtrZlhqaVd6bk9mSzRhNTJtSXA1a3RoUlgwcWh2QVFzOG5LeFFDOEtiTWhVOEQweHpJTjhoTGcxcjd4eDZCRWVTbzlLTnpm?oc=5",
-      "companies": [],
-      "tags": [
-        "Global Cosmetics News",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 9,
         "china": 3,
         "novelty": 6,
         "actionability": 6
