@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generatedAt": "2026-12-02T21:40:40.306105+00:00",
+  "generatedAt": "2026-12-02T22:01:59.055059+00:00",
   "items": [
     {
       "id": "f8d77f3f25c8dc",
@@ -264,6 +264,38 @@
       }
     },
     {
+      "id": "c47474c62293c9",
+      "title": "又一款原料被禁！超100家化妆品企业或受限",
+      "titleOriginal": "又一款原料被禁！超100家化妆品企业或受限",
+      "summary": "又一款原料被禁！超100家化妆品企业或受限",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "supply-chain",
+      "source": "聚美丽",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-01T13:40:38+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5MEcwVkRHWFRNRk1mWmllOTFPOF9vbXlhNUQ3Y3RvckVDMmlzZGdyaldwU0Y5WW5CSnJSN1o3UGtkSnA1Z200ZjNOM0w1TW1tTnJTRg?oc=5",
+      "companies": [],
+      "tags": [
+        "聚美丽",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 8
+      }
+    },
+    {
       "id": "20d205582639d1",
       "title": "Amorepacific to Open First Sulwhasoo Store in Japan",
       "titleOriginal": "Amorepacific to Open First Sulwhasoo Store in Japan",
@@ -293,38 +325,6 @@
         "china": 3,
         "novelty": 8,
         "actionability": 8
-      }
-    },
-    {
-      "id": "cf84fac95225ff",
-      "title": "美妆头部品牌战略咨询公司OIB正式更名\"立志\"，以任务品牌开创新一代定位",
-      "titleOriginal": "美妆头部品牌战略咨询公司OIB正式更名\"立志\"，以任务品牌开创新一代定位",
-      "summary": "美妆头部品牌战略咨询公司OIB正式更名\"立志\"，以任务品牌开创新一代定位",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "聚美丽",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-01T02:37:30+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5QZWJ6aGVnYU96UnB3TF9zbWJDdjlDMDZmXzc4SDNzRlRVZ1BYeW5vWkc1MW9aa3Y0NWhVZWdRTnl2bWtkS00zQ0tQQzZyem1sSURFXw?oc=5",
-      "companies": [],
-      "tags": [
-        "聚美丽",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
       }
     },
     {
@@ -456,6 +456,38 @@
       }
     },
     {
+      "id": "6777e759050e0f",
+      "title": "停牌8个月，中国最大香水集团净利下滑6.5%",
+      "titleOriginal": "停牌8个月，中国最大香水集团净利下滑6.5%",
+      "summary": "停牌8个月，中国最大香水集团净利下滑6.5%",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "聚美丽",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-11-26T03:48:33+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3Q0xveUN4T3RpYlZiSVFmNkMyUUg0eEtvQUhYbDVoY2xPSmZjaE5ONXFvcHdhbjlGeW44S0ZpTC05VG10YnUyZ3lxZ1ZBSXVyS1BCSA?oc=5",
+      "companies": [],
+      "tags": [
+        "聚美丽",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 9,
+        "china": 10,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
       "id": "fc33a452fe1a20",
       "title": "珀莱雅化妆品股份有限公司关于股份回购实施结果暨股份变动的公告",
       "titleOriginal": "珀莱雅化妆品股份有限公司关于股份回购实施结果暨股份变动的公告",
@@ -493,6 +525,38 @@
       }
     },
     {
+      "id": "cf84fac95225ff",
+      "title": "美妆头部品牌战略咨询公司OIB正式更名\"立志\"，以任务品牌开创新一代定位",
+      "titleOriginal": "美妆头部品牌战略咨询公司OIB正式更名\"立志\"，以任务品牌开创新一代定位",
+      "summary": "美妆头部品牌战略咨询公司OIB正式更名\"立志\"，以任务品牌开创新一代定位",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "聚美丽",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-01T02:37:30+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5QZWJ6aGVnYU96UnB3TF9zbWJDdjlDMDZmXzc4SDNzRlRVZ1BYeW5vWkc1MW9aa3Y0NWhVZWdRTnl2bWtkS00zQ0tQQzZyem1sSURFXw?oc=5",
+      "companies": [],
+      "tags": [
+        "聚美丽",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
       "id": "fe49ff69b99d24",
       "title": "Russian Cosmetics Brand OK Beauty Enters Indian Market",
       "titleOriginal": "Russian Cosmetics Brand OK Beauty Enters Indian Market",
@@ -522,70 +586,6 @@
         "china": 3,
         "novelty": 6,
         "actionability": 6
-      }
-    },
-    {
-      "id": "a6e5a4f174e75e",
-      "title": "Too Good To Go Expands Marketplace into Cosmetics and Personal Care",
-      "titleOriginal": "Too Good To Go Expands Marketplace into Cosmetics and Personal Care",
-      "summary": "Too Good To Go Expands Marketplace into Cosmetics and Personal Care",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "Global Cosmetics News",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-25T06:38:29+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVnlIR0JCdk5wQ2I2dnAwcENFTjNpTF9xNC01Qzk2WHFfbmpuU1FjbW5QQjlkc3FCN2JPc1NmMFp3U19reFBaaWhWSzZ4TnFybjcxOG50bkVwWHJVYTgxTEhqTi1OZ1JUcEJFMm9pMHFhcGJ3OXdwVkpjanJQNXZSZkVZbTI3OWFneW1JRnVoSnJMNFJkTGtoMHp5dFNNMmpXVTQzRHBkMA?oc=5",
-      "companies": [],
-      "tags": [
-        "Global Cosmetics News",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "1ebae4aaa4730a",
-      "title": "EU Approves New Law Simplifying Cosmetics and Chemical Regulations",
-      "titleOriginal": "EU Approves New Law Simplifying Cosmetics and Chemical Regulations",
-      "summary": "EU Approves New Law Simplifying Cosmetics and Chemical Regulations",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "regulation",
-      "source": "Global Cosmetics News",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-20T08:00:00+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPc0tGeFR5b2tuUXJYc3JpTDdsM2lIRVRzd2tIakpNNDVkdDVMLVBCcEVWMEcyR3pHejJsRC1LWGl4T1VaczA3R0wySW41b1pfRzdIZ0dBZ0UtSmI4U1BpUk9BWWd5UmtuQ2IxbWdtdW96Y3VXbzAtUmVuMm95RWdRSGh0NGlSbW5FdkxBQU0zbGxEd0M2VmJuUk40UWc5SEkyNkgyZUt3?oc=5",
-      "companies": [],
-      "tags": [
-        "Global Cosmetics News",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 8,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 8,
-        "actionability": 8
       }
     }
   ]
