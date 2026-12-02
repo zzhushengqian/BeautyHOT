@@ -1,7 +1,369 @@
 {
-  "date": "2026-12-02",
-  "generatedAt": "2026-12-01T16:37:55.756430+00:00",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-02T18:35:06.960444+00:00",
   "items": [
+    {
+      "id": "f8d77f3f25c8dc",
+      "title": "林清轩：VOLUNTARY ANNOUNCEMENT ACQUISITION OF THE \"DR.SKIMO\" BRAND",
+      "titleOriginal": "VOLUNTARY ANNOUNCEMENT ACQUISITION OF THE \"DR.SKIMO\" BRAND",
+      "summary": "林清轩（02657）在港交所披露：VOLUNTARY ANNOUNCEMENT ACQUISITION OF THE \"DR.SKIMO\" BRAND。",
+      "why": "林清轩（02657）的港交所法定公告，属于可直接核验的一手披露。",
+      "analysis": {
+        "impact": "待 AI 生成：提炼业绩、资本动作或管理层变化对公司经营的影响。",
+        "watch": "待 AI 生成：关注后续业绩说明会、经营数据与市场反馈。"
+      },
+      "category": "deals",
+      "source": "港交所披露易（法定公告）",
+      "sourceTier": "A",
+      "verification": "official",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-02T19:44:00+08:00",
+      "publishedLabel": "最近 7 天",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1202/2026120202171.pdf",
+      "companies": [
+        "林清轩"
+      ],
+      "tags": [
+        "林清轩",
+        "02657",
+        "上市公司公告",
+        "官方信源"
+      ],
+      "baseScore": 88,
+      "priorityDisclosure": true,
+      "signals": {
+        "impact": 10,
+        "magnitude": 9,
+        "china": 10,
+        "novelty": 8,
+        "actionability": 10
+      }
+    },
+    {
+      "id": "3ae7a6109cb105",
+      "title": "Global Wellness Economy Hits $7.5 Trillion as Beauty Leads Growth",
+      "titleOriginal": "Global Wellness Economy Hits $7.5 Trillion as Beauty Leads Growth",
+      "summary": "Global Wellness Economy Hits $7.5 Trillion as Beauty Leads Growth",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "BeautyMatter",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-02T11:52:22+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxQlA5SHZZbkRWeDNCT3lIYzdSdE1MbDVtSnRxNTVwVkpOSUxPREpiaU9KUnlxdTZiQmtyM3RDVmZRM244eEprWW44OC12aE9GMDFaRFlIVzExTGxxbFV4NWs1cDA4RnFZWHFNTEJTaW0?oc=5",
+      "companies": [],
+      "tags": [
+        "BeautyMatter",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 9,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "5f882915aaa38e",
+      "title": "How Beauty Brands Are Investing in Black Consumer Loyalty",
+      "titleOriginal": "How Beauty Brands Are Investing in Black Consumer Loyalty",
+      "summary": "How Beauty Brands Are Investing in Black Consumer Loyalty",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "BeautyMatter",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-02T11:52:22+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVktva1ZkRWs1ZDZRWjI3aVcxdHVCZHBpa2Vaa1FrOVdLT3ZBaGFSbXB0R0dRVTFUemVoQUFpdFViLUlQWFhCTm5mdldkQ0h5SGstTlFlZkZzNzVQcVh6OFdudzV6WFJVai0yQUZQZVpNZDNPVVJ5ZFdENldwaUtUMlVFYkl6STZNTmY5LXFQVmdpZy1OSUE?oc=5",
+      "companies": [],
+      "tags": [
+        "BeautyMatter",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "98eb507521f3ea",
+      "title": "2027 Beauty Trends: AI Forecasts Skincare, Makeup, and Haircare",
+      "titleOriginal": "2027 Beauty Trends: AI Forecasts Skincare, Makeup, and Haircare",
+      "summary": "2027 Beauty Trends: AI Forecasts Skincare, Makeup, and Haircare",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "BeautyMatter",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-02T11:52:22+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPanQ1VDk4d3oxeUk3SDB5N2dSRHlqZGlBMDFZR3FCa1M2YWx2R0ZSOXFtVmx6dlJvNXdZTFktWk91Q1B6YlNFUWZjRzNjTTVSRUZDcmhnQjgzaWM0c1Q1bXlpeGJMY0ZvN3I0MEMzTlY5LWs5MGdUVWEwdVpsY2k1QWN6QnlYem14NmFvaDV3c2pQbVlKaUF2RkRmdw?oc=5",
+      "companies": [],
+      "tags": [
+        "BeautyMatter",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "cb65a8301a9f18",
+      "title": "Sephora Outpaces Ulta Beauty Across October 2026 Sales Categories",
+      "titleOriginal": "Sephora Outpaces Ulta Beauty Across October 2026 Sales Categories",
+      "summary": "Sephora Outpaces Ulta Beauty Across October 2026 Sales Categories",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "financials",
+      "source": "BeautyMatter",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-02T11:52:22+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qWDd6b1FQb1JQXzNaZkpnbzctNHI4NFhQcTdLdUdCWkRRdHBUdUtwUXB3WEJtOHdvSjl6QkFmdHFlN1EzRkthQ0Q4Ul9vdW5lako1VzVLZjBSYVQ2TEhhWlQ1Zk81ajNvdUJHT2ZFR0VOTDA0dkY2bVZrb00?oc=5",
+      "companies": [],
+      "tags": [
+        "BeautyMatter",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 8,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 8
+      }
+    },
+    {
+      "id": "e22c1a6cb6d042",
+      "title": "Sephora Appoints Artemis Patrick as President and CEO of Americas",
+      "titleOriginal": "Sephora Appoints Artemis Patrick as President and CEO of Americas",
+      "summary": "Sephora Appoints Artemis Patrick as President and CEO of Americas",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "people",
+      "source": "Global Cosmetics News",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-02T06:01:02+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYm95RDE2TlMyNXhxZGRTY0VNd1F3bTQxMmxFVzZnbXhIbjZDcHdMS2doZi1GZW9lR1pmRGM0YncxbkNYODY0OUdOQnVqaXV6Tm9pOE93M2tndWRqTkRXaE05ZmV4S1BleEpJVURwY0kzczNMMG0xa3dEVnFfUFJjcG1ZTFhNOExvQnlwMDNpbTVablVqdGM2cm0wVnExbHZWNVA2SQ?oc=5",
+      "companies": [],
+      "tags": [
+        "Global Cosmetics News",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 8,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "3b60da1a509176",
+      "title": "Bald Skincare Brand BLD Bro Lands £2 Million Investment",
+      "titleOriginal": "Bald Skincare Brand BLD Bro Lands £2 Million Investment",
+      "summary": "Bald Skincare Brand BLD Bro Lands £2 Million Investment",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "deals",
+      "source": "BeautyMatter",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-02T00:31:59+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdDljN2tVYm02eEowbXlHWGNCY0dhS2R5N0NzaU4zOFN1VWsyWlBDcTZSLXFZQWJLcTkzQUFIUlp3eEtjdVh4ZjNrNWJpVGE3UHRIRWpjWHozajU2LXVaZFRZb29uWWYtYVFrcG52c3dnWDRHa25GOGtDRWlTUnlUUlRwNmJWMTl5VTBWeDZhaE5TZw?oc=5",
+      "companies": [],
+      "tags": [
+        "BeautyMatter",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 8,
+        "magnitude": 9,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 8
+      }
+    },
+    {
+      "id": "20d205582639d1",
+      "title": "Amorepacific to Open First Sulwhasoo Store in Japan",
+      "titleOriginal": "Amorepacific to Open First Sulwhasoo Store in Japan",
+      "summary": "Amorepacific to Open First Sulwhasoo Store in Japan",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "channels",
+      "source": "Global Cosmetics News",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-01T06:05:37+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYm1ZUW1ISjFtODl0ZWlRRmdJOHJNdXJsZ3NGdXVjZ2E0Nzd1TVg1dzQ0YlljcXVSYXNQMFUtbjh4YmtCaGV4eDBMSDFxUUZDVkhwZHhBcXhEUDlCTjlnZVBlQ3hYUkhGS2JSWHY5YkVWRjhLQ2VqbFBhOW4zaWRSNWJuNzlYUk5wYVhrZ0QzZnRfQQ?oc=5",
+      "companies": [],
+      "tags": [
+        "Global Cosmetics News",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 8,
+        "actionability": 8
+      }
+    },
+    {
+      "id": "3a691595ef1607",
+      "title": "Sephora to Charlotte Tilbury: The beauty retail openings that defined 2026",
+      "titleOriginal": "Sephora to Charlotte Tilbury: The beauty retail openings that defined 2026",
+      "summary": "Sephora to Charlotte Tilbury: The beauty retail openings that defined 2026",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "channels",
+      "source": "Cosmetics Business",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-11-30T12:36:30+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdUVvcFg4OEJUb3E1SllBTktUdGhHSjBBelA1MFZ4eVlGNFl5VTU1VzdnLXg1dnFiSmlCbUlhMHNBaFN4OVYwdWpIaElqbVdyZE9NOGlJWHhqZTA0MGpzdHB1ZEdaUmp2dFphYmlmSmU5YV9hT2xqODF6Q3J2NXEyTjktNHE2N3RsME45N2hyNFJkRUx1?oc=5",
+      "companies": [],
+      "tags": [
+        "Cosmetics Business",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 8
+      }
+    },
+    {
+      "id": "995a0d48795e28",
+      "title": "‘The Secret Lives of Mormon Wives’ Beauty Evolution: From Utah Curls to Bouncy Blowouts",
+      "titleOriginal": "‘The Secret Lives of Mormon Wives’ Beauty Evolution: From Utah Curls to Bouncy Blowouts",
+      "summary": "‘The Secret Lives of Mormon Wives’ Beauty Evolution: From Utah Curls to Bouncy Blowouts",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "WWD",
+      "sourceTier": "B",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-11-29T06:14:06+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcW1VQWtSOHRsRXdDXzUxZk5vandCeWllUzNzMHpIeDdubTVDUUpGYlg5cHQ0NUhwT2g0OXcxWG9fRjRhVzdrWDRxMkhERWtfWFE2bllBWmFLVWRwREFURFBMN3EzdDFDcjU2U1otWDlfNWxpbGIwclJJWnhvOURDdEFpbWEtOWVQYms2Nk42MW9wTXByUTBaMlhNWG55Wm1RQ0tjMk9OWQ?oc=5",
+      "companies": [],
+      "tags": [
+        "WWD",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "fc33a452fe1a20",
+      "title": "珀莱雅化妆品股份有限公司关于股份回购实施结果暨股份变动的公告",
+      "titleOriginal": "珀莱雅化妆品股份有限公司关于股份回购实施结果暨股份变动的公告",
+      "summary": "珀莱雅化妆品股份有限公司关于股份回购实施结果暨股份变动的公告",
+      "why": "珀莱雅（603605）的法定公告，属于可直接核验的一手披露。",
+      "analysis": {
+        "impact": "待 AI 生成：提炼业绩、资本动作或管理层变化对公司经营的影响。",
+        "watch": "待 AI 生成：关注后续业绩说明会、经营数据与市场反馈。"
+      },
+      "category": "financials",
+      "source": "巨潮资讯（法定公告）",
+      "sourceTier": "A",
+      "verification": "official",
+      "sourceCount": 1,
+      "publishedAt": "2026-11-25T16:00:00+00:00",
+      "publishedLabel": "最近 7 天",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-11-26/1225687490.PDF",
+      "companies": [
+        "珀莱雅"
+      ],
+      "tags": [
+        "珀莱雅",
+        "603605",
+        "上市公司公告",
+        "官方信源"
+      ],
+      "baseScore": 88,
+      "priorityDisclosure": true,
+      "signals": {
+        "impact": 10,
+        "magnitude": 9,
+        "china": 10,
+        "novelty": 8,
+        "actionability": 10
+      }
+    },
     {
       "id": "fe49ff69b99d24",
       "title": "Russian Cosmetics Brand OK Beauty Enters Indian Market",
@@ -224,358 +586,6 @@
         "china": 3,
         "novelty": 6,
         "actionability": 6
-      }
-    },
-    {
-      "id": "09af840750bc71",
-      "title": "Puig to Acquire Stake in Parfums de Marly and Initio Parfums Privés",
-      "titleOriginal": "Puig to Acquire Stake in Parfums de Marly and Initio Parfums Privés",
-      "summary": "Puig to Acquire Stake in Parfums de Marly and Initio Parfums Privés",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "deals",
-      "source": "Global Cosmetics News",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-30T06:01:54+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSzY2bzFvV2h1NHVmS2FLU0EwRmlqV3FENVBINU4xWlhvVWVDUm9NQWhNdUVwUS12UHNMNS0wSi1wZG1KTWxBaW5XZ3B6VVlQTng1cGtOWmhSWVpXaFl5RnhEMW52QU1VNmp1U0dnU3lfUGx6U3FNR0M4THBDVmRMNWUzNVZWTnlRYnlGNXBnRUJoWjlQMlVYcFl4NllOLVc4MGFRMXBndw?oc=5",
-      "companies": [],
-      "tags": [
-        "Global Cosmetics News",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 8,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 8,
-        "actionability": 8
-      }
-    },
-    {
-      "id": "fbd0f0a27683b6",
-      "title": "K-Beauty Stocks Rally as South Korean Brands Top Amazon Bestseller Rankings",
-      "titleOriginal": "K-Beauty Stocks Rally as South Korean Brands Top Amazon Bestseller Rankings",
-      "summary": "K-Beauty Stocks Rally as South Korean Brands Top Amazon Bestseller Rankings",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "Global Cosmetics News",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-30T06:01:48+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTWR4dU5XQWpFQlAzWGhESTNfNU5DcTRsVjdmb3otNHJtem04SXotX212WVZJWGZSU3gwSkR2UXk4X0VOcGJHYWE2UXQxdUphWm9ETTB0bWdKRmtHSGhzZ3k4WDFGSzdsOUdXbTcxMTVodE11bWRkMFU1ZzBOcFRYLWRwdEk1cDdGM2xqR3Z0SVZLeHBxMzNkdFZudEJXOFdrLUIzVkpraTh3NzUyVWFoMjJR?oc=5",
-      "companies": [],
-      "tags": [
-        "Global Cosmetics News",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "f6434daa836237",
-      "title": "一盘眼影背后的出海生意，中国彩妆卖家如何打开东南亚市场？",
-      "titleOriginal": "一盘眼影背后的出海生意，中国彩妆卖家如何打开东南亚市场？",
-      "summary": "一盘眼影背后的出海生意，中国彩妆卖家如何打开东南亚市场？",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "36Kr",
-      "sourceTier": "B",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-30T03:40:28+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB5Tng3TE9CMlgyOWNUVF9rYV9sRVlFMTNSaFAxaWJoNE5NT1pEZzBXYWpPZWtTQTBFVUxVM3hZWmxLbmstbm9yOEFwVHZidw?oc=5",
-      "companies": [],
-      "tags": [
-        "36Kr",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 10,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "7a4c34aa262b32",
-      "title": "How Investors Are Reviving Distressed Beauty Brands",
-      "titleOriginal": "How Investors Are Reviving Distressed Beauty Brands",
-      "summary": "How Investors Are Reviving Distressed Beauty Brands",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "BeautyMatter",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-30T00:54:05+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTEZYY2JsOW1yZ2NMR2RvY1JJMkJpWjBkRlNDTzNFM0twLXFBNm11bFJHUnlOYk94aWYwLXB1bU03bEduSlFhQmdISkFQLXhueThiWndEY3J1QzhzWTJFckFaTHVaUnhwajdoQ09raXFkX1VQbzNycllHSEMxUEdjVQ?oc=5",
-      "companies": [],
-      "tags": [
-        "BeautyMatter",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "d88aabc3375a16",
-      "title": "Instagram’s 90-Minute Videos Could Reshape Beauty Marketing",
-      "titleOriginal": "Instagram’s 90-Minute Videos Could Reshape Beauty Marketing",
-      "summary": "Instagram’s 90-Minute Videos Could Reshape Beauty Marketing",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "BeautyMatter",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-29T19:11:29+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZmppMGpwSlIyX3N1empCZTlpT2czUUxjNTQtT1h5YzFEUnphbGtLcV9mMElfeldBUTBlVS1FeGxIS01DVTdxc2VGdFFyU0MtWDMzTE5TY3dpOG5JVEFfT0xnakxxSWlnRDJpR1Y0U0RCRnlWc0FVNUJ1SjdBSEN6Vm00LTFST1VoVGJmSE1FMGpCTnhwOUkw?oc=5",
-      "companies": [],
-      "tags": [
-        "BeautyMatter",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "51de2c2338f455",
-      "title": "Beautyworld Dubai 2026: Six Beauty Trends Shaping 2027",
-      "titleOriginal": "Beautyworld Dubai 2026: Six Beauty Trends Shaping 2027",
-      "summary": "Beautyworld Dubai 2026: Six Beauty Trends Shaping 2027",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "BeautyMatter",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-29T19:11:29+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcS10SmFGa084dWtENHFXSk1qUVlSUjVicVZKZHJzV3dPVWhkbWNOaF92UVRMN19LRm4yb0oxYVprb0NyTVpPenVPdXhzbkwwbnlGMDZGSmJZN3FYY1pCcDVFVUhfb1NQM1F2azY2QmhFaE5FSktoSW1oOS1pRUxzRDh2ZEw?oc=5",
-      "companies": [],
-      "tags": [
-        "BeautyMatter",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "4259f35f91f83a",
-      "title": "How Ingestible Skincare Is Reshaping Beauty, Wellness, and Skin Longevity",
-      "titleOriginal": "How Ingestible Skincare Is Reshaping Beauty, Wellness, and Skin Longevity",
-      "summary": "How Ingestible Skincare Is Reshaping Beauty, Wellness, and Skin Longevity",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "BeautyMatter",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-29T19:11:29+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQU2NGT1ZJV1ZIbkxoaFAwaFNLVmJnbGFKUzczQkMzV0daU1dqSXVWa1NMTE5TVWI4WjZ5UUxpQmF1U2FqTmFDUVJZUTFpZGxnTVlfSVFHMHY3Y3pza2J1OFc4MjZ5LURCVTMzeUdTS0VRbU1NRjkySjA0TGgycjdSSWVR?oc=5",
-      "companies": [],
-      "tags": [
-        "BeautyMatter",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "f5aee2e7ebebd5",
-      "title": "Global fragrance makers hit with nearly $517 million EU fine for taking part in cartel",
-      "titleOriginal": "Global fragrance makers hit with nearly $517 million EU fine for taking part in cartel",
-      "summary": "Global fragrance makers hit with nearly $517 million EU fine for taking part in cartel",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "Reuters",
-      "sourceTier": "B",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-25T15:27:44+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNXdKc0Fib1ktQzJ1Umx4VE9DTjFjWHhQa3czVlJ6YVlTUVBxNG5IY2p5T3pGbVpkTDRXLV9GTWk5YXB3dHBUWTUyRVpVb1VPLTBfV1p2QUFjNnZqeFBWbE4zckpScDFnY2NtTzNQVVpadTdFcWZWMDNiM2RfVzZCZ3V1YVh3ZmhtbENaVGJvSG9yUFdZU0MySDA3LWZDNEt2U3BSY01RcExfT0lwWjdCMzlLNUZ5Mi1KdkYzaEpn?oc=5",
-      "companies": [],
-      "tags": [
-        "Reuters",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 9,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "fc3bc969f7c20f",
-      "title": "化妆品全在降价，超头直播间却还在涨？",
-      "titleOriginal": "化妆品全在降价，超头直播间却还在涨？",
-      "summary": "化妆品全在降价，超头直播间却还在涨？",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "聚美丽",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-23T02:37:36+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1hdXBrVE9FVlNZYlhrbnFqMUJvY19BWlZHRVh1RWJwS3Bfdm1aOUdXTEpEbWJsbG01UjFSZ2dVMjE4amY2YkExVlpSczA1UkVqMWhv?oc=5",
-      "companies": [],
-      "tags": [
-        "聚美丽",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "3c87343fd3a566",
-      "title": "“香水第一股”颖通想复制欧莱雅和科蒂的成功路",
-      "titleOriginal": "“香水第一股”颖通想复制欧莱雅和科蒂的成功路",
-      "summary": "“香水第一股”颖通想复制欧莱雅和科蒂的成功路",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "界面新闻",
-      "sourceTier": "B",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-26T18:29:00+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yM05jTFpQOEUxbGdvd1cwd01ZNnlzX0l3em0tNzVLbHhQZzU0dWc5a1FFRlRJX1BQckl2XzZMWjhtZTg2U29wc3J0Nl96YkgyMk9Bbjdn?oc=5",
-      "companies": [],
-      "tags": [
-        "界面新闻",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "478cdceab8d810",
-      "title": "Puig to Acquire 75 Percent of Parfums de Marly, Initio for 1.2 Billion Euros",
-      "titleOriginal": "Puig to Acquire 75 Percent of Parfums de Marly, Initio for 1.2 Billion Euros",
-      "summary": "Puig to Acquire 75 Percent of Parfums de Marly, Initio for 1.2 Billion Euros",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "deals",
-      "source": "WWD",
-      "sourceTier": "B",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-28T02:45:40+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPU1hwaVlPSWJiX3hXSWc3RXNScTNCSHZBT2l3Y1lyMjdUSExMTGhCNHdROU1TeWxiV3JGLWVvNnBGRHFacUwxVDBGU1YwZTRfeU11TkpMeDF4UVBtWG51QmpjMjEwNHFJUDg5U3MyYVJVM09QbktGSkp6dlk2Nmg5Umw5V1VILTNXT0VoNnJoT19hTUQ0a2tYMU5jb1d1VTMzMVU2RWFhNmYtVWY2b2VIMm5sbm9PUmJhSFE?oc=5",
-      "companies": [],
-      "tags": [
-        "WWD",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 8,
-        "magnitude": 9,
-        "china": 3,
-        "novelty": 8,
-        "actionability": 8
       }
     }
   ]
