@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generatedAt": "2026-12-04T01:28:15.645709+00:00",
+  "generatedAt": "2026-12-04T11:41:20.514981+00:00",
   "items": [
     {
       "id": "5ec0c6da69fa58",
@@ -99,6 +99,38 @@
       }
     },
     {
+      "id": "1e96bbb82e8055",
+      "title": "Amazon’s 10 Biggest Beauty Winners During Cyber 5",
+      "titleOriginal": "Amazon’s 10 Biggest Beauty Winners During Cyber 5",
+      "summary": "Amazon’s 10 Biggest Beauty Winners During Cyber 5",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "WWD",
+      "sourceTier": "B",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-03T21:05:04+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNnJBSHRIeGtlREU3RlN3SGFWLXE5SW9MZXliZ2ZaRHBRTnZfaFhsbTFCOTVHSHVnMl9OcnZCU19nR0FYbXZiZnQxb2ZKXzRrRzBqSXk4QlNBQzdWMml2OFdhMDQ5MnR4X25SZnZzNUQ1TWFBMTRBZzZRczJtMGdJNjZTZEIyLUVWV1gwSW0wMkZ2N24xYlhWX2hmMUIwZWFRclRhRVV3?oc=5",
+      "companies": [],
+      "tags": [
+        "WWD",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
       "id": "b6dc6e9d125bd9",
       "title": "2026 Week 49: Beauty Brand and Product Launches",
       "titleOriginal": "2026 Week 49: Beauty Brand and Product Launches",
@@ -128,38 +160,6 @@
         "china": 3,
         "novelty": 8,
         "actionability": 6
-      }
-    },
-    {
-      "id": "750112419c37d9",
-      "title": "Biofarma Group to Increase Stake in Cura Beauty to 70%",
-      "titleOriginal": "Biofarma Group to Increase Stake in Cura Beauty to 70%",
-      "summary": "Biofarma Group to Increase Stake in Cura Beauty to 70%",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "deals",
-      "source": "BeautyMatter",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-03T16:24:32+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc2dqS29BZUJnVndmYWx2T01RVzBoOUhpdTF3YTJGbDJPSzctS2dlSGdpT05xX2xGLW9vdHBkWUVRQ0R3TnF3ejM2ZVVkLXhmenlEVEVkMDcyaTA2aUhlTmxzUWdfSmlTZFBnZTVuU1F5b0g1QXhaQ0RHRDI2MEFOVmk4dXFNSkttUE5tMzdyYlc?oc=5",
-      "companies": [],
-      "tags": [
-        "BeautyMatter",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 8,
-        "magnitude": 9,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 8
       }
     },
     {
@@ -259,90 +259,26 @@
       }
     },
     {
-      "id": "d7704cf6039d64",
-      "title": "一家化妆品公司，花了1000万欧元买Token",
-      "titleOriginal": "一家化妆品公司，花了1000万欧元买Token",
-      "summary": "一家化妆品公司，花了1000万欧元买Token",
+      "id": "973e04b2993d76",
+      "title": "5 beauty trends that defined 2026",
+      "titleOriginal": "5 beauty trends that defined 2026",
+      "summary": "5 beauty trends that defined 2026",
       "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
       "analysis": {
         "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
         "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
       },
       "category": "brands",
-      "source": "36Kr",
-      "sourceTier": "B",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-03T08:25:00+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA0SWJrYkw0T3BPU2pLdTEyMGpSYXQ2QkJQTlVoLTJNV0JBa3JYQzhJamI2UXFfY0x3d2ZxOTA4eFhMbWFMc2k1SGlqakFzQQ?oc=5",
-      "companies": [],
-      "tags": [
-        "36Kr",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "c6af0770a39d09",
-      "title": "低至5元，美妆直播间定制“爆单”骗局？",
-      "titleOriginal": "低至5元，美妆直播间定制“爆单”骗局？",
-      "summary": "低至5元，美妆直播间定制“爆单”骗局？",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "36Kr",
-      "sourceTier": "B",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-03T08:13:00+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBEVklsQVVPSXJPRy1tVlBmTEplNnplbTJ1YXlRQkdaWFUzT2pwTWdGckN1XzNocWFTYnZzTndYSmZKRm9OTEF6SXNIcGdtUQ?oc=5",
-      "companies": [],
-      "tags": [
-        "36Kr",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "d091d061e16897",
-      "title": "Axight Enters South Korean Cosmetics Manufacturing Sector Alongside Macquarie",
-      "titleOriginal": "Axight Enters South Korean Cosmetics Manufacturing Sector Alongside Macquarie",
-      "summary": "Axight Enters South Korean Cosmetics Manufacturing Sector Alongside Macquarie",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "supply-chain",
-      "source": "Global Cosmetics News",
+      "source": "Cosmetics Business",
       "sourceTier": "C",
       "verification": "reported",
       "sourceCount": 1,
-      "publishedAt": "2026-12-03T06:00:25+00:00",
+      "publishedAt": "2026-12-03T09:28:23+00:00",
       "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNnpvcTZqTkRNRkRoSTQxWEw2V09pSGNnWjJZV3FqUnpuTmRFZDIzdnNnR0xqS1Q1dnFEZmNsUnR3X05EOVkzSHdKMEctaFBCbGl6SGZkOHFsd2ZmaVJDVGtLa2RLbEx4ZmVNeV9Ybk80SjVBNHNyeUhxekpZY0FxN2lEMVZ2VkhiSkhKNmVsbVNQQ0Q4U3Jld0plaEpoRjB3ZkotRzQxVzVWY1I0Zi1ONWI1aHc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeHdwQzNsbDlkUkRmTFNZcjBnQlU5bVJvcW54RGV6WlFBVXp3U3ozdHNoUGdFZWhhM282RUN3M3Y3RUFzYklUS3J5VnF6VWpRTlFaUGdQeW16WlNDcUpNNVZBRDhGOVBaZHlWTXRvZFZpN0tDUkk3Y3pseVlJTjV0X2ZsWUdyNkNUaHFCcnlRLW9ZQQ?oc=5",
       "companies": [],
       "tags": [
-        "Global Cosmetics News",
+        "Cosmetics Business",
         "自动采集"
       ],
       "baseScore": 60,
@@ -351,7 +287,7 @@
         "magnitude": 6,
         "china": 3,
         "novelty": 6,
-        "actionability": 8
+        "actionability": 6
       }
     },
     {
@@ -383,38 +319,6 @@
         "magnitude": 6,
         "china": 3,
         "novelty": 8,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "dc26176e034f92",
-      "title": "从千元香水到百元线香，闻献还是资本当初看中的生意吗？",
-      "titleOriginal": "从千元香水到百元线香，闻献还是资本当初看中的生意吗？",
-      "summary": "从千元香水到百元线香，闻献还是资本当初看中的生意吗？",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "36Kr",
-      "sourceTier": "B",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-02T19:02:00+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBjVDhtWDNoRW5Qa1N2bzdtcVR0d3FRcEVoZFFuNXJkU1l5OFp5U0lpa0dyRUpoOGw2NUpTdk1OMjMyU0c5VGtkT3FwVGRYUQ?oc=5",
-      "companies": [],
-      "tags": [
-        "36Kr",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
         "actionability": 6
       }
     },
@@ -547,26 +451,58 @@
       }
     },
     {
-      "id": "882ba05fe948f5",
-      "title": "7 November beauty launches to know",
-      "titleOriginal": "7 November beauty launches to know",
-      "summary": "7 November beauty launches to know",
+      "id": "750112419c37d9",
+      "title": "Biofarma Group to Increase Stake in Cura Beauty to 70%",
+      "titleOriginal": "Biofarma Group to Increase Stake in Cura Beauty to 70%",
+      "summary": "Biofarma Group to Increase Stake in Cura Beauty to 70%",
       "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
       "analysis": {
         "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
         "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
       },
-      "category": "products",
-      "source": "Cosmetics Business",
+      "category": "deals",
+      "source": "BeautyMatter",
       "sourceTier": "C",
       "verification": "reported",
       "sourceCount": 1,
-      "publishedAt": "2026-11-27T12:20:50+00:00",
+      "publishedAt": "2026-12-03T16:24:32+00:00",
       "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12NEViSm1BbzEtcS04WXpaYjJPazZWcW9SblZsRG5BV0tfeFU4Q044bUZ1cEhlOGtMWlhNbnd6ZURFRDhJS2I4eHN5ZlZNdWpmRWh4VjVPdUpOWk92NWx2c0NoWGJTcXNKWjNwaE1qaw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc2dqS29BZUJnVndmYWx2T01RVzBoOUhpdTF3YTJGbDJPSzctS2dlSGdpT05xX2xGLW9vdHBkWUVRQ0R3TnF3ejM2ZVVkLXhmenlEVEVkMDcyaTA2aUhlTmxzUWdfSmlTZFBnZTVuU1F5b0g1QXhaQ0RHRDI2MEFOVmk4dXFNSkttUE5tMzdyYlc?oc=5",
       "companies": [],
       "tags": [
-        "Cosmetics Business",
+        "BeautyMatter",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 8,
+        "magnitude": 9,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 8
+      }
+    },
+    {
+      "id": "d7704cf6039d64",
+      "title": "一家化妆品公司，花了1000万欧元买Token",
+      "titleOriginal": "一家化妆品公司，花了1000万欧元买Token",
+      "summary": "一家化妆品公司，花了1000万欧元买Token",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "36Kr",
+      "sourceTier": "B",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-03T08:25:00+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA0SWJrYkw0T3BPU2pLdTEyMGpSYXQ2QkJQTlVoLTJNV0JBa3JYQzhJamI2UXFfY0x3d2ZxOTA4eFhMbWFMc2k1SGlqakFzQQ?oc=5",
+      "companies": [],
+      "tags": [
+        "36Kr",
         "自动采集"
       ],
       "baseScore": 60,
@@ -574,8 +510,72 @@
         "impact": 6,
         "magnitude": 6,
         "china": 3,
-        "novelty": 8,
+        "novelty": 6,
         "actionability": 6
+      }
+    },
+    {
+      "id": "c6af0770a39d09",
+      "title": "低至5元，美妆直播间定制“爆单”骗局？",
+      "titleOriginal": "低至5元，美妆直播间定制“爆单”骗局？",
+      "summary": "低至5元，美妆直播间定制“爆单”骗局？",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "36Kr",
+      "sourceTier": "B",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-03T08:13:00+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBEVklsQVVPSXJPRy1tVlBmTEplNnplbTJ1YXlRQkdaWFUzT2pwTWdGckN1XzNocWFTYnZzTndYSmZKRm9OTEF6SXNIcGdtUQ?oc=5",
+      "companies": [],
+      "tags": [
+        "36Kr",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "d091d061e16897",
+      "title": "Axight Enters South Korean Cosmetics Manufacturing Sector Alongside Macquarie",
+      "titleOriginal": "Axight Enters South Korean Cosmetics Manufacturing Sector Alongside Macquarie",
+      "summary": "Axight Enters South Korean Cosmetics Manufacturing Sector Alongside Macquarie",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "supply-chain",
+      "source": "Global Cosmetics News",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-03T06:00:25+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNnpvcTZqTkRNRkRoSTQxWEw2V09pSGNnWjJZV3FqUnpuTmRFZDIzdnNnR0xqS1Q1dnFEZmNsUnR3X05EOVkzSHdKMEctaFBCbGl6SGZkOHFsd2ZmaVJDVGtLa2RLbEx4ZmVNeV9Ybk80SjVBNHNyeUhxekpZY0FxN2lEMVZ2VkhiSkhKNmVsbVNQQ0Q4U3Jld0plaEpoRjB3ZkotRzQxVzVWY1I0Zi1ONWI1aHc?oc=5",
+      "companies": [],
+      "tags": [
+        "Global Cosmetics News",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 8
       }
     }
   ]
