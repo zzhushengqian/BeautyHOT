@@ -1,7 +1,103 @@
 {
   "date": "2026-12-04",
-  "generatedAt": "2026-12-03T22:20:28.830093+00:00",
+  "generatedAt": "2026-12-04T01:11:05.463505+00:00",
   "items": [
+    {
+      "id": "5ec0c6da69fa58",
+      "title": "Beauty’s Tech Frontier: 2026’s Best Breakthrough Technology",
+      "titleOriginal": "Beauty’s Tech Frontier: 2026’s Best Breakthrough Technology",
+      "summary": "Beauty’s Tech Frontier: 2026’s Best Breakthrough Technology",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "BeautyMatter",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-04T01:08:36+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1WWE5HN0ZqVGFINW5mcGJISGJVbTRWY3JmRXpneWZjZi1pU0lnWDlkOWtzZ25UaGpYTXpDelBaME11b0lCLXRkSURUSXcwRkN6S0p4Smp5N2g2eXVCMzRUeVdDSEVWZ2kwVGlMcTBCXzltRXh2WVBV?oc=5",
+      "companies": [],
+      "tags": [
+        "BeautyMatter",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "dae027a2826c77",
+      "title": "Cosmoprof Asia 2026: Four Trends Shaping Asian Beauty",
+      "titleOriginal": "Cosmoprof Asia 2026: Four Trends Shaping Asian Beauty",
+      "summary": "Cosmoprof Asia 2026: Four Trends Shaping Asian Beauty",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "BeautyMatter",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-04T00:10:29+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5CMVRMWnhrTlF2WHRMNURLTUZadnlrRU5MbWI5RWdZT1hPQ20zOUk3MUE4OFRVeVQxemJOM0tCd2pFUjBjanRfQVNJS1FIVFU4elc3cHNQVmtPZFNDTW5VUW5BSQ?oc=5",
+      "companies": [],
+      "tags": [
+        "BeautyMatter",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "0ff21e8f385f4b",
+      "title": "Africa's Beauty Trade Shows: Growth, Global Demand, and Barriers",
+      "titleOriginal": "Africa's Beauty Trade Shows: Growth, Global Demand, and Barriers",
+      "summary": "Africa's Beauty Trade Shows: Growth, Global Demand, and Barriers",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "BeautyMatter",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-04T00:10:28+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQ1M0ZXl2RThMak5sVE4zbFZBRUVsVUpkZmVUS0xfalRRTTN5ck1HVUdLeUczQWd0elB3ZTBhb2NremxObGdxeDlmZS05WWV6aUk1WnZhNEs0MmZVMmRhbnp4UUtQdTdlXzZNUllpZnJUV1lGQmcxaF9USWZuTzZQM01uTmg1ZTFOM1l1d3ltS3c?oc=5",
+      "companies": [],
+      "tags": [
+        "BeautyMatter",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
     {
       "id": "b6dc6e9d125bd9",
       "title": "2026 Week 49: Beauty Brand and Product Launches",
@@ -158,6 +254,70 @@
         "impact": 6,
         "magnitude": 6,
         "china": 10,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "d7704cf6039d64",
+      "title": "一家化妆品公司，花了1000万欧元买Token",
+      "titleOriginal": "一家化妆品公司，花了1000万欧元买Token",
+      "summary": "一家化妆品公司，花了1000万欧元买Token",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "36Kr",
+      "sourceTier": "B",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-03T08:25:00+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA0SWJrYkw0T3BPU2pLdTEyMGpSYXQ2QkJQTlVoLTJNV0JBa3JYQzhJamI2UXFfY0x3d2ZxOTA4eFhMbWFMc2k1SGlqakFzQQ?oc=5",
+      "companies": [],
+      "tags": [
+        "36Kr",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "c6af0770a39d09",
+      "title": "低至5元，美妆直播间定制“爆单”骗局？",
+      "titleOriginal": "低至5元，美妆直播间定制“爆单”骗局？",
+      "summary": "低至5元，美妆直播间定制“爆单”骗局？",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "36Kr",
+      "sourceTier": "B",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-03T08:13:00+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBEVklsQVVPSXJPRy1tVlBmTEplNnplbTJ1YXlRQkdaWFUzT2pwTWdGckN1XzNocWFTYnZzTndYSmZKRm9OTEF6SXNIcGdtUQ?oc=5",
+      "companies": [],
+      "tags": [
+        "36Kr",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
         "novelty": 6,
         "actionability": 6
       }
@@ -421,166 +581,6 @@
         "china": 10,
         "novelty": 8,
         "actionability": 10
-      }
-    },
-    {
-      "id": "3ae7a6109cb105",
-      "title": "Global Wellness Economy Hits $7.5 Trillion as Beauty Leads Growth",
-      "titleOriginal": "Global Wellness Economy Hits $7.5 Trillion as Beauty Leads Growth",
-      "summary": "Global Wellness Economy Hits $7.5 Trillion as Beauty Leads Growth",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "BeautyMatter",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-02T11:52:22+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxQlA5SHZZbkRWeDNCT3lIYzdSdE1MbDVtSnRxNTVwVkpOSUxPREpiaU9KUnlxdTZiQmtyM3RDVmZRM244eEprWW44OC12aE9GMDFaRFlIVzExTGxxbFV4NWs1cDA4RnFZWHFNTEJTaW0?oc=5",
-      "companies": [],
-      "tags": [
-        "BeautyMatter",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 9,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "5f882915aaa38e",
-      "title": "How Beauty Brands Are Investing in Black Consumer Loyalty",
-      "titleOriginal": "How Beauty Brands Are Investing in Black Consumer Loyalty",
-      "summary": "How Beauty Brands Are Investing in Black Consumer Loyalty",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "BeautyMatter",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-02T11:52:22+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVktva1ZkRWs1ZDZRWjI3aVcxdHVCZHBpa2Vaa1FrOVdLT3ZBaGFSbXB0R0dRVTFUemVoQUFpdFViLUlQWFhCTm5mdldkQ0h5SGstTlFlZkZzNzVQcVh6OFdudzV6WFJVai0yQUZQZVpNZDNPVVJ5ZFdENldwaUtUMlVFYkl6STZNTmY5LXFQVmdpZy1OSUE?oc=5",
-      "companies": [],
-      "tags": [
-        "BeautyMatter",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "98eb507521f3ea",
-      "title": "2027 Beauty Trends: AI Forecasts Skincare, Makeup, and Haircare",
-      "titleOriginal": "2027 Beauty Trends: AI Forecasts Skincare, Makeup, and Haircare",
-      "summary": "2027 Beauty Trends: AI Forecasts Skincare, Makeup, and Haircare",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "BeautyMatter",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-02T11:52:22+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPanQ1VDk4d3oxeUk3SDB5N2dSRHlqZGlBMDFZR3FCa1M2YWx2R0ZSOXFtVmx6dlJvNXdZTFktWk91Q1B6YlNFUWZjRzNjTTVSRUZDcmhnQjgzaWM0c1Q1bXlpeGJMY0ZvN3I0MEMzTlY5LWs5MGdUVWEwdVpsY2k1QWN6QnlYem14NmFvaDV3c2pQbVlKaUF2RkRmdw?oc=5",
-      "companies": [],
-      "tags": [
-        "BeautyMatter",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "cb65a8301a9f18",
-      "title": "Sephora Outpaces Ulta Beauty Across October 2026 Sales Categories",
-      "titleOriginal": "Sephora Outpaces Ulta Beauty Across October 2026 Sales Categories",
-      "summary": "Sephora Outpaces Ulta Beauty Across October 2026 Sales Categories",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "financials",
-      "source": "BeautyMatter",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-02T11:52:22+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qWDd6b1FQb1JQXzNaZkpnbzctNHI4NFhQcTdLdUdCWkRRdHBUdUtwUXB3WEJtOHdvSjl6QkFmdHFlN1EzRkthQ0Q4Ul9vdW5lako1VzVLZjBSYVQ2TEhhWlQ1Zk81ajNvdUJHT2ZFR0VOTDA0dkY2bVZrb00?oc=5",
-      "companies": [],
-      "tags": [
-        "BeautyMatter",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 8,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 8
-      }
-    },
-    {
-      "id": "e22c1a6cb6d042",
-      "title": "Sephora Appoints Artemis Patrick as President and CEO of Americas",
-      "titleOriginal": "Sephora Appoints Artemis Patrick as President and CEO of Americas",
-      "summary": "Sephora Appoints Artemis Patrick as President and CEO of Americas",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "people",
-      "source": "Global Cosmetics News",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-02T06:01:02+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYm95RDE2TlMyNXhxZGRTY0VNd1F3bTQxMmxFVzZnbXhIbjZDcHdMS2doZi1GZW9lR1pmRGM0YncxbkNYODY0OUdOQnVqaXV6Tm9pOE93M2tndWRqTkRXaE05ZmV4S1BleEpJVURwY0kzczNMMG0xa3dEVnFfUFJjcG1ZTFhNOExvQnlwMDNpbTVablVqdGM2cm0wVnExbHZWNVA2SQ?oc=5",
-      "companies": [],
-      "tags": [
-        "Global Cosmetics News",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 8,
-        "actionability": 6
       }
     }
   ]
