@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generatedAt": "2026-12-04T01:11:05.463505+00:00",
+  "generatedAt": "2026-12-04T01:28:15.645709+00:00",
   "items": [
     {
       "id": "5ec0c6da69fa58",
@@ -355,6 +355,38 @@
       }
     },
     {
+      "id": "bfdefb4681b27c",
+      "title": "Tate McRae’s first fragrance generated a 100,000-person waitlist, single-day sellout",
+      "titleOriginal": "Tate McRae’s first fragrance generated a 100,000-person waitlist, single-day sellout",
+      "summary": "Tate McRae’s first fragrance generated a 100,000-person waitlist, single-day sellout",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "Glossy",
+      "sourceTier": "B",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-03T05:01:27+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV01QeUpWRjB6cFF3V0d2WURpcDU0aWhqQTMybEpSeFpOR3VzNkxnS25xQTNJNTd3NGxGaDNzWlZRUkMxTmxGQTFnU2tabEYxVkFla192NmhlUXZuV0JkeDRMbXQ5WFBndFBsb2JfN1RpNmdVdThLSDNkUzYtanJ1TTBweDA3SUxUYk53Sk8zbGVnQ1lYSjd6WmRUVUJxVk5UMm03U3JtR3dXbmtzcnV5NA?oc=5",
+      "companies": [],
+      "tags": [
+        "Glossy",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 8,
+        "actionability": 6
+      }
+    },
+    {
       "id": "dc26176e034f92",
       "title": "从千元香水到百元线香，闻献还是资本当初看中的生意吗？",
       "titleOriginal": "从千元香水到百元线香，闻献还是资本当初看中的生意吗？",
@@ -544,43 +576,6 @@
         "china": 3,
         "novelty": 8,
         "actionability": 6
-      }
-    },
-    {
-      "id": "f8d77f3f25c8dc",
-      "title": "林清轩：VOLUNTARY ANNOUNCEMENT ACQUISITION OF THE \"DR.SKIMO\" BRAND",
-      "titleOriginal": "VOLUNTARY ANNOUNCEMENT ACQUISITION OF THE \"DR.SKIMO\" BRAND",
-      "summary": "林清轩（02657）在港交所披露：VOLUNTARY ANNOUNCEMENT ACQUISITION OF THE \"DR.SKIMO\" BRAND。",
-      "why": "林清轩（02657）的港交所法定公告，属于可直接核验的一手披露。",
-      "analysis": {
-        "impact": "待 AI 生成：提炼业绩、资本动作或管理层变化对公司经营的影响。",
-        "watch": "待 AI 生成：关注后续业绩说明会、经营数据与市场反馈。"
-      },
-      "category": "deals",
-      "source": "港交所披露易（法定公告）",
-      "sourceTier": "A",
-      "verification": "official",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-02T19:44:00+08:00",
-      "publishedLabel": "最近 7 天",
-      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1202/2026120202171.pdf",
-      "companies": [
-        "林清轩"
-      ],
-      "tags": [
-        "林清轩",
-        "02657",
-        "上市公司公告",
-        "官方信源"
-      ],
-      "baseScore": 88,
-      "priorityDisclosure": true,
-      "signals": {
-        "impact": 10,
-        "magnitude": 9,
-        "china": 10,
-        "novelty": 8,
-        "actionability": 10
       }
     }
   ]
