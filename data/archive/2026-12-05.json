@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generatedAt": "2026-12-05T04:45:28.320303+00:00",
+  "generatedAt": "2026-12-05T07:57:49.298895+00:00",
   "items": [
     {
       "id": "9133e02aa90a69",
@@ -32,6 +32,38 @@
         "china": 3,
         "novelty": 6,
         "actionability": 8
+      }
+    },
+    {
+      "id": "afff59596838d2",
+      "title": "L’Oréal Cuts Jobs Across Three US Luxury Cosmetics Brands",
+      "titleOriginal": "L’Oréal Cuts Jobs Across Three US Luxury Cosmetics Brands",
+      "summary": "L’Oréal Cuts Jobs Across Three US Luxury Cosmetics Brands",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "Global Cosmetics News",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-04T06:01:38+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNemJrNkJuNmVzaDRFb2hORWRZNk1aYlpOUHo1OUNtR2FCeEstQ0F0M2tCX1dCQnZuVlZwSWJod1AyNVdiU09tRWdVSUNMZXE5aGpmVDZPNFFfT0FJTkljR0xhTE9iUUx4NlNEOU0taDc4SlRDTE4wa0R1LTRGSFhzN01Xek9fTEtSaV9OajNjMUJUU1NfT1hQUA?oc=5",
+      "companies": [],
+      "tags": [
+        "Global Cosmetics News",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
       }
     },
     {
@@ -160,38 +192,6 @@
         "china": 3,
         "novelty": 8,
         "actionability": 6
-      }
-    },
-    {
-      "id": "861f9be380fdb8",
-      "title": "雅诗兰黛、宝洁又裁员了",
-      "titleOriginal": "雅诗兰黛、宝洁又裁员了",
-      "summary": "雅诗兰黛、宝洁又裁员了",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "financials",
-      "source": "聚美丽",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-21T05:17:26+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRbzF2RnhiY0pscEU0dzh0X3RjUkZpQndWczI0MmdPNk1PdEd6YzlBak1vY0Z6V2doU0x0MXROTWRNSGdxN09iWTE5bllpQWs2ZzZj?oc=5",
-      "companies": [],
-      "tags": [
-        "聚美丽",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 8,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 8
       }
     },
     {
