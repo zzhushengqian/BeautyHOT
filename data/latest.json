@@ -1,7 +1,199 @@
 {
-  "date": "2026-12-04",
-  "generatedAt": "2026-12-04T11:41:20.514981+00:00",
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T04:45:28.320303+00:00",
   "items": [
+    {
+      "id": "9133e02aa90a69",
+      "title": "Is L’Oréal cutting jobs at Urban Decay, IT Cosmetics and Youth to the People?",
+      "titleOriginal": "Is L’Oréal cutting jobs at Urban Decay, IT Cosmetics and Youth to the People?",
+      "summary": "Is L’Oréal cutting jobs at Urban Decay, IT Cosmetics and Youth to the People?",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "regulation",
+      "source": "Cosmetics Business",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-04T12:28:48+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTEdkdVpDYWlpd1VRbXJETmxkM0w2WUhmQXRGUFJYc3NURW13STlWSUpFMEJjVUdXb0tpc2ZzYkNQX1RUVGVwbV9remJsbV9CU2dUX21FeWxzNklBbGhubG1FOHRfY29odVlWTU5KSVk5LWVHRV9rMnNTTWhCcEZjR3c1NFhmQXg5ZTlMTkw3eEVHMVhQSXYxVkM2c3FaaTVRWlE?oc=5",
+      "companies": [],
+      "tags": [
+        "Cosmetics Business",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 8,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 8
+      }
+    },
+    {
+      "id": "a5f3cd9b73ff5d",
+      "title": "Target Beauty Studio Bestsellers Reveal the Power of Minis",
+      "titleOriginal": "Target Beauty Studio Bestsellers Reveal the Power of Minis",
+      "summary": "Target Beauty Studio Bestsellers Reveal the Power of Minis",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "BeautyMatter",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-04T00:10:29+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBscnlOUjJEX1dDbkRvWTVyV2p0dnk4WC00b05KeGVpZjgtV2prMkZuR2gtUmVrM3lPVDZPcXVqMVFHckhPTUJBbFJTbUZGbUwwa0JPMmtsT0h2TERBSnUtcGZUeWtaR09vOHd1STA4SFZCbkhOd2MtemVJZGtaLW8?oc=5",
+      "companies": [],
+      "tags": [
+        "BeautyMatter",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "8b09a329b12675",
+      "title": "Ulta Beauty signs on as the NFL's first exclusive beauty retail partner",
+      "titleOriginal": "Ulta Beauty signs on as the NFL's first exclusive beauty retail partner",
+      "summary": "Ulta Beauty signs on as the NFL's first exclusive beauty retail partner",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "channels",
+      "source": "Glossy",
+      "sourceTier": "B",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-03T22:11:36+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLVFZZVVsLU9vQzRlS2VIUjljV0VhWWJpd0lpbTZsZlBNeW5FZzZ2SU9IT2tEeUJ2dW5MbVRZczA5RmhKTzRjd2tMbnNadDZmZlJoUFdaWEpTOWRWYTlHZnNuRXdGcklqR2dtRU9UbEVoQTVOdmJQMm9PQXNrS3lHOWI5TE1QcXJqTll1UE5udzhrRnJvN2ZPSGRVcmR2bFE4dWc?oc=5",
+      "companies": [],
+      "tags": [
+        "Glossy",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 8,
+        "actionability": 8
+      }
+    },
+    {
+      "id": "23658e4cdf5728",
+      "title": "Cosmetics Business predicts the top 5 beauty trends for 2027 in new report",
+      "titleOriginal": "Cosmetics Business predicts the top 5 beauty trends for 2027 in new report",
+      "summary": "Cosmetics Business predicts the top 5 beauty trends for 2027 in new report",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "Cosmetics Business",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-03T07:18:10+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNWQtSExkS2hiMl9Ka1VEM1lTREJlY1JUbXdPWHZKb0Mtam5KLWpmeVJlb19ZdzI4Q0duWW13SUdpTHo4T2s5c1RPUGdNQTF3ZW5GclJ0N3dtTS1RempOOWxIMEFHVy00WWNBRDJ2N2lLTllXUFdtVVMyVjdmUHh1OUxNdnJIdFAxcHZn?oc=5",
+      "companies": [],
+      "tags": [
+        "Cosmetics Business",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 8,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "882ba05fe948f5",
+      "title": "7 November beauty launches to know",
+      "titleOriginal": "7 November beauty launches to know",
+      "summary": "7 November beauty launches to know",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "products",
+      "source": "Cosmetics Business",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-11-27T12:20:50+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12NEViSm1BbzEtcS04WXpaYjJPazZWcW9SblZsRG5BV0tfeFU4Q044bUZ1cEhlOGtMWlhNbnd6ZURFRDhJS2I4eHN5ZlZNdWpmRWh4VjVPdUpOWk92NWx2c0NoWGJTcXNKWjNwaE1qaw?oc=5",
+      "companies": [],
+      "tags": [
+        "Cosmetics Business",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 8,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "861f9be380fdb8",
+      "title": "雅诗兰黛、宝洁又裁员了",
+      "titleOriginal": "雅诗兰黛、宝洁又裁员了",
+      "summary": "雅诗兰黛、宝洁又裁员了",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "financials",
+      "source": "聚美丽",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-11-21T05:17:26+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRbzF2RnhiY0pscEU0dzh0X3RjUkZpQndWczI0MmdPNk1PdEd6YzlBak1vY0Z6V2doU0x0MXROTWRNSGdxN09iWTE5bllpQWs2ZzZj?oc=5",
+      "companies": [],
+      "tags": [
+        "聚美丽",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 8,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 8
+      }
+    },
     {
       "id": "5ec0c6da69fa58",
       "title": "Beauty’s Tech Frontier: 2026’s Best Breakthrough Technology",
@@ -384,198 +576,6 @@
         "china": 3,
         "novelty": 6,
         "actionability": 6
-      }
-    },
-    {
-      "id": "a877716991678b",
-      "title": "Shark Beauty Unveils Travel Hair Dryer",
-      "titleOriginal": "Shark Beauty Unveils Travel Hair Dryer",
-      "summary": "Shark Beauty Unveils Travel Hair Dryer",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "WWD",
-      "sourceTier": "B",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-01T13:01:19+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaDRfc2pVMkYtQXRoLVpEbWZhWTJ3N0pEMmZXeUpYd2pQLUMtaDlyY2dJdUI2SmI2ei1LRm5ZQUlWcXJkSUcybUtPd3BKMUpNcjBqUDJ5OXFCbm9CTFV2enpLUmVIUjNrVV9hZU1od2ZTdEhvX3NpcmVOa05HOG9zUWYwc3hYRzMweTB0bw?oc=5",
-      "companies": [],
-      "tags": [
-        "WWD",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "f0bb23cb638074",
-      "title": "全球美妆十强巨额收购两大知名香水品牌",
-      "titleOriginal": "全球美妆十强巨额收购两大知名香水品牌",
-      "summary": "全球美妆十强巨额收购两大知名香水品牌",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "deals",
-      "source": "聚美丽",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-01T02:34:01+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HUGJsOG1pWmxGZW1RRllibE0wVE9QNEY1elgyQ0RDU29QdUVWN09XRmxEUEJFNFhzb0s4UG9UZTUzQ2lkODIzd2NweEdYcUhrMmhKTQ?oc=5",
-      "companies": [],
-      "tags": [
-        "聚美丽",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 8,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 8,
-        "actionability": 8
-      }
-    },
-    {
-      "id": "750112419c37d9",
-      "title": "Biofarma Group to Increase Stake in Cura Beauty to 70%",
-      "titleOriginal": "Biofarma Group to Increase Stake in Cura Beauty to 70%",
-      "summary": "Biofarma Group to Increase Stake in Cura Beauty to 70%",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "deals",
-      "source": "BeautyMatter",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-03T16:24:32+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc2dqS29BZUJnVndmYWx2T01RVzBoOUhpdTF3YTJGbDJPSzctS2dlSGdpT05xX2xGLW9vdHBkWUVRQ0R3TnF3ejM2ZVVkLXhmenlEVEVkMDcyaTA2aUhlTmxzUWdfSmlTZFBnZTVuU1F5b0g1QXhaQ0RHRDI2MEFOVmk4dXFNSkttUE5tMzdyYlc?oc=5",
-      "companies": [],
-      "tags": [
-        "BeautyMatter",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 8,
-        "magnitude": 9,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 8
-      }
-    },
-    {
-      "id": "d7704cf6039d64",
-      "title": "一家化妆品公司，花了1000万欧元买Token",
-      "titleOriginal": "一家化妆品公司，花了1000万欧元买Token",
-      "summary": "一家化妆品公司，花了1000万欧元买Token",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "36Kr",
-      "sourceTier": "B",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-03T08:25:00+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA0SWJrYkw0T3BPU2pLdTEyMGpSYXQ2QkJQTlVoLTJNV0JBa3JYQzhJamI2UXFfY0x3d2ZxOTA4eFhMbWFMc2k1SGlqakFzQQ?oc=5",
-      "companies": [],
-      "tags": [
-        "36Kr",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "c6af0770a39d09",
-      "title": "低至5元，美妆直播间定制“爆单”骗局？",
-      "titleOriginal": "低至5元，美妆直播间定制“爆单”骗局？",
-      "summary": "低至5元，美妆直播间定制“爆单”骗局？",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "36Kr",
-      "sourceTier": "B",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-03T08:13:00+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBEVklsQVVPSXJPRy1tVlBmTEplNnplbTJ1YXlRQkdaWFUzT2pwTWdGckN1XzNocWFTYnZzTndYSmZKRm9OTEF6SXNIcGdtUQ?oc=5",
-      "companies": [],
-      "tags": [
-        "36Kr",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "d091d061e16897",
-      "title": "Axight Enters South Korean Cosmetics Manufacturing Sector Alongside Macquarie",
-      "titleOriginal": "Axight Enters South Korean Cosmetics Manufacturing Sector Alongside Macquarie",
-      "summary": "Axight Enters South Korean Cosmetics Manufacturing Sector Alongside Macquarie",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "supply-chain",
-      "source": "Global Cosmetics News",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-03T06:00:25+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNnpvcTZqTkRNRkRoSTQxWEw2V09pSGNnWjJZV3FqUnpuTmRFZDIzdnNnR0xqS1Q1dnFEZmNsUnR3X05EOVkzSHdKMEctaFBCbGl6SGZkOHFsd2ZmaVJDVGtLa2RLbEx4ZmVNeV9Ybk80SjVBNHNyeUhxekpZY0FxN2lEMVZ2VkhiSkhKNmVsbVNQQ0Q4U3Jld0plaEpoRjB3ZkotRzQxVzVWY1I0Zi1ONWI1aHc?oc=5",
-      "companies": [],
-      "tags": [
-        "Global Cosmetics News",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 8
       }
     }
   ]
