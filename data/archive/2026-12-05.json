@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generatedAt": "2026-12-05T07:57:49.298895+00:00",
+  "generatedAt": "2026-12-05T08:25:59.078771+00:00",
   "items": [
     {
       "id": "9133e02aa90a69",
@@ -128,6 +128,38 @@
         "china": 3,
         "novelty": 8,
         "actionability": 8
+      }
+    },
+    {
+      "id": "0861f944703353",
+      "title": "斥资1000万欧元布局Token 这家化妆品公司引领美妆行业数字资产新趋势",
+      "titleOriginal": "斥资1000万欧元布局Token 这家化妆品公司引领美妆行业数字资产新趋势",
+      "summary": "斥资1000万欧元布局Token 这家化妆品公司引领美妆行业数字资产新趋势",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "36Kr",
+      "sourceTier": "B",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-03T08:25:00+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5XWGVXR192ZVFQUFh5Sk5Gd3ZXQnNWY3pwWG40TEpnd1hvNUJPTjF4by00OUZZN3ZfWVBvdW1CZHdZVlNPblRMcVE2cGxuZnhoSFpz?oc=5",
+      "companies": [],
+      "tags": [
+        "36Kr",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
       }
     },
     {
@@ -543,38 +575,6 @@
         "magnitude": 6,
         "china": 3,
         "novelty": 8,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "e6ba7a4dc5a740",
-      "title": "Sephora promotes Artemis Patrick to President and CEO, Americas",
-      "titleOriginal": "Sephora promotes Artemis Patrick to President and CEO, Americas",
-      "summary": "Sephora promotes Artemis Patrick to President and CEO, Americas",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "people",
-      "source": "Cosmetics Business",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-02T12:17:43+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN082SUt6VjdkWWc3YTlEWDZzc3ZVYXQxOW5Bcmx1ZnBVZEZSak1WZC00WnNsX2pITDlzUmdBM3ZVRV93WUFON3VZbzNkU2dad3hCRWVkYzRCVllQVnFNaXc2SUZHR0hQT1c3VjRqZktQa0pJMW1fUXBKVnFvTGVtOGJXRnlBQTRLUW1NX0k1dF9VcWpCZG1R?oc=5",
-      "companies": [],
-      "tags": [
-        "Cosmetics Business",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
         "actionability": 6
       }
     }
