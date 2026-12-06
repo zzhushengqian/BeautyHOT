@@ -1,7 +1,39 @@
 {
-  "date": "2026-12-05",
-  "generatedAt": "2026-12-05T08:25:59.078771+00:00",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T04:19:38.517601+00:00",
   "items": [
+    {
+      "id": "2343a15e07b798",
+      "title": "Ulta Beauty's Exclusive NFL Partnership: A New Growth Strategy",
+      "titleOriginal": "Ulta Beauty's Exclusive NFL Partnership: A New Growth Strategy",
+      "summary": "Ulta Beauty's Exclusive NFL Partnership: A New Growth Strategy",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "channels",
+      "source": "BeautyMatter",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-04T19:22:55+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBVHdRampxdE9KcV9haGpiM1pZM0V4RnplTmtVWTJjRDE0T1o4RUJsNkdsR3VKZm9BRGlsWkxza3R0dWl6RUxLTW5mRzRqa0ZvaERYSkdXLV9fMDROZ0FnUFYtRkxoT2hQcWp3czk1eE9SanFlVVhZ?oc=5",
+      "companies": [],
+      "tags": [
+        "BeautyMatter",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 8,
+        "actionability": 8
+      }
+    },
     {
       "id": "9133e02aa90a69",
       "title": "Is L’Oréal cutting jobs at Urban Decay, IT Cosmetics and Youth to the People?",
@@ -535,38 +567,6 @@
       "companies": [],
       "tags": [
         "Glossy",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 8,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "0384d3c755ef0a",
-      "title": "L’Oréal’s first Gucci Beauty launch is coming in 2027",
-      "titleOriginal": "L’Oréal’s first Gucci Beauty launch is coming in 2027",
-      "summary": "L’Oréal’s first Gucci Beauty launch is coming in 2027",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "products",
-      "source": "Cosmetics Business",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-02T12:52:43+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVS1UWnJqYnM1VHlmMjBrR3pPbVowc0szaTVxbmRENnBUM3YxRmpkVWxNMW53Q3FOODRKLVRpYng3QVRacU80T1hYeEMxcUxTT19sbUVqNURYODNjZzZGZE1hbERzWTRla1hCWWRTTXA4TEVRcWw0R3N2V1NSR3h5eEZ5QUJ0akFjLWhEMQ?oc=5",
-      "companies": [],
-      "tags": [
-        "Cosmetics Business",
         "自动采集"
       ],
       "baseScore": 60,
