@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generatedAt": "2026-12-07T04:41:51.398047+00:00",
+  "generatedAt": "2026-12-07T08:27:44.851481+00:00",
   "items": [
     {
       "id": "db0df3eb21e018",
@@ -31,6 +31,38 @@
         "magnitude": 9,
         "china": 3,
         "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "a56e2135faeb94",
+      "title": "A New Beauty Standard: Best Breakthrough Brands",
+      "titleOriginal": "A New Beauty Standard: Best Breakthrough Brands",
+      "summary": "A New Beauty Standard: Best Breakthrough Brands",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "BeautyMatter",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-06T19:07:51+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWEY1SlN2Nm96ZVc1SThQdm1HRDJuTkphTTdEOVB0c3hSMm02US13czVhRzhzMmRvZjJaZV9DYjJkVHdxRTB0VkpOaDF1VzdWYTRlVlFQYkt6TFc0Q08wbXFiZHdIZmxaUGRqZHJMX2JSLTRFVUNCUFlSQ19qTkNLWVlpcHg4ZDQ?oc=5",
+      "companies": [],
+      "tags": [
+        "BeautyMatter",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 8,
         "actionability": 6
       }
     },
@@ -131,32 +163,32 @@
       }
     },
     {
-      "id": "fbcbd03adbd1ed",
-      "title": "F1 Academy, Sephora Team Up for a Victory Lap in NYC",
-      "titleOriginal": "F1 Academy, Sephora Team Up for a Victory Lap in NYC",
-      "summary": "F1 Academy, Sephora Team Up for a Victory Lap in NYC",
+      "id": "aab3c6b5002af4",
+      "title": "Ulta Beauty Reports 7.8% Sales Growth and Raises Full-Year 2026 Outlook",
+      "titleOriginal": "Ulta Beauty Reports 7.8% Sales Growth and Raises Full-Year 2026 Outlook",
+      "summary": "Ulta Beauty Reports 7.8% Sales Growth and Raises Full-Year 2026 Outlook",
       "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
       "analysis": {
         "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
         "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
       },
-      "category": "channels",
-      "source": "WWD",
-      "sourceTier": "B",
+      "category": "financials",
+      "source": "Global Cosmetics News",
+      "sourceTier": "C",
       "verification": "reported",
       "sourceCount": 1,
-      "publishedAt": "2026-12-03T19:15:01+00:00",
+      "publishedAt": "2026-12-04T06:01:38+00:00",
       "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRjRZUmsyNmxsSE5NUVozOW9VREpVcGM2aHBENXJBZ3RWRkpkbGdTSDBmU0d4QnNwd0JvZ0lzTnhwVnpOempQQk9DTVloQVlCb0pyUDZpbG9hNWhsNndlbE8yYmU3OWI1REYtYk5SM0M0dGdBR0xuUGwzNmhkbEU3RDJTdkxocklwT25pN204Zw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONXA0MG1YOUljRUlzME51ZVdkWU5ROUN4VnJQcEFiamV5c3pXX1hQQ2h1dUFETzN3SFp1QkhKT3FYS0JhT3lqeXRUMDRMZkNXNDBISW1mdVpUT2s5QXJrb0k2S2VhUS1uVTVlWlFWM3N4ZVAyVWhqQ0Fjd01aQzdFbzMtZnNfMWZCeUZaUGg0TVhHWmtIR3ZMUEIxb1pEdjEwT3pqOWNVbHFKeDA?oc=5",
       "companies": [],
       "tags": [
-        "WWD",
+        "Global Cosmetics News",
         "自动采集"
       ],
       "baseScore": 60,
       "signals": {
-        "impact": 6,
-        "magnitude": 6,
+        "impact": 8,
+        "magnitude": 9,
         "china": 3,
         "novelty": 6,
         "actionability": 8
@@ -192,6 +224,70 @@
         "china": 3,
         "novelty": 6,
         "actionability": 6
+      }
+    },
+    {
+      "id": "6c842af387f0c3",
+      "title": "Global Cosmetics News – Weekly Review",
+      "titleOriginal": "Global Cosmetics News – Weekly Review",
+      "summary": "Global Cosmetics News – Weekly Review",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "Global Cosmetics News",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-11-28T06:01:34+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPM296eFhqaGdUdDJ1MmNwSUdKRlJVSElheVBHOTFTRzlVamVWVEhaZi1SQVhxSUYyR1VMN0dKcDQzb3BtZUtPR3RNN3Z1RmJvOGpWVGEzaTlpWlktejVFWVJLN3JHRUh2X2ZrOE9vbEV3VkNWUkt1bi16UWEyUi16bzNVTkgxblA1WkZ3TnIyQklYNExFU2lHVGR3?oc=5",
+      "companies": [],
+      "tags": [
+        "Global Cosmetics News",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 8,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "fbcbd03adbd1ed",
+      "title": "F1 Academy, Sephora Team Up for a Victory Lap in NYC",
+      "titleOriginal": "F1 Academy, Sephora Team Up for a Victory Lap in NYC",
+      "summary": "F1 Academy, Sephora Team Up for a Victory Lap in NYC",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "channels",
+      "source": "WWD",
+      "sourceTier": "B",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-03T19:15:01+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRjRZUmsyNmxsSE5NUVozOW9VREpVcGM2aHBENXJBZ3RWRkpkbGdTSDBmU0d4QnNwd0JvZ0lzTnhwVnpOempQQk9DTVloQVlCb0pyUDZpbG9hNWhsNndlbE8yYmU3OWI1REYtYk5SM0M0dGdBR0xuUGwzNmhkbEU3RDJTdkxocklwT25pN204Zw?oc=5",
+      "companies": [],
+      "tags": [
+        "WWD",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 8
       }
     },
     {
@@ -471,102 +567,6 @@
       "companies": [],
       "tags": [
         "BeautyMatter",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "dae027a2826c77",
-      "title": "Cosmoprof Asia 2026: Four Trends Shaping Asian Beauty",
-      "titleOriginal": "Cosmoprof Asia 2026: Four Trends Shaping Asian Beauty",
-      "summary": "Cosmoprof Asia 2026: Four Trends Shaping Asian Beauty",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "BeautyMatter",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-04T00:10:29+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5CMVRMWnhrTlF2WHRMNURLTUZadnlrRU5MbWI5RWdZT1hPQ20zOUk3MUE4OFRVeVQxemJOM0tCd2pFUjBjanRfQVNJS1FIVFU4elc3cHNQVmtPZFNDTW5VUW5BSQ?oc=5",
-      "companies": [],
-      "tags": [
-        "BeautyMatter",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "0ff21e8f385f4b",
-      "title": "Africa's Beauty Trade Shows: Growth, Global Demand, and Barriers",
-      "titleOriginal": "Africa's Beauty Trade Shows: Growth, Global Demand, and Barriers",
-      "summary": "Africa's Beauty Trade Shows: Growth, Global Demand, and Barriers",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "BeautyMatter",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-04T00:10:28+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQ1M0ZXl2RThMak5sVE4zbFZBRUVsVUpkZmVUS0xfalRRTTN5ck1HVUdLeUczQWd0elB3ZTBhb2NremxObGdxeDlmZS05WWV6aUk1WnZhNEs0MmZVMmRhbnp4UUtQdTdlXzZNUllpZnJUV1lGQmcxaF9USWZuTzZQM01uTmg1ZTFOM1l1d3ltS3c?oc=5",
-      "companies": [],
-      "tags": [
-        "BeautyMatter",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "1e96bbb82e8055",
-      "title": "Amazon’s 10 Biggest Beauty Winners During Cyber 5",
-      "titleOriginal": "Amazon’s 10 Biggest Beauty Winners During Cyber 5",
-      "summary": "Amazon’s 10 Biggest Beauty Winners During Cyber 5",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "WWD",
-      "sourceTier": "B",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-03T21:05:04+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNnJBSHRIeGtlREU3RlN3SGFWLXE5SW9MZXliZ2ZaRHBRTnZfaFhsbTFCOTVHSHVnMl9OcnZCU19nR0FYbXZiZnQxb2ZKXzRrRzBqSXk4QlNBQzdWMml2OFdhMDQ5MnR4X25SZnZzNUQ1TWFBMTRBZzZRczJtMGdJNjZTZEIyLUVWV1gwSW0wMkZ2N24xYlhWX2hmMUIwZWFRclRhRVV3?oc=5",
-      "companies": [],
-      "tags": [
-        "WWD",
         "自动采集"
       ],
       "baseScore": 60,
