@@ -1,7 +1,39 @@
 {
   "date": "2026-12-08",
-  "generatedAt": "2026-12-08T08:39:42.502337+00:00",
+  "generatedAt": "2026-12-08T10:59:17.041959+00:00",
   "items": [
+    {
+      "id": "00e7086776c1ec",
+      "title": "自组装短肽掀起结构护肤革命，中国原创科技攀登美妆产业珠峰",
+      "titleOriginal": "自组装短肽掀起结构护肤革命，中国原创科技攀登美妆产业珠峰",
+      "summary": "自组装短肽掀起结构护肤革命，中国原创科技攀登美妆产业珠峰",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "36Kr",
+      "sourceTier": "B",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-08T08:47:29+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAzamhCeU9QaWVnUldLZmU0eVpzc2FjV2lCdllpT2NrNy1DQ1J6ZjB5bzdiYVNHUnhLcWZEa0o5UXJ3cDhwTWNQTHB0d2hCZw?oc=5",
+      "companies": [],
+      "tags": [
+        "36Kr",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 10,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
     {
       "id": "9276339e6d01e6",
       "title": "Pinterest Predicts 2027: 10 Trends Shaping the Beauty Industry",
@@ -192,6 +224,38 @@
         "china": 3,
         "novelty": 6,
         "actionability": 8
+      }
+    },
+    {
+      "id": "19ce3c68e27296",
+      "title": "2599元！华熙生物旗下品牌推出天价面霜",
+      "titleOriginal": "2599元！华熙生物旗下品牌推出天价面霜",
+      "summary": "2599元！华熙生物旗下品牌推出天价面霜",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "品观",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-11-25T13:43:34+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE92UUtfWWFqVnQzN3dJZW9aejR0bUxFNW4xSllYZEIyVkJ5N1NLaUppLXRTbTloVFpHMHlMRmpGYnlZMnNwcmVYSkZReU8?oc=5",
+      "companies": [],
+      "tags": [
+        "品观",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 8,
+        "actionability": 6
       }
     },
     {
@@ -512,70 +576,6 @@
         "china": 3,
         "novelty": 8,
         "actionability": 8
-      }
-    },
-    {
-      "id": "9133e02aa90a69",
-      "title": "Is L’Oréal cutting jobs at Urban Decay, IT Cosmetics and Youth to the People?",
-      "titleOriginal": "Is L’Oréal cutting jobs at Urban Decay, IT Cosmetics and Youth to the People?",
-      "summary": "Is L’Oréal cutting jobs at Urban Decay, IT Cosmetics and Youth to the People?",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "regulation",
-      "source": "Cosmetics Business",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-04T12:28:48+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTEdkdVpDYWlpd1VRbXJETmxkM0w2WUhmQXRGUFJYc3NURW13STlWSUpFMEJjVUdXb0tpc2ZzYkNQX1RUVGVwbV9remJsbV9CU2dUX21FeWxzNklBbGhubG1FOHRfY29odVlWTU5KSVk5LWVHRV9rMnNTTWhCcEZjR3c1NFhmQXg5ZTlMTkw3eEVHMVhQSXYxVkM2c3FaaTVRWlE?oc=5",
-      "companies": [],
-      "tags": [
-        "Cosmetics Business",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 8,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 8
-      }
-    },
-    {
-      "id": "afff59596838d2",
-      "title": "L’Oréal Cuts Jobs Across Three US Luxury Cosmetics Brands",
-      "titleOriginal": "L’Oréal Cuts Jobs Across Three US Luxury Cosmetics Brands",
-      "summary": "L’Oréal Cuts Jobs Across Three US Luxury Cosmetics Brands",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "Global Cosmetics News",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-04T06:01:38+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNemJrNkJuNmVzaDRFb2hORWRZNk1aYlpOUHo1OUNtR2FCeEstQ0F0M2tCX1dCQnZuVlZwSWJod1AyNVdiU09tRWdVSUNMZXE5aGpmVDZPNFFfT0FJTkljR0xhTE9iUUx4NlNEOU0taDc4SlRDTE4wa0R1LTRGSFhzN01Xek9fTEtSaV9OajNjMUJUU1NfT1hQUA?oc=5",
-      "companies": [],
-      "tags": [
-        "Global Cosmetics News",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
       }
     }
   ]
