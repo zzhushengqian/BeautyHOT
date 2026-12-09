@@ -1,7 +1,39 @@
 {
   "date": "2026-12-09",
-  "generatedAt": "2026-12-09T07:59:45.086183+00:00",
+  "generatedAt": "2026-12-09T11:37:08.273891+00:00",
   "items": [
+    {
+      "id": "60f3becf911c81",
+      "title": "Taylor Swift, Maggie Gyllenhaal and More Attend Chanel’s Academy Women’s Luncheon",
+      "titleOriginal": "Taylor Swift, Maggie Gyllenhaal and More Attend Chanel’s Academy Women’s Luncheon",
+      "summary": "Taylor Swift, Maggie Gyllenhaal and More Attend Chanel’s Academy Women’s Luncheon",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "WWD",
+      "sourceTier": "B",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-09T03:14:32+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ2licVR3Y1VMWnVaN1hDbHlFRTNjR1lTXzBmQ2dJUHZRMGdBRldYbjJ5a2tKODg0ZGlveGNJTUEwYTVORl9peTZBZHJGWGhPcUZ1RmhTbjF4Y1JMUTl1SzNtTEI4SzZiWWRTeml2ODV3QXloQ3pELVozS3VENVllMGN4MWJINmlZbEdmalllWFY2Zi1YRmNiVWtPT0dNVk1p?oc=5",
+      "companies": [],
+      "tags": [
+        "WWD",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
     {
       "id": "891c609f9fc911",
       "title": "Royalberry Hues, Moss Boss Aesthetic, Extradressed, Pixiedusted Makeup and More Are Slated to Trend for 2027",
@@ -544,38 +576,6 @@
         "china": 3,
         "novelty": 6,
         "actionability": 8
-      }
-    },
-    {
-      "id": "622584202cb142",
-      "title": "November 2026 Beauty Industry Executive Appointments and Departures",
-      "titleOriginal": "November 2026 Beauty Industry Executive Appointments and Departures",
-      "summary": "November 2026 Beauty Industry Executive Appointments and Departures",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "people",
-      "source": "BeautyMatter",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-06T19:07:50+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOUE4OGp1eHFPbHpXbDNQUXNtVVNHWEJfa2k3WkxnTUowdXQ4TDQtR2Y1NXlWWVJmbS1kOUs1M3lzWl9pVDJ0Qmp0UEV1V1Y3NzV4MTR6dEZseTc3NVZyZEV1d0dKMGMwQndzRmZGZ2Izd3hyYTQ5SmlEbi1laWd0cEZR?oc=5",
-      "companies": [],
-      "tags": [
-        "BeautyMatter",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 8,
-        "actionability": 6
       }
     }
   ]
