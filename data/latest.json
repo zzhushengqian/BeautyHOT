@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generatedAt": "2026-12-09T11:37:08.273891+00:00",
+  "generatedAt": "2026-12-09T11:58:44.475037+00:00",
   "items": [
     {
       "id": "60f3becf911c81",
@@ -99,38 +99,6 @@
       }
     },
     {
-      "id": "0d9c848063b51a",
-      "title": "36氪首发丨华科系柔性触觉企业融资数亿元，车规级电子皮肤出货数百万片",
-      "titleOriginal": "36氪首发丨华科系柔性触觉企业融资数亿元，车规级电子皮肤出货数百万片",
-      "summary": "36氪首发丨华科系柔性触觉企业融资数亿元，车规级电子皮肤出货数百万片",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "deals",
-      "source": "36Kr",
-      "sourceTier": "B",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-08T15:04:00+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5EUk5VUW41TzhaTThmVG4yQTBCb1ZWTzVva1RPeldVQzluSG9BU0pJNEFFMk1qWG9peTJja0t4WUFxTUcyZTlmZ280R0JYWDN3?oc=5",
-      "companies": [],
-      "tags": [
-        "36Kr",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 8,
-        "magnitude": 9,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 8
-      }
-    },
-    {
       "id": "f3947cce8de130",
       "title": "Why CTZN Cosmetics Is Closing After Seven Years of Inclusive Beauty",
       "titleOriginal": "Why CTZN Cosmetics Is Closing After Seven Years of Inclusive Beauty",
@@ -224,6 +192,38 @@
         "china": 10,
         "novelty": 6,
         "actionability": 6
+      }
+    },
+    {
+      "id": "0d9c848063b51a",
+      "title": "36氪首发丨华科系柔性触觉企业融资数亿元，车规级电子皮肤出货数百万片",
+      "titleOriginal": "36氪首发丨华科系柔性触觉企业融资数亿元，车规级电子皮肤出货数百万片",
+      "summary": "36氪首发丨华科系柔性触觉企业融资数亿元，车规级电子皮肤出货数百万片",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "deals",
+      "source": "36Kr",
+      "sourceTier": "B",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-08T15:04:00+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5EUk5VUW41TzhaTThmVG4yQTBCb1ZWTzVva1RPeldVQzluSG9BU0pJNEFFMk1qWG9peTJja0t4WUFxTUcyZTlmZ280R0JYWDN3?oc=5",
+      "companies": [],
+      "tags": [
+        "36Kr",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 8,
+        "magnitude": 9,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 8
       }
     },
     {
