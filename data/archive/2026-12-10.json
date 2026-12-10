@@ -1,71 +1,7 @@
 {
   "date": "2026-12-10",
-  "generatedAt": "2026-12-10T14:33:06.564901+00:00",
+  "generatedAt": "2026-12-10T14:50:30.518438+00:00",
   "items": [
-    {
-      "id": "0ce2aeda13d424",
-      "title": "Unilever Appoints Amanda Baldwin as Chief Growth & Marketing Officer for Beauty and Personal Care",
-      "titleOriginal": "Unilever Appoints Amanda Baldwin as Chief Growth & Marketing Officer for Beauty and Personal Care",
-      "summary": "Unilever Appoints Amanda Baldwin as Chief Growth & Marketing Officer for Beauty and Personal Care",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "people",
-      "source": "Global Cosmetics News",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-10T06:00:27+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcjdoT2tJbHM3U01wdmZxNnFOZE10dDVyM2xna1RvbmFiSXF5V1hyWElMbW4ta0FjQVpKMnVxWmQwV3BadndsVlV3eVJnTXdxZTdFeC1URmVITXVpRk93S3hDRzNXSWtWV0F6TkdfR3dxYm1ld3ZMVnBnRzhxMVNSZG5EZk11M2dCQ2ZDWWFGTlNrMHF3aDZYM3VwNm9mZ2Y5Mm1VejZfaDIteUVXaUxLUC1QSDByYXRVdVBlbHRFSU1HSlVDTHNrLXIzakk?oc=5",
-      "companies": [],
-      "tags": [
-        "Global Cosmetics News",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 8,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "38a3fd52d680b3",
-      "title": "Julianne Moore’s Beauty Evolution Over The Years",
-      "titleOriginal": "Julianne Moore’s Beauty Evolution Over The Years",
-      "summary": "Julianne Moore’s Beauty Evolution Over The Years",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "WWD",
-      "sourceTier": "B",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-09T20:48:59+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY1U2M0N4OEd2OU5RVlFIUmNjYlVCTlRNZHVwSGg4ajNxWHlYTDEtdTZFb0JKQlRsREFGRUpXX01XV3AwMWd4TW1RNjFtZFZBRnFZYlZzQ0xyakRDUWp5eU1MUUkyU3JieFB0SmxFTmg2aVBwNGNmb2JFV0JwTW91dV8wa1hpX2FiMjdRek1UMTF5RGZ6YmIyUkxTU0NuSjB3OWVr?oc=5",
-      "companies": [],
-      "tags": [
-        "WWD",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
     {
       "id": "13a2f415bf98da",
       "title": "Beautyspace Launches The Scent Edit, a Niche Fragrance Retail Concept",
@@ -127,6 +63,70 @@
         "magnitude": 6,
         "china": 3,
         "novelty": 8,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "0ce2aeda13d424",
+      "title": "Unilever Appoints Amanda Baldwin as Chief Growth & Marketing Officer for Beauty and Personal Care",
+      "titleOriginal": "Unilever Appoints Amanda Baldwin as Chief Growth & Marketing Officer for Beauty and Personal Care",
+      "summary": "Unilever Appoints Amanda Baldwin as Chief Growth & Marketing Officer for Beauty and Personal Care",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "people",
+      "source": "Global Cosmetics News",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-10T06:00:27+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcjdoT2tJbHM3U01wdmZxNnFOZE10dDVyM2xna1RvbmFiSXF5V1hyWElMbW4ta0FjQVpKMnVxWmQwV3BadndsVlV3eVJnTXdxZTdFeC1URmVITXVpRk93S3hDRzNXSWtWV0F6TkdfR3dxYm1ld3ZMVnBnRzhxMVNSZG5EZk11M2dCQ2ZDWWFGTlNrMHF3aDZYM3VwNm9mZ2Y5Mm1VejZfaDIteUVXaUxLUC1QSDByYXRVdVBlbHRFSU1HSlVDTHNrLXIzakk?oc=5",
+      "companies": [],
+      "tags": [
+        "Global Cosmetics News",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 8,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "38a3fd52d680b3",
+      "title": "Julianne Moore’s Beauty Evolution Over The Years",
+      "titleOriginal": "Julianne Moore’s Beauty Evolution Over The Years",
+      "summary": "Julianne Moore’s Beauty Evolution Over The Years",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "WWD",
+      "sourceTier": "B",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-09T20:48:59+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY1U2M0N4OEd2OU5RVlFIUmNjYlVCTlRNZHVwSGg4ajNxWHlYTDEtdTZFb0JKQlRsREFGRUpXX01XV3AwMWd4TW1RNjFtZFZBRnFZYlZzQ0xyakRDUWp5eU1MUUkyU3JieFB0SmxFTmg2aVBwNGNmb2JFV0JwTW91dV8wa1hpX2FiMjdRek1UMTF5RGZ6YmIyUkxTU0NuSjB3OWVr?oc=5",
+      "companies": [],
+      "tags": [
+        "WWD",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
         "actionability": 6
       }
     },
