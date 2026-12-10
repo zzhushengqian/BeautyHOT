@@ -1,7 +1,103 @@
 {
-  "date": "2026-12-09",
-  "generatedAt": "2026-12-09T11:58:44.475037+00:00",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T11:35:45.434841+00:00",
   "items": [
+    {
+      "id": "0ce2aeda13d424",
+      "title": "Unilever Appoints Amanda Baldwin as Chief Growth & Marketing Officer for Beauty and Personal Care",
+      "titleOriginal": "Unilever Appoints Amanda Baldwin as Chief Growth & Marketing Officer for Beauty and Personal Care",
+      "summary": "Unilever Appoints Amanda Baldwin as Chief Growth & Marketing Officer for Beauty and Personal Care",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "people",
+      "source": "Global Cosmetics News",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-10T06:00:27+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcjdoT2tJbHM3U01wdmZxNnFOZE10dDVyM2xna1RvbmFiSXF5V1hyWElMbW4ta0FjQVpKMnVxWmQwV3BadndsVlV3eVJnTXdxZTdFeC1URmVITXVpRk93S3hDRzNXSWtWV0F6TkdfR3dxYm1ld3ZMVnBnRzhxMVNSZG5EZk11M2dCQ2ZDWWFGTlNrMHF3aDZYM3VwNm9mZ2Y5Mm1VejZfaDIteUVXaUxLUC1QSDByYXRVdVBlbHRFSU1HSlVDTHNrLXIzakk?oc=5",
+      "companies": [],
+      "tags": [
+        "Global Cosmetics News",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 8,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "13a2f415bf98da",
+      "title": "Beautyspace Launches The Scent Edit, a Niche Fragrance Retail Concept",
+      "titleOriginal": "Beautyspace Launches The Scent Edit, a Niche Fragrance Retail Concept",
+      "summary": "Beautyspace Launches The Scent Edit, a Niche Fragrance Retail Concept",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "channels",
+      "source": "BeautyMatter",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-09T17:42:44+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41WlowRGMwMFFIN0g2UGt1Z0lPVUlKaU9sbGFsaWJObmRETW53Mms5bFdTaEZhZ3E3RGlnQ1pvWXlqeHdKQ2lfSTVwRWlhdU56LUdfUEFfYXZ0czQxMGlVeDItdjdyNkdpelJvTjE3RHlJQlE?oc=5",
+      "companies": [],
+      "tags": [
+        "BeautyMatter",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 8,
+        "actionability": 8
+      }
+    },
+    {
+      "id": "afac4c6ef078a7",
+      "title": "8 of December’s biggest beauty launches so far",
+      "titleOriginal": "8 of December’s biggest beauty launches so far",
+      "summary": "8 of December’s biggest beauty launches so far",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "products",
+      "source": "Cosmetics Business",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-04T12:28:48+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PYVJIMDBmSDV1blE5bm9uWDdMXzJrdDIzaXB3QjAyal9laDNya2tVSy1TbG5NLXg1NUFlM283YzVfb0FKZlYzdGdRZ0c5c2hRaW1veHFxUVpTdTZOZlhQa1dSNFU1V3dRMHhsWm4zSEVGV0ZVSkpPYUItSQ?oc=5",
+      "companies": [],
+      "tags": [
+        "Cosmetics Business",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 8,
+        "actionability": 6
+      }
+    },
     {
       "id": "60f3becf911c81",
       "title": "Taylor Swift, Maggie Gyllenhaal and More Attend Chanel’s Academy Women’s Luncheon",
@@ -451,38 +547,6 @@
       }
     },
     {
-      "id": "19ce3c68e27296",
-      "title": "2599元！华熙生物旗下品牌推出天价面霜",
-      "titleOriginal": "2599元！华熙生物旗下品牌推出天价面霜",
-      "summary": "2599元！华熙生物旗下品牌推出天价面霜",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "品观",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-25T13:43:34+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE92UUtfWWFqVnQzN3dJZW9aejR0bUxFNW4xSllYZEIyVkJ5N1NLaUppLXRTbTloVFpHMHlMRmpGYnlZMnNwcmVYSkZReU8?oc=5",
-      "companies": [],
-      "tags": [
-        "品观",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 8,
-        "actionability": 6
-      }
-    },
-    {
       "id": "db0df3eb21e018",
       "title": "Indian Fragrance Brand Secret Alchemist Raises $6 Million",
       "titleOriginal": "Indian Fragrance Brand Secret Alchemist Raises $6 Million",
@@ -512,70 +576,6 @@
         "china": 3,
         "novelty": 6,
         "actionability": 6
-      }
-    },
-    {
-      "id": "a56e2135faeb94",
-      "title": "A New Beauty Standard: Best Breakthrough Brands",
-      "titleOriginal": "A New Beauty Standard: Best Breakthrough Brands",
-      "summary": "A New Beauty Standard: Best Breakthrough Brands",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "BeautyMatter",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-06T19:07:51+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWEY1SlN2Nm96ZVc1SThQdm1HRDJuTkphTTdEOVB0c3hSMm02US13czVhRzhzMmRvZjJaZV9DYjJkVHdxRTB0VkpOaDF1VzdWYTRlVlFQYkt6TFc0Q08wbXFiZHdIZmxaUGRqZHJMX2JSLTRFVUNCUFlSQ19qTkNLWVlpcHg4ZDQ?oc=5",
-      "companies": [],
-      "tags": [
-        "BeautyMatter",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 8,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "1425d69d6c3100",
-      "title": "How Fragrance Decanting and Gray Markets Are Disrupting Retail",
-      "titleOriginal": "How Fragrance Decanting and Gray Markets Are Disrupting Retail",
-      "summary": "How Fragrance Decanting and Gray Markets Are Disrupting Retail",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "channels",
-      "source": "BeautyMatter",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-06T19:07:50+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNemdxWmx5MjBJTW1YLXdGNkJzR0FVN0FRdnZaZE8wZFdMV1Y2ZnVSN2NsbXpZajBwQWNoemZrU1pZU21HbnNYTjh5SGFWOEJNRjBXSU94SzJHSUtwRDlMU1MtTE50VUFqQ050T09iSjlGV3pZQVk1RGk0c21HUnFSdThrXzZIV09m?oc=5",
-      "companies": [],
-      "tags": [
-        "BeautyMatter",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 8
       }
     }
   ]
