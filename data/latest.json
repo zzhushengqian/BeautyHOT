@@ -1,7 +1,391 @@
 {
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T14:50:30.518438+00:00",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T12:21:21.089528+00:00",
   "items": [
+    {
+      "id": "66b5a771c6cbdc",
+      "title": "Sephora Faces US Class Action Lawsuit Over Alleged Understaffing and Labour Practices",
+      "titleOriginal": "Sephora Faces US Class Action Lawsuit Over Alleged Understaffing and Labour Practices",
+      "summary": "Sephora Faces US Class Action Lawsuit Over Alleged Understaffing and Labour Practices",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "channels",
+      "source": "Global Cosmetics News",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-11T06:00:47+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQT09YUnltRTFBQUkzOXR1cGN3QkVyR2l1bnF4VmQwbkx4WlhLYlotSUp3dVFhRDRJRFVzTHZRc05ld1dreENtNS1ZSWpkNnE3VnRadXBtaWsyS1drdFNVZjBIUWNFeU1KTWVGckZ0bTRhVndPeWVtMFhzOXJVa2d5Z1B4Nzc1cHI5clpEUFE4UC1hVkdEbEx2Wm9KWG5YQkJxYkhuM1BKWi0xVW81RUlJZmRJNkk3bXBuc0xVREVQOA?oc=5",
+      "companies": [],
+      "tags": [
+        "Global Cosmetics News",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 8
+      }
+    },
+    {
+      "id": "e3afd587ee5760",
+      "title": "Biodance Targets $880 Million in Revenue Beyond Viral K-Beauty Success",
+      "titleOriginal": "Biodance Targets $880 Million in Revenue Beyond Viral K-Beauty Success",
+      "summary": "Biodance Targets $880 Million in Revenue Beyond Viral K-Beauty Success",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "financials",
+      "source": "BeautyMatter",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-11T04:22:07+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNGtuRi1iYjl5Y1VCZUlUSFNadWRZejFzMnQtMnBYWDBCbzVzeTJxLVptRmpkUWh0WDlwV2ZKanRzUlJyNGo0RG5JVDRRRjhnNFVIeXJoUnFaeWo0a1ltMVRYWHVqN0NsTk1lZkdzZV9oMHpPQ20xSV94bGY1U2JRaXZwS1puVTlq?oc=5",
+      "companies": [],
+      "tags": [
+        "BeautyMatter",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 8,
+        "magnitude": 9,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 8
+      }
+    },
+    {
+      "id": "9648076fd1b1f4",
+      "title": "Why Big Beauty Executives Are Leaving to Launch Their Own Brands",
+      "titleOriginal": "Why Big Beauty Executives Are Leaving to Launch Their Own Brands",
+      "summary": "Why Big Beauty Executives Are Leaving to Launch Their Own Brands",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "people",
+      "source": "BeautyMatter",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-11T01:32:15+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTVR3ZHpYNE9MWlBINVJ6MGF4UGI2eDY2ek9aekNTSF95Z1VfTUxuWjhDLVhkTFJrQllNb28yUzd5clRYOTFkb3M1SWR6U09nTG42bHdlaHE1bTRCT3VxY3NjSU9DZS15dkJWdW9ZR1JpYzR0VEZyanlrQWduandHcQ?oc=5",
+      "companies": [],
+      "tags": [
+        "BeautyMatter",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 8,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "44e7b56a5d7bc3",
+      "title": "Spate's 2026 Culture Report: Six Trends Shaping Beauty and Wellness in 2027",
+      "titleOriginal": "Spate's 2026 Culture Report: Six Trends Shaping Beauty and Wellness in 2027",
+      "summary": "Spate's 2026 Culture Report: Six Trends Shaping Beauty and Wellness in 2027",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "BeautyMatter",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-10T23:53:05+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ0tYLXl3dUoxWldsaG9EQVd0UnlnMzFaZ09vNjdLZ0xIdmRBUVdXSlc4SU5UQ0I5LWg0WmpxU0JnNVVYeENEZ2gwa2J2cm5sOG9xNExWVElkaTB6bXNDR3h1b1g4VkNrUHdWcGFwcmVCUEdZa0tYclpGM05BWno0MGx3cWZMeWRmYnVqTGNR?oc=5",
+      "companies": [],
+      "tags": [
+        "BeautyMatter",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "4b420549193902",
+      "title": "2026 Week 50: Beauty Brand and Product Launches",
+      "titleOriginal": "2026 Week 50: Beauty Brand and Product Launches",
+      "summary": "2026 Week 50: Beauty Brand and Product Launches",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "products",
+      "source": "BeautyMatter",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-10T20:22:55+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbXFta2hRRmtGX1dJWEJMRFR5MTAtcWtFYWZEQ2lRV0xNbXhqdUhjTkhqT080LWdIU05pUFhWZDNwVXpFdUpoNU52V1p6cEtPX0xRcWNtVWVTRUYtVEllRGZQVXQ0bUg1ZVFTY0taNGdaVmN5aF9vb05JUldGeksxemd6WXRYZkE?oc=5",
+      "companies": [],
+      "tags": [
+        "BeautyMatter",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 8,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "2a84cba6e56cc0",
+      "title": "红果短剧爆火出圈 美妆品牌短剧营销为何集体保持谨慎？",
+      "titleOriginal": "红果短剧爆火出圈 美妆品牌短剧营销为何集体保持谨慎？",
+      "summary": "红果短剧爆火出圈 美妆品牌短剧营销为何集体保持谨慎？",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "36Kr",
+      "sourceTier": "B",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-10T18:47:00+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wOXFZRUtodmpvTlFabXZDbVNkZG9XTDh4SjRMaTF6UWNwRHB5eE9QNVBVbmI5dTVEOFAtNmhTM1k0WFJHTkpuM0lJbkx1dUJRblRZ?oc=5",
+      "companies": [],
+      "tags": [
+        "36Kr",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "afb86199f46743",
+      "title": "EXCLUSIVE: Selena Gomez’s Rare Beauty and Lola Blankets Team Up for Limited-Edition Collection",
+      "titleOriginal": "EXCLUSIVE: Selena Gomez’s Rare Beauty and Lola Blankets Team Up for Limited-Edition Collection",
+      "summary": "EXCLUSIVE: Selena Gomez’s Rare Beauty and Lola Blankets Team Up for Limited-Edition Collection",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "WWD",
+      "sourceTier": "B",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-08T20:34:58+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVGJFUkNVdHBkenZOY3djM1FubGhLZk80dy13STF6WGtVZ0tDWEUxYkUwWTJXUk5RNTJ5bmZMLXdSd20zdm02WUlpUXNtV2I0NVZhUXV2U3FRWlhiMGhMN2VFUE1GbUJjeDBWRTEzWS1uRnMwN1pWa21TZUV6NUktZm5vbW5HaFBjU3didjRkTDAwVi1kZjR1QjVGMUY5UFJwN3ZwdHNVV2lNODQ?oc=5",
+      "companies": [],
+      "tags": [
+        "WWD",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "d1cee7c6bb74ac",
+      "title": "“化妆品界诺贝尔”IFSCC两任主席探访袋鼠妈妈，共话母婴亲子分阶护理系统性研究与前瞻性探索",
+      "titleOriginal": "“化妆品界诺贝尔”IFSCC两任主席探访袋鼠妈妈，共话母婴亲子分阶护理系统性研究与前瞻性探索",
+      "summary": "“化妆品界诺贝尔”IFSCC两任主席探访袋鼠妈妈，共话母婴亲子分阶护理系统性研究与前瞻性探索",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "界面新闻",
+      "sourceTier": "B",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-08T08:00:00+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03VWRBMU53bnBzTzI2VmQ0R2lQb0FrUnJzUHZweVVNUnYzVE9wUXBUOFRvRHJJYklUdGFDSUY4YVdlT01XT0JHVVlDVjdmTjBOaWdXbzNXcGU?oc=5",
+      "companies": [],
+      "tags": [
+        "界面新闻",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "995650f8c0a04d",
+      "title": "FIT Launches Graduate Certificate in Beauty Product Innovation",
+      "titleOriginal": "FIT Launches Graduate Certificate in Beauty Product Innovation",
+      "summary": "FIT Launches Graduate Certificate in Beauty Product Innovation",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "products",
+      "source": "WWD",
+      "sourceTier": "B",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-08T07:27:55+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObFZ2QVA5WFRLOG1ZRHBRbEhtczVlUXJGSWNZSkNyelhYdl9XVy1GT1NpOVFsdFEzeUJTUGozd28xVWRTMEF0YlYxVk94U3Z4VzBrMnR5ZkpjeW1weG1ydkk3NmUteG5kazlmV0IxNkRNQ2ZsRFFBT01nazA5VlRpcjJCOG1sY1A0QnU0TEZUenNBVVZlakZDNVB6cTZ6RHRCZDNDOWQ5bXBiVEQyWmd0aGZzblZyRnR2YkduaA?oc=5",
+      "companies": [],
+      "tags": [
+        "WWD",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 8,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "fbc895f184c202",
+      "title": "Beach House Group Refocuses on Purely Beauty With First Acquisition of Australian Sunscreen Brand Standard Procedure",
+      "titleOriginal": "Beach House Group Refocuses on Purely Beauty With First Acquisition of Australian Sunscreen Brand Standard Procedure",
+      "summary": "Beach House Group Refocuses on Purely Beauty With First Acquisition of Australian Sunscreen Brand Standard Procedure",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "deals",
+      "source": "WWD",
+      "sourceTier": "B",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-08T05:04:01+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWWZvdHM2V2ZHOVVYUlh2ajFkVm9MNmlNRnc4ZWNiUFFjNDItUzFjQ0VUY0J6VkxVY2lLc1h5dFlzQmNEMTlfeVpCYkJBcTBsMXhYRmRRM3htR2dPVU1lRm5Ba01SUVNqQWtIMTUxMUdnTE1VbERlZkQ4bWlhR29WMVMxOHNQc29zQVUzNG9objdLeVJPQzdZanJ4WmlDeUktZFR2Y3BJbUtkdElpU1VhRHpwMA?oc=5",
+      "companies": [],
+      "tags": [
+        "WWD",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 8,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 8,
+        "actionability": 8
+      }
+    },
+    {
+      "id": "2d47bbed7f6a20",
+      "title": "Beauty Briefing: Athletes are the new face of fragrance",
+      "titleOriginal": "Beauty Briefing: Athletes are the new face of fragrance",
+      "summary": "Beauty Briefing: Athletes are the new face of fragrance",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "Glossy",
+      "sourceTier": "B",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-08T05:01:51+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTklueFI5dW82RHltZjhSbmlPdEx0dmt0d1YyS1A0X3JaQWEwelgtVmhvS1JldnFGaWhQaXg3akdWeDR0djFqVWVPUDVyTms0WmpKMWZUenhEd1BMbzA0TnZaVG9iSF9nMEFUX0d4ZVFQNEljTDljR0M2cmxhcjV3WlNGVzM0Ym5ZZEc4ZA?oc=5",
+      "companies": [],
+      "tags": [
+        "Glossy",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 8,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "ce06466b2aa984",
+      "title": "Jane Iredale to Launch at Target Beauty Studio",
+      "titleOriginal": "Jane Iredale to Launch at Target Beauty Studio",
+      "summary": "Jane Iredale to Launch at Target Beauty Studio",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "products",
+      "source": "WWD",
+      "sourceTier": "B",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-07T05:03:11+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOVpvNzJ4c1Z5RG9SWTZ1RGJ6Zkhmd3N5M05EMjEzUjk2d2VwUm5CMks1QmlYSjhZXzZRS3oteTg2dm8ySkJncnN1emgwNXNGODZnOE14VGs2SWQ3RkE5MmJ3eWRDNWZhTjJFTWE2LVdJb0FiNFRrNnpJSEEwMWxrOGdTYmg3TGdRbEI0RGlYNExIYzBXTFBkVDRObVEzM18wTkhkTGdzalA?oc=5",
+      "companies": [],
+      "tags": [
+        "WWD",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 8,
+        "actionability": 6
+      }
+    },
     {
       "id": "13a2f415bf98da",
       "title": "Beautyspace Launches The Scent Edit, a Niche Fragrance Retail Concept",
@@ -192,390 +576,6 @@
         "china": 3,
         "novelty": 6,
         "actionability": 6
-      }
-    },
-    {
-      "id": "476dc774b3ee45",
-      "title": "2026 BeautyMatter Awards: The Complete List of Winners",
-      "titleOriginal": "2026 BeautyMatter Awards: The Complete List of Winners",
-      "summary": "2026 BeautyMatter Awards: The Complete List of Winners",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "BeautyMatter",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-08T15:49:03+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPM3Q1QXNlR0Mzdy1hS216dmstYm5wcFRrLUtsR1hjV3EweDBINktET2JCekNlV3BQcFNoUmtUa01NX21VbDF5aHBLdUt0bVVxOWYxS0xHQkRrQTljTXNsM3Q2UEFPZXAwYldLNlBSYVZxdTlIVGNxWGpneF9QdmtDRVp3WFk?oc=5",
-      "companies": [],
-      "tags": [
-        "BeautyMatter",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "f3947cce8de130",
-      "title": "Why CTZN Cosmetics Is Closing After Seven Years of Inclusive Beauty",
-      "titleOriginal": "Why CTZN Cosmetics Is Closing After Seven Years of Inclusive Beauty",
-      "summary": "Why CTZN Cosmetics Is Closing After Seven Years of Inclusive Beauty",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "BeautyMatter",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-08T13:52:22+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSkNkYy0yM1FBZ3NWSG9WX1owZHd0VGdzOWdibjhZMDBFNnl0YUMyWjZ0TVVhRzM4NVBVNUU2V3dYUXVjVmVFMkRlbEpmd0xaWXVIUDV2Y2ZKQnVJRUFlTEtOSFcxOHI5WUloVVVXazQ1aFJqLWducVdOTUVKVWN4NVplSkhFUTFScDFYcHJaSmJDcFpidzNISXBjck5wNll3cUE?oc=5",
-      "companies": [],
-      "tags": [
-        "BeautyMatter",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "e5918cd4b32d33",
-      "title": "Cosmetics Business reveals the top 6 ingredient trends of 2027",
-      "titleOriginal": "Cosmetics Business reveals the top 6 ingredient trends of 2027",
-      "summary": "Cosmetics Business reveals the top 6 ingredient trends of 2027",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "supply-chain",
-      "source": "Cosmetics Business",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-07T16:45:45+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdGN6cWNKQXowaVFEWDUzVTAyNnI5bUU0d2NsNWdwOHd0bXVsajlZWHZDZ1M4NTJ5bTM2Z2JFM2lCb3ctVUlNZDFCNlNhN0tDRlZjR0hHYi1SNEk3YkNYenBMLUdGWThtU2JybzlmTVBaVEJ0SlpvMXJld05sT0F0cVRhV3AxTW10dmZpcQ?oc=5",
-      "companies": [],
-      "tags": [
-        "Cosmetics Business",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 8
-      }
-    },
-    {
-      "id": "cd9c0fc9f6e740",
-      "title": "估值10亿美金，中国美妆企业被卖了",
-      "titleOriginal": "估值10亿美金，中国美妆企业被卖了",
-      "summary": "估值10亿美金，中国美妆企业被卖了",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "聚美丽",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-07T01:47:24+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XV1c5dzRhYUt4QkVGZGpNWkJzN0FSNkxOQm1Zcmtua0s2TDJlYm1SeFhrZzc0QjZmc3RVbXRuR2VPRmd6dmJXajNqTndpQTVWMXc?oc=5",
-      "companies": [],
-      "tags": [
-        "聚美丽",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 9,
-        "china": 10,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "0d9c848063b51a",
-      "title": "36氪首发丨华科系柔性触觉企业融资数亿元，车规级电子皮肤出货数百万片",
-      "titleOriginal": "36氪首发丨华科系柔性触觉企业融资数亿元，车规级电子皮肤出货数百万片",
-      "summary": "36氪首发丨华科系柔性触觉企业融资数亿元，车规级电子皮肤出货数百万片",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "deals",
-      "source": "36Kr",
-      "sourceTier": "B",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-08T15:04:00+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5EUk5VUW41TzhaTThmVG4yQTBCb1ZWTzVva1RPeldVQzluSG9BU0pJNEFFMk1qWG9peTJja0t4WUFxTUcyZTlmZ280R0JYWDN3?oc=5",
-      "companies": [],
-      "tags": [
-        "36Kr",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 8,
-        "magnitude": 9,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 8
-      }
-    },
-    {
-      "id": "00e7086776c1ec",
-      "title": "自组装短肽掀起结构护肤革命，中国原创科技攀登美妆产业珠峰",
-      "titleOriginal": "自组装短肽掀起结构护肤革命，中国原创科技攀登美妆产业珠峰",
-      "summary": "自组装短肽掀起结构护肤革命，中国原创科技攀登美妆产业珠峰",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "36Kr",
-      "sourceTier": "B",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-08T08:47:29+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAzamhCeU9QaWVnUldLZmU0eVpzc2FjV2lCdllpT2NrNy1DQ1J6ZjB5bzdiYVNHUnhLcWZEa0o5UXJ3cDhwTWNQTHB0d2hCZw?oc=5",
-      "companies": [],
-      "tags": [
-        "36Kr",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 10,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "9276339e6d01e6",
-      "title": "Pinterest Predicts 2027: 10 Trends Shaping the Beauty Industry",
-      "titleOriginal": "Pinterest Predicts 2027: 10 Trends Shaping the Beauty Industry",
-      "summary": "Pinterest Predicts 2027: 10 Trends Shaping the Beauty Industry",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "BeautyMatter",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-08T07:03:51+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ENmFhQmNxZlBFUklsTnhxaXVKSnN3OWF2OWNzOHVsMlY1NWpMR0ExblFDYkNkcGh1WXZ4LVZCWHh1b1I0UTdBTFJmTExLc09uVlhQRERuQW50VlRUa29WWi1HcHdFYTVm?oc=5",
-      "companies": [],
-      "tags": [
-        "BeautyMatter",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "c1582f25c58c04",
-      "title": "Indonesia Targets Cosmetics Sector to Expand Pepper Export Opportunities",
-      "titleOriginal": "Indonesia Targets Cosmetics Sector to Expand Pepper Export Opportunities",
-      "summary": "Indonesia Targets Cosmetics Sector to Expand Pepper Export Opportunities",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "Global Cosmetics News",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-07T16:13:37+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOUlPMWlzNEVTZVdCTjk2Qzlfd0g1OFhOalhUODRKTENabGlFNVN5X1hLZ1o2SFFybGx4S0VWcVZrZG1LUTVwV3ZrRlpfMUVvYVFmYXB3Zzc2b09tRUJvTy16RHpDWVRHMi1sT05BMlZlREo1Y2JiNGE1WG5hVFh1alZOODVwOUJYcDdqZmgyY0VidzVISzJzekdjeUlRck85QzhkTzNDVm5LUEtVOGc?oc=5",
-      "companies": [],
-      "tags": [
-        "Global Cosmetics News",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "ce50e99cfe2d08",
-      "title": "Shiseido to End Production at Shanghai Cosmetics Manufacturing Facility",
-      "titleOriginal": "Shiseido to End Production at Shanghai Cosmetics Manufacturing Facility",
-      "summary": "Shiseido to End Production at Shanghai Cosmetics Manufacturing Facility",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "supply-chain",
-      "source": "Global Cosmetics News",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-07T16:12:51+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTlBScEx2bVVSa2I0Z2tDU00wSFhyY3o5S3htcGtmMEpsOXN0RFZDNk9TZW9TeVlZT2hHWVAwMmFkLUFXTWNOWTQ4SF93VEtmZzNuY0Qtb2IzTEJadmxZd1Fadlhlc3hMVzVBQkdsQmljNTdkQlA3TVlhVEFmUGktNVhCbjhwY0RCS2xPbDJmR3BmM2o3b2xyY2pmM3NaVVBPVzZlWWYwNGVKTkFO?oc=5",
-      "companies": [],
-      "tags": [
-        "Global Cosmetics News",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 8
-      }
-    },
-    {
-      "id": "26329232cfa272",
-      "title": "Unilever names Amanda Baldwin Global Beauty & Personal Care Chief Growth & Marketing Officer",
-      "titleOriginal": "Unilever names Amanda Baldwin Global Beauty & Personal Care Chief Growth & Marketing Officer",
-      "summary": "Unilever names Amanda Baldwin Global Beauty & Personal Care Chief Growth & Marketing Officer",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "people",
-      "source": "Cosmetics Business",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-07T10:50:39+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQmFid3FCbDVjQ1hqQzlTTERTc2JBZVg0T0U4YlZ4TDFNNzZzTHoxQzNWS0Y1WXZOWnREMHlqdWhrbk0xYWlYYTdUQ3dwTDdtNWhaQkprTHFpQklFaURPRWhfX3g5ZE1wVTdPalpFdTZzQkNZaFVPX0o2cnVDY3BBa0xkYWw3VnNlLVllZkJUMXZ4QmtjZmo2UVhaN3JLaGJRZzRFalNIUzNWMEZjelhDRTZn?oc=5",
-      "companies": [],
-      "tags": [
-        "Cosmetics Business",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "b462505aa32768",
-      "title": "过去十年，中国化妆品到底在追问什么？",
-      "titleOriginal": "过去十年，中国化妆品到底在追问什么？",
-      "summary": "过去十年，中国化妆品到底在追问什么？",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "聚美丽",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-07T06:55:01+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9mTE1leV9yb0FvbmlPN0lmR2RKQ2VTcmF0SHRPQVNEc1k0eWRrVjNTaVhIQmtjN2plUUhNNEt4ZXZEajJ2QV9PR0NaeXo2bmM1V1E?oc=5",
-      "companies": [],
-      "tags": [
-        "聚美丽",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 10,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "5260f2798dacd0",
-      "title": "Asian Beauty Retailer Sukoshi Files for Bankruptcy Protection",
-      "titleOriginal": "Asian Beauty Retailer Sukoshi Files for Bankruptcy Protection",
-      "summary": "Asian Beauty Retailer Sukoshi Files for Bankruptcy Protection",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "regulation",
-      "source": "BeautyMatter",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-06T20:07:47+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeHJxcXpxZlljNTdGSklHVXo5RnNoMTAyLXVDcFNuR3gxUkJ5WkVYV05sVFQ4RUdGWFlmSEJFRWFCTkJWMWJ2QjJEZHVNVVRKNEI5cDd4N2hoOVRzOThaLWNGTHU2LXNUa2JiNnRPQnMtekRscTNROW9MQWtxVGJmY2NtQ3cwQ0tTZThNVTdnV1lQemJVcVozeWVoNA?oc=5",
-      "companies": [],
-      "tags": [
-        "BeautyMatter",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 8,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 8
       }
     }
   ]
