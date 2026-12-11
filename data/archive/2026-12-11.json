@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generatedAt": "2026-12-11T12:21:21.089528+00:00",
+  "generatedAt": "2026-12-11T15:18:33.494876+00:00",
   "items": [
     {
       "id": "66b5a771c6cbdc",
@@ -163,10 +163,10 @@
       }
     },
     {
-      "id": "2a84cba6e56cc0",
-      "title": "红果短剧爆火出圈 美妆品牌短剧营销为何集体保持谨慎？",
-      "titleOriginal": "红果短剧爆火出圈 美妆品牌短剧营销为何集体保持谨慎？",
-      "summary": "红果短剧爆火出圈 美妆品牌短剧营销为何集体保持谨慎？",
+      "id": "a1e21a63d0ee21",
+      "title": "红果短剧很火，但美妆企业的短剧营销却很谨慎-36氪",
+      "titleOriginal": "红果短剧很火，但美妆企业的短剧营销却很谨慎-36氪",
+      "summary": "红果短剧很火，但美妆企业的短剧营销却很谨慎-36氪",
       "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
       "analysis": {
         "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
@@ -179,7 +179,7 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-10T18:47:00+00:00",
       "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wOXFZRUtodmpvTlFabXZDbVNkZG9XTDh4SjRMaTF6UWNwRHB5eE9QNVBVbmI5dTVEOFAtNmhTM1k0WFJHTkpuM0lJbkx1dUJRblRZ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB2UFo4ZTRTaV9rUlloX1djT3QxTUJNTHFUbEVLVnlUWnE5ME5vYXVCVzBBWGJOODB6MGUzdE00LVZiV0c0aTRlUVkxWQ?oc=5",
       "companies": [],
       "tags": [
         "36Kr",
@@ -291,38 +291,6 @@
       }
     },
     {
-      "id": "fbc895f184c202",
-      "title": "Beach House Group Refocuses on Purely Beauty With First Acquisition of Australian Sunscreen Brand Standard Procedure",
-      "titleOriginal": "Beach House Group Refocuses on Purely Beauty With First Acquisition of Australian Sunscreen Brand Standard Procedure",
-      "summary": "Beach House Group Refocuses on Purely Beauty With First Acquisition of Australian Sunscreen Brand Standard Procedure",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "deals",
-      "source": "WWD",
-      "sourceTier": "B",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-08T05:04:01+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWWZvdHM2V2ZHOVVYUlh2ajFkVm9MNmlNRnc4ZWNiUFFjNDItUzFjQ0VUY0J6VkxVY2lLc1h5dFlzQmNEMTlfeVpCYkJBcTBsMXhYRmRRM3htR2dPVU1lRm5Ba01SUVNqQWtIMTUxMUdnTE1VbERlZkQ4bWlhR29WMVMxOHNQc29zQVUzNG9objdLeVJPQzdZanJ4WmlDeUktZFR2Y3BJbUtkdElpU1VhRHpwMA?oc=5",
-      "companies": [],
-      "tags": [
-        "WWD",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 8,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 8,
-        "actionability": 8
-      }
-    },
-    {
       "id": "2d47bbed7f6a20",
       "title": "Beauty Briefing: Athletes are the new face of fragrance",
       "titleOriginal": "Beauty Briefing: Athletes are the new face of fragrance",
@@ -384,6 +352,102 @@
         "china": 3,
         "novelty": 8,
         "actionability": 6
+      }
+    },
+    {
+      "id": "ba46f64ea5c065",
+      "title": "中国油性皮肤科研“新物种”，从这场论坛开始",
+      "titleOriginal": "中国油性皮肤科研“新物种”，从这场论坛开始",
+      "summary": "中国油性皮肤科研“新物种”，从这场论坛开始",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "聚美丽",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-11-30T07:23:29+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45dUp3Q0NmNWlZQ2dUT2NWY3FUeXdSZW5kU1BPRnR2NV8zTnFKcElVVkYtVE43NjllQ3NLN19FdGZBMzczVU1MbVR6eTZtaVQ4ZWU0UQ?oc=5",
+      "companies": [],
+      "tags": [
+        "聚美丽",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 10,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "2a84cba6e56cc0",
+      "title": "红果短剧爆火出圈 美妆品牌短剧营销为何集体保持谨慎？",
+      "titleOriginal": "红果短剧爆火出圈 美妆品牌短剧营销为何集体保持谨慎？",
+      "summary": "红果短剧爆火出圈 美妆品牌短剧营销为何集体保持谨慎？",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "36Kr",
+      "sourceTier": "B",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-10T18:47:00+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wOXFZRUtodmpvTlFabXZDbVNkZG9XTDh4SjRMaTF6UWNwRHB5eE9QNVBVbmI5dTVEOFAtNmhTM1k0WFJHTkpuM0lJbkx1dUJRblRZ?oc=5",
+      "companies": [],
+      "tags": [
+        "36Kr",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "fbc895f184c202",
+      "title": "Beach House Group Refocuses on Purely Beauty With First Acquisition of Australian Sunscreen Brand Standard Procedure",
+      "titleOriginal": "Beach House Group Refocuses on Purely Beauty With First Acquisition of Australian Sunscreen Brand Standard Procedure",
+      "summary": "Beach House Group Refocuses on Purely Beauty With First Acquisition of Australian Sunscreen Brand Standard Procedure",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "deals",
+      "source": "WWD",
+      "sourceTier": "B",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-08T05:04:01+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWWZvdHM2V2ZHOVVYUlh2ajFkVm9MNmlNRnc4ZWNiUFFjNDItUzFjQ0VUY0J6VkxVY2lLc1h5dFlzQmNEMTlfeVpCYkJBcTBsMXhYRmRRM3htR2dPVU1lRm5Ba01SUVNqQWtIMTUxMUdnTE1VbERlZkQ4bWlhR29WMVMxOHNQc29zQVUzNG9objdLeVJPQzdZanJ4WmlDeUktZFR2Y3BJbUtkdElpU1VhRHpwMA?oc=5",
+      "companies": [],
+      "tags": [
+        "WWD",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 8,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 8,
+        "actionability": 8
       }
     },
     {
@@ -500,70 +564,6 @@
       "publishedAt": "2026-12-09T20:48:59+00:00",
       "publishedLabel": "最近 14 天",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY1U2M0N4OEd2OU5RVlFIUmNjYlVCTlRNZHVwSGg4ajNxWHlYTDEtdTZFb0JKQlRsREFGRUpXX01XV3AwMWd4TW1RNjFtZFZBRnFZYlZzQ0xyakRDUWp5eU1MUUkyU3JieFB0SmxFTmg2aVBwNGNmb2JFV0JwTW91dV8wa1hpX2FiMjdRek1UMTF5RGZ6YmIyUkxTU0NuSjB3OWVr?oc=5",
-      "companies": [],
-      "tags": [
-        "WWD",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "60f3becf911c81",
-      "title": "Taylor Swift, Maggie Gyllenhaal and More Attend Chanel’s Academy Women’s Luncheon",
-      "titleOriginal": "Taylor Swift, Maggie Gyllenhaal and More Attend Chanel’s Academy Women’s Luncheon",
-      "summary": "Taylor Swift, Maggie Gyllenhaal and More Attend Chanel’s Academy Women’s Luncheon",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "WWD",
-      "sourceTier": "B",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-09T03:14:32+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ2licVR3Y1VMWnVaN1hDbHlFRTNjR1lTXzBmQ2dJUHZRMGdBRldYbjJ5a2tKODg0ZGlveGNJTUEwYTVORl9peTZBZHJGWGhPcUZ1RmhTbjF4Y1JMUTl1SzNtTEI4SzZiWWRTeml2ODV3QXloQ3pELVozS3VENVllMGN4MWJINmlZbEdmalllWFY2Zi1YRmNiVWtPT0dNVk1p?oc=5",
-      "companies": [],
-      "tags": [
-        "WWD",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "891c609f9fc911",
-      "title": "Royalberry Hues, Moss Boss Aesthetic, Extradressed, Pixiedusted Makeup and More Are Slated to Trend for 2027",
-      "titleOriginal": "Royalberry Hues, Moss Boss Aesthetic, Extradressed, Pixiedusted Makeup and More Are Slated to Trend for 2027",
-      "summary": "Royalberry Hues, Moss Boss Aesthetic, Extradressed, Pixiedusted Makeup and More Are Slated to Trend for 2027",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "WWD",
-      "sourceTier": "B",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-08T16:29:47+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY1BIWHFUcjZZRGdsRWdWbnJ5QTBMZlpKczlnS2F1LS1nMXZPc3RmY0pHcDYtQXhqSGFyWkFDQ1BOZDEtaUlsTVF0dFVkLWJwTGFpWVBuUzRnLUc0bmFlUjU4VzVLb3lxb0ltZl9hRV85ellSZE5VMEItQ1YteDU2NUtrM25LOWFuQzQ0VTVadWdZX1ltdWc2Vk0waFJXVG1EYVNSY0dZMWIza0UtamFV?oc=5",
       "companies": [],
       "tags": [
         "WWD",
