@@ -454,8 +454,11 @@ def is_material_update(item, previous):
 def same_event(item, previous):
     if item.get("url") and item.get("url") == previous.get("url"):
         return True
-    title = compact_text(item.get("title"))
-    previous_title = compact_text(previous.get("title"))
+    def clean_title(value):
+        value = re.sub(r"\s*[-–—|｜]\s*(?:36氪|36kr|界面新闻|第一财经|聚美丽|品观|wwd|happi)\s*$", "", value or "", flags=re.IGNORECASE)
+        return compact_text(value)
+    title = clean_title(item.get("titleOriginal") or item.get("title"))
+    previous_title = clean_title(previous.get("titleOriginal") or previous.get("title"))
     if title and title == previous_title:
         # 法定公告的标题常是通用的“2026年半年度报告”。只有标题相同还不能
         # 说明是同一事件，必须同时属于同一家公司；否则会让不同公司的财报互相去重。
@@ -481,6 +484,43 @@ def same_event(item, previous):
     if overlap >= 0.55:
         return True
     return False
+
+def collect_direct_rss():
+    """Discover public, dated headlines directly from verified publisher RSS feeds."""
+    sources = [
+        ("Global Cosmetics News", "https://www.globalcosmeticsnews.com/feed/"),
+        ("Premium Beauty News", "https://www.premiumbeautynews.com/spip.php?page=backend&id_rubrique=1&lang=en"),
+        ("Global Cosmetic Industry", "https://www.gcimagazine.com/rss"),
+    ]
+    now = datetime.now(timezone.utc)
+    found = []
+    for name, url in sources:
+        try:
+            root = ET.fromstring(fetch(url))
+        except Exception as exc:
+            safe_log(f"warning: RSS {name}: {exc}")
+            continue
+        source = {"name": name, "tier": "C"}
+        for entry in root.findall("./channel/item")[:25]:
+            title = html.unescape(entry.findtext("title") or "").strip()
+            link = (entry.findtext("link") or "").strip()
+            try:
+                published = email.utils.parsedate_to_datetime(entry.findtext("pubDate") or "").astimezone(timezone.utc)
+            except Exception:
+                continue
+            if not title or not link or excluded_title(title) or not is_beauty_relevant_title(title):
+                continue
+            if published < now - timedelta(days=DISCOVERY_LOOKBACK_DAYS) or published > now:
+                continue
+            item_id = hashlib.sha1((title + name).encode()).hexdigest()[:14]
+            found.append({"id": item_id, "title": title, "titleOriginal": title, "summary": title,
+                "why": "该消息来自公开行业媒体，请查看原始来源了解详情。",
+                "analysis": {"impact": "待进一步分析。", "watch": "关注原始来源与后续进展。"},
+                "category": category(title), "source": name, "sourceTier": "C", "verification": "reported",
+                "sourceCount": 1, "publishedAt": published.isoformat(), "publishedLabel": "媒体原始发布时间",
+                "url": link, "companies": [], "tags": [name, "媒体 RSS"], "baseScore": 60,
+                "signals": signals(title, source)})
+    return found
 
 def load_history(current_date, lookback_days=LOOKBACK_DAYS):
     archive = ROOT / "data/archive"
@@ -617,7 +657,7 @@ def collect_priority_personnel():
     return found
 
 def collect():
-    found = collect_cninfo_disclosures() + collect_hkex_disclosures() + collect_ir_disclosures()
+    found = collect_cninfo_disclosures() + collect_hkex_disclosures() + collect_ir_disclosures() + collect_direct_rss()
     now_utc = datetime.now(timezone.utc)
     for source in CONFIG["queries"]:
         is_listed_official = source.get("kind") == "listed-company-official"
@@ -677,7 +717,10 @@ def collect():
             if company_key:
                 key = f"{key}|{company_key}"
         dedup.setdefault(key, item)
-    candidates = list(dedup.values())
+    candidates = []
+    for item in dedup.values():
+        if not any(same_event(item, other) for other in candidates):
+            candidates.append(item)
     selected = []
     selected.extend([item for item in candidates if item.get("priorityDisclosure")][:24])
     selected_ids = {item["id"] for item in selected}
@@ -788,7 +831,6 @@ def main():
         )
     ]
     items = remove_historical_duplicates(items, current_date)
-    items = supplement_from_previous_feed(items)
     if not items: raise SystemExit("No candidates collected; existing feed preserved")
     payload = {"date":current_date,"generatedAt":now.isoformat(),"items":items}
     data = json.dumps(payload, ensure_ascii=False, indent=2) + "\n"

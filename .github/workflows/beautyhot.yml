@@ -11,6 +11,10 @@ on:
     - cron: "50 23 * * *"
     - cron: "20 0 * * *"
     - cron: "45 0 * * *"
+    # Additional Beijing-time refreshes at 12:15, 16:15 and 20:15.
+    - cron: "15 4 * * *"
+    - cron: "15 8 * * *"
+    - cron: "15 12 * * *"
 
 permissions:
   contents: write

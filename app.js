@@ -290,6 +290,13 @@ const confidenceBonus = { official: 10, corroborated: 7, reported: 2 };
 const confidenceLabel = { official: "官方确认", corroborated: "多源核验", reported: "媒体报道" };
 let flashItems = [];
 let latestItems = [];
+let latestIds = new Set();
+
+function newsFreshness(item) {
+  if (!latestIds.has(item.id)) return '历史记录';
+  const age = Date.now() - new Date(item.publishedAt).getTime();
+  return age >= 0 && age <= 24 * 60 * 60 * 1000 ? '最新一期 · 24小时内发布' : '最新一期 · 较早发布';
+}
 
 function renderFlash(items) {
   flashItems = [...items].filter(item => item.id && item.title && item.publishedAt)
@@ -459,6 +466,7 @@ function renderNews() {
           <span class="category-label">${CATEGORIES[item.category]}</span>
           <span class="meta-separator"></span>
           <span>${formatPublishedDate(item.publishedAt)}</span>
+          <span class="freshness-label">${newsFreshness(item)}</span>
           <span class="meta-separator"></span>
           <span>${item.source}</span>
           <span class="confidence ${item.verification === "reported" ? "reported" : ""}">${confidenceLabel[item.verification]}</span>
@@ -605,6 +613,11 @@ async function loadNewsFile(path, label = "最新动态") {
   NEWS = payload.items;
   if (path === './data/latest.json') {
     latestItems = payload.items;
+    latestIds = new Set(payload.items.map(item => item.id));
+    const updated = new Date(payload.generatedAt);
+    document.querySelector('#feed-updated').textContent = Number.isNaN(updated.getTime())
+      ? '更新时间暂不可用'
+      : `最新一期更新于 ${new Intl.DateTimeFormat('zh-CN', { timeZone: 'Asia/Shanghai', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hour12: false }).format(updated)}（北京时间）；历史内容按原日期显示`;
     renderFlash(payload.items);
   }
   state.category = "all";
@@ -620,6 +633,7 @@ async function loadPublishedNews() {
     await loadNewsFile("./data/latest.json", "最新动态");
   } catch {
     renderFlash([]);
+    document.querySelector('#feed-updated').textContent = '最新一期暂时无法读取，请稍后刷新';
     // Keep the bundled editorial fallback when the daily feed is unavailable.
   }
 }

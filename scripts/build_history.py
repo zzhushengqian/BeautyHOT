@@ -15,7 +15,9 @@ for path in paths:
         continue
     for item in payload.get('items', []):
         item_id = str(item.get('id', ''))
-        title = re.sub(r'\W+', '', (item.get('titleOriginal') or item.get('title') or '').lower())
+        raw_title = item.get('titleOriginal') or item.get('title') or ''
+        raw_title = re.sub(r'\s*[-–—|｜]\s*(?:36氪|36kr|界面新闻|第一财经|聚美丽|品观|wwd|happi)\s*$', '', raw_title, flags=re.IGNORECASE)
+        title = re.sub(r'\W+', '', raw_title.lower())
         if not item_id or not title or item_id in seen_ids or title in seen_titles:
             continue
         seen_ids.add(item_id)
