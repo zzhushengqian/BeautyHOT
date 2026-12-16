@@ -1,7 +1,103 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T05:57:46.672977+00:00",
+  "generatedAt": "2026-12-16T10:19:43.131432+00:00",
   "items": [
+    {
+      "id": "d4932d89df1dde",
+      "title": "Beiersdorf and Henkel Invest in IonKraft’s €9 Million Series A Funding Round",
+      "titleOriginal": "Beiersdorf and Henkel Invest in IonKraft’s €9 Million Series A Funding Round",
+      "summary": "Beiersdorf and Henkel Invest in IonKraft’s €9 Million Series A Funding Round",
+      "why": "该消息来自公开行业媒体，请查看原始来源了解详情。",
+      "analysis": {
+        "impact": "待进一步分析。",
+        "watch": "关注原始来源与后续进展。"
+      },
+      "category": "deals",
+      "source": "Global Cosmetics News",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-16T06:00:00+00:00",
+      "publishedLabel": "媒体原始发布时间",
+      "url": "https://www.globalcosmeticsnews.com/beiersdorf-and-henkel-invest-in-ionkrafts-e9-million-series-a-funding-round/",
+      "companies": [],
+      "tags": [
+        "Global Cosmetics News",
+        "媒体 RSS"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 8,
+        "magnitude": 9,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 8
+      }
+    },
+    {
+      "id": "6f7f7f8ecd82a2",
+      "title": "Cosmax and L’Oréal Develop New Anti-Ageing Cosmetics Ingredient",
+      "titleOriginal": "Cosmax and L’Oréal Develop New Anti-Ageing Cosmetics Ingredient",
+      "summary": "Cosmax and L’Oréal Develop New Anti-Ageing Cosmetics Ingredient",
+      "why": "该消息来自公开行业媒体，请查看原始来源了解详情。",
+      "analysis": {
+        "impact": "待进一步分析。",
+        "watch": "关注原始来源与后续进展。"
+      },
+      "category": "supply-chain",
+      "source": "Global Cosmetics News",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-16T06:00:00+00:00",
+      "publishedLabel": "媒体原始发布时间",
+      "url": "https://www.globalcosmeticsnews.com/cosmax-and-loreal-develop-new-anti-ageing-cosmetics-ingredient/",
+      "companies": [],
+      "tags": [
+        "Global Cosmetics News",
+        "媒体 RSS"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 8,
+        "actionability": 8
+      }
+    },
+    {
+      "id": "841ecbbc1e99d1",
+      "title": "Estée Lauder’s Nadine Graf Elected Vice-President of Cosmetics Europe",
+      "titleOriginal": "Estée Lauder’s Nadine Graf Elected Vice-President of Cosmetics Europe",
+      "summary": "Estée Lauder’s Nadine Graf Elected Vice-President of Cosmetics Europe",
+      "why": "该消息来自公开行业媒体，请查看原始来源了解详情。",
+      "analysis": {
+        "impact": "待进一步分析。",
+        "watch": "关注原始来源与后续进展。"
+      },
+      "category": "people",
+      "source": "Global Cosmetics News",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-16T06:00:00+00:00",
+      "publishedLabel": "媒体原始发布时间",
+      "url": "https://www.globalcosmeticsnews.com/estee-lauders-nadine-graf-elected-vice-president-of-cosmetics-europe/",
+      "companies": [],
+      "tags": [
+        "Global Cosmetics News",
+        "媒体 RSS"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
     {
       "id": "a58c7097977e49",
       "title": "中金零售美妆板块2027年度展望：聚焦情绪消费主线，静待景气修复",
@@ -160,6 +256,38 @@
         "china": 3,
         "novelty": 6,
         "actionability": 8
+      }
+    },
+    {
+      "id": "1c8639e78b4676",
+      "title": "How AI and GEO Are Fueling Beauty's Dupe Economy",
+      "titleOriginal": "How AI and GEO Are Fueling Beauty's Dupe Economy",
+      "summary": "How AI and GEO Are Fueling Beauty's Dupe Economy",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "BeautyMatter",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-15T20:11:24+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWlB3QkZwUjUyY25aemptaGw3dFpxSjJBRUc5SFlXMHJKdmJxaGFPTEc1Uy0xWkI2TG5TYVhDMm1aMkNvbG1HRnF6bjRJTWF0R3Z2Y19US1ZGd0pKZXJDcl9JVW5RZEhNX3BBTkUxd2VLdWpMbThXYjJVakJZcGtuQThOQUQ3ZG55bzhKWmVWTW1vc2FkdTZSSi1KOE5iVDh6?oc=5",
+      "companies": [],
+      "tags": [
+        "BeautyMatter",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
       }
     },
     {
