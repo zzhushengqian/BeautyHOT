@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T03:44:47.507514+00:00",
+  "generatedAt": "2026-12-16T05:57:46.672977+00:00",
   "items": [
     {
       "id": "a58c7097977e49",
@@ -215,6 +215,38 @@
       "companies": [],
       "tags": [
         "品观",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "740cc82ffc3c70",
+      "title": "Tom Ford Announces Global Fragrance Campaign Starring Emmanuel Macchia",
+      "titleOriginal": "Tom Ford Announces Global Fragrance Campaign Starring Emmanuel Macchia",
+      "summary": "Tom Ford Announces Global Fragrance Campaign Starring Emmanuel Macchia",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "WWD",
+      "sourceTier": "B",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-15T05:01:36+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZ1piSVpzRnM2Q0NTanFzVTVfWHlmMUxjdGpzS3R2bFFjYndqQzdkSjZ3LUJBWlZHWmNKVzFFeWJCQkU5LTVQdkRPVzFFdTJfcm1ZQ1JxNW9BMmJoeTE1dnh1dkdRTEdZSXVva25HdkI0TncyUTY3MWVhOEh6NU84UkpSVzE5clpKMmdwNVN0YVNnZW1ueVNpVnlR?oc=5",
+      "companies": [],
+      "tags": [
+        "WWD",
         "自动采集"
       ],
       "baseScore": 60,
