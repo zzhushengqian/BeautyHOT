@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T00:22:58.498033+00:00",
+  "generatedAt": "2026-12-16T03:44:47.507514+00:00",
   "items": [
     {
       "id": "a58c7097977e49",
@@ -17,9 +17,9 @@
       "sourceTier": "B",
       "verification": "reported",
       "sourceCount": 1,
-      "publishedAt": "2026-12-16T00:10:58+00:00",
+      "publishedAt": "2026-12-16T00:53:07+00:00",
       "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pdTZaZUs5Skt1S2RlcWNHc0dtQnRLNHk3WnFoYzZNNUVUMjJzek1CLWpPcmYzS3B6dDVJU0VHcVFYLWp5em9mem9fTkhzV0poMlprUkdn?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CaXYtdEoxMTRhUndOZU1xRkxERW9rcHAwUkF4MVJCYmo4T2c5QUlkY1ZWaE9vbEFDNkRoZFRVUjhIclZQRjR5Zl9YMHR1WEpQdEtlNzhnT3U?oc=5",
       "companies": [],
       "tags": [
         "界面新闻",
@@ -32,6 +32,134 @@
         "china": 3,
         "novelty": 6,
         "actionability": 6
+      }
+    },
+    {
+      "id": "e1492f298de534",
+      "title": "How Beauty Brands Are Turning HBCU Homecomings into Growth Opportunities",
+      "titleOriginal": "How Beauty Brands Are Turning HBCU Homecomings into Growth Opportunities",
+      "summary": "How Beauty Brands Are Turning HBCU Homecomings into Growth Opportunities",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "BeautyMatter",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-15T20:11:26+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOal9nY2t0a0N2b24xdzhvVW5WTV9IMVh6ajlyQlNiRi0yOGpjemFtTUNaTVpaWWZRLUQ0RFZKNDNFOERtdGJEVk1oendGcDJtTk95Y3EwV0ZHb3Q5VmlyRFQtdDg0amkwMlBoVGUxUzRqdmJFM29RQk1CZ2VsTlZHTQ?oc=5",
+      "companies": [],
+      "tags": [
+        "BeautyMatter",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "bb6e182a4fba30",
+      "title": "Middle East Skincare Market: Gen Z Drives Growth and Innovation",
+      "titleOriginal": "Middle East Skincare Market: Gen Z Drives Growth and Innovation",
+      "summary": "Middle East Skincare Market: Gen Z Drives Growth and Innovation",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "BeautyMatter",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-15T20:11:26+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZXBRSlp4Wld6eVlpd1hWUld4YXZyUHFkOUgxNWRzdzZNYXZ6dGFyS1RpNXVBLWY1bzk3ZzIzUHlBNUNNSzFHb0RfbkpXV1pHblEwZl9GcWFyZ0REdS1GWWpjTUZ3eUpEbmpzV2VkTWk1YXotb1ZaY2hjeW02R0w1enFGUUJwU0FHQ1Zj?oc=5",
+      "companies": [],
+      "tags": [
+        "BeautyMatter",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "4f8931a8c31aae",
+      "title": "A Global Guide to Trending Skincare Ingredients",
+      "titleOriginal": "A Global Guide to Trending Skincare Ingredients",
+      "summary": "A Global Guide to Trending Skincare Ingredients",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "supply-chain",
+      "source": "BeautyMatter",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-15T20:11:25+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vTTJGZVJ2TFVpM2hkNDgxa1owenh3VlVtSXR2TkZLa1RYTDVLanhidVdUcnFiTDlmWHpSWDh6VmNjaGdzSWJhSHRDRktWczhZRmZfVmVfZ0h5SVNyRnFNcUh2akdXMHo1d3VRQkY2V0dOcDA?oc=5",
+      "companies": [],
+      "tags": [
+        "BeautyMatter",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 8
+      }
+    },
+    {
+      "id": "f446933f299052",
+      "title": "Mass vs. Prestige Beauty: The Changing Retail Landscape in 2027",
+      "titleOriginal": "Mass vs. Prestige Beauty: The Changing Retail Landscape in 2027",
+      "summary": "Mass vs. Prestige Beauty: The Changing Retail Landscape in 2027",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "channels",
+      "source": "BeautyMatter",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-15T20:11:25+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5mOVBtcnhtX3hFazRzY21ndUxreGpoYzNZNTdpNlhaTHdKbEJaU3JkWm85Nk1pd1JzOExNc0V2QmVJYXZueXFsVWlVVkdmc3VYWWczMVc1Q20wZGRfMWtkUmozM2pkakVoRmwzS0d4Rzg3OWlnZGZRYmFtV2dOUQ?oc=5",
+      "companies": [],
+      "tags": [
+        "BeautyMatter",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 8
       }
     },
     {
