@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-17T17:56:05.450779+00:00",
+  "items": [
+    {
+      "id": "3f9635b7cb54a0",
+      "title": "NIQ Gen Alpha Beauty",
+      "titleOriginal": "NIQ Gen Alpha Beauty",
+      "summary": "NIQ Gen Alpha Beauty",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "CEW",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-17T00:55:51+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaVgxM041d3BueWRrUmJSd1Etblowb2MxX0k4UWNkdXQ4dzZYd3B3cTBoejJRMUlyTVhzQW9OSkxNd19NZS1zMUo4X3R6OGFTMVEzOFlTYkxoVDFxVXhQb0k4TU5IeUpvdndUSy16X2RRdERsYnFnVk5kT1BpdTRJb3MtRWVuN2J6SHVDTjVDbVpENVE3?oc=5",
+      "companies": [],
+      "tags": [
+        "CEW",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "ee82ce08ab3b44",
+      "title": "Why skin care ampoules are emerging as a major beauty trend for 2027",
+      "titleOriginal": "Why skin care ampoules are emerging as a major beauty trend for 2027",
+      "summary": "Why skin care ampoules are emerging as a major beauty trend for 2027",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "Cosmetics Business",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-15T11:33:48+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9GbTByNUFyQ0hZS1daZmtGb3hWXzkxUVJrUGQyX05BaEs0Z3IybUxNcm9ZYmF6QnRDa2txMGhZTGJPQjQ3TEZOeVRDVkJBQ2lRR1pzRnFENU4taldCZlBsa3Fydkd3bHdUNjlSM0NGdVk0YV85c2pqeXhR?oc=5",
+      "companies": [],
+      "tags": [
+        "Cosmetics Business",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    }
+  ]
+}

@@ -1,92 +1,28 @@
 {
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T15:06:02.742143+00:00",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-17T17:56:05.450779+00:00",
   "items": [
     {
-      "id": "ba92363ad53527",
-      "title": "EXCLUSIVE: P&G Beauty to Acquire Drmtlgy",
-      "titleOriginal": "EXCLUSIVE: P&G Beauty to Acquire Drmtlgy",
-      "summary": "EXCLUSIVE: P&G Beauty to Acquire Drmtlgy",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "deals",
-      "source": "WWD",
-      "sourceTier": "B",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-16T18:00:37+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQenh2WnpkOFpfa2lTdWxkM0x3ZFl3OHZXdG1nR0VKOVVIdTNhcExXRldIZUlibHYtNnF2WDdUYmNYUWZ2TVE4OVZuVHpRNVZDYnpVTDBBWXhBRjh1ak1RZVVjaGpYbzVBcnZYQ3dBcUZpQXBRdk1ueWt3eVFQdDFvNWhlVjAwR2FnaFlfZFZ1VzBMRU9Nb3ZuNjFVV1o?oc=5",
-      "companies": [],
-      "tags": [
-        "WWD",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 8,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 8,
-        "actionability": 8
-      }
-    },
-    {
-      "id": "bb322f2596cf6a",
-      "title": "EXCLUSIVE: Melanie Martinez Turns Three ‘Portals’ Songs Into New Fragrances",
-      "titleOriginal": "EXCLUSIVE: Melanie Martinez Turns Three ‘Portals’ Songs Into New Fragrances",
-      "summary": "EXCLUSIVE: Melanie Martinez Turns Three ‘Portals’ Songs Into New Fragrances",
+      "id": "3f9635b7cb54a0",
+      "title": "NIQ Gen Alpha Beauty",
+      "titleOriginal": "NIQ Gen Alpha Beauty",
+      "summary": "NIQ Gen Alpha Beauty",
       "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
       "analysis": {
         "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
         "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
       },
       "category": "brands",
-      "source": "WWD",
-      "sourceTier": "B",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-15T23:02:08+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYWdtTklpS3ptRGRhai12Um5FckoxeTdxVWJKTmZMY0VrWEJzSlRpNHRGeHEyVjlyeHZxcHB3cE5ZUThrUWU4bDdwTHA2cW9abUllTmk2RS1DZWlxRmdDV0I4RHFQX3pwTjY3ZV9BTDN6cTM2dTZLUXYzOE1nakw5NDlndjdJaEFaRGswbndLUjlLMW1VQzZKU1VGeldvVjQyZVAwZjJZbzEtV0tDamc?oc=5",
-      "companies": [],
-      "tags": [
-        "WWD",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 8,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "dafc15347eab91",
-      "title": "华伦天奴加码高端香氛？",
-      "titleOriginal": "华伦天奴加码高端香氛？",
-      "summary": "华伦天奴加码高端香氛？",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "聚美丽",
+      "source": "CEW",
       "sourceTier": "C",
       "verification": "reported",
       "sourceCount": 1,
-      "publishedAt": "2026-12-15T22:45:51+00:00",
+      "publishedAt": "2026-12-17T00:55:51+00:00",
       "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd041VkNrSmR1UUZyTk5vS0FhNUNrTUxZX1k5SmR4LUhoeHExU3J3VHh6RG1pU1pSamJmZndsbVl6ZS1YRVVab1lic0JPbEpNcUtLYlFSQUpmcXpFanZrT3o3bGpJZG1UenRJSjdDQW9MYmc1VjVUUHZQQmhISmpHbVVNWDlMNjAw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaVgxM041d3BueWRrUmJSd1Etblowb2MxX0k4UWNkdXQ4dzZYd3B3cTBoejJRMUlyTVhzQW9OSkxNd19NZS1zMUo4X3R6OGFTMVEzOFlTYkxoVDFxVXhQb0k4TU5IeUpvdndUSy16X2RRdERsYnFnVk5kT1BpdTRJb3MtRWVuN2J6SHVDTjVDbVpENVE3?oc=5",
       "companies": [],
       "tags": [
-        "聚美丽",
+        "CEW",
         "自动采集"
       ],
       "baseScore": 60,
@@ -99,74 +35,10 @@
       }
     },
     {
-      "id": "6d6f0a50fafa33",
-      "title": "Beauty Tips From the Dallas Cowboys Cheerleaders: ‘The High Maintenance Things You Do to Be Low Maintenance’",
-      "titleOriginal": "Beauty Tips From the Dallas Cowboys Cheerleaders: ‘The High Maintenance Things You Do to Be Low Maintenance’",
-      "summary": "Beauty Tips From the Dallas Cowboys Cheerleaders: ‘The High Maintenance Things You Do to Be Low Maintenance’",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "WWD",
-      "sourceTier": "B",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-15T20:16:18+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeHNJNnl0RWxnSnM5dkFzWVVTYi1feDBkdnRYYTJRQjhxamdKejE1WUlxa0g0R01nT3ljWXpXcmY2R056Yi1SbndLYjhNVXNwWUNPMy1xUF82bk9GLTBDaUxKdXE2ZndaZEJhWFJVV1NabzNheENoSUEwcXVsaXBYdUN1SDdmSUItN2JwbWV6SXl2VlVGZ0lkZzU1b295WjZrOG1PTw?oc=5",
-      "companies": [],
-      "tags": [
-        "WWD",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "87c70ae7e86ff8",
-      "title": "Sol de Janeiro Embraces Vanilla-Maxxing",
-      "titleOriginal": "Sol de Janeiro Embraces Vanilla-Maxxing",
-      "summary": "Sol de Janeiro Embraces Vanilla-Maxxing",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "Beauty Packaging",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-15T13:38:00+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOXJzRklwVDdQSFZzU3RzWEhjTHk2ZWNnWTZQbWZONFNyWkNXQndTSUJzanAxcWFwSkR0X0ZDRTlnb1l5VVVBRE1qdlhBV1dwSEdvUlAwX05OaEtoSUJGRThsdGpLb2dueXEzQ3pKeUZOdEZZdXJWakxEbFYxTmgtWVJ5TU9aS21BSVNqTnBLQQ?oc=5",
-      "companies": [],
-      "tags": [
-        "Beauty Packaging",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "bc006745af9850",
-      "title": "Estée Lauder Companies Nadine Graf elected VP of Cosmetics Europe",
-      "titleOriginal": "Estée Lauder Companies Nadine Graf elected VP of Cosmetics Europe",
-      "summary": "Estée Lauder Companies Nadine Graf elected VP of Cosmetics Europe",
+      "id": "ee82ce08ab3b44",
+      "title": "Why skin care ampoules are emerging as a major beauty trend for 2027",
+      "titleOriginal": "Why skin care ampoules are emerging as a major beauty trend for 2027",
+      "summary": "Why skin care ampoules are emerging as a major beauty trend for 2027",
       "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
       "analysis": {
         "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
@@ -177,76 +49,12 @@
       "sourceTier": "C",
       "verification": "reported",
       "sourceCount": 1,
-      "publishedAt": "2026-12-15T12:28:59+00:00",
+      "publishedAt": "2026-12-15T11:33:48+00:00",
       "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb21oQW55eGVCbmFhZjF3REttckc1andOUTZSZmZ4TC1sSWtiSVQzUmRJMXE1N1ZpMUs5NXJRLTVmQ2tIQ25FaDhPVG4xVmpwTXB0eWtlM1lqNlJmYjRqMVN1OHYzRDk4TS03Y2RrU25XMk5CMFhma3Q4RGpkN05MNk9XY285ZmJ4Q29TTjE4LXBCVkdGT0dxZGNpRl9pdw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9GbTByNUFyQ0hZS1daZmtGb3hWXzkxUVJrUGQyX05BaEs0Z3IybUxNcm9ZYmF6QnRDa2txMGhZTGJPQjQ3TEZOeVRDVkJBQ2lRR1pzRnFENU4taldCZlBsa3Fydkd3bHdUNjlSM0NGdVk0YV85c2pqeXhR?oc=5",
       "companies": [],
       "tags": [
         "Cosmetics Business",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "a1e8ccc995a847",
-      "title": "珀莱雅、缙嘉高管跳槽上美",
-      "titleOriginal": "珀莱雅、缙嘉高管跳槽上美",
-      "summary": "珀莱雅、缙嘉高管跳槽上美",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "聚美丽",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-11T08:40:13+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rZU5KUklFYzBsSUQwdDVUWVU2TER6anNHd3doT3hURV9yTHctRi00SzNFV1J5MTVBVWd6WjNROFAwWUVBQ1dyR2tNOEszRW5TUkVr?oc=5",
-      "companies": [],
-      "tags": [
-        "聚美丽",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "55f52cfd4e3f97",
-      "title": "ASOS Rebrands Face + Body Category as ASOS Beauty with London Pop-Up",
-      "titleOriginal": "ASOS Rebrands Face + Body Category as ASOS Beauty with London Pop-Up",
-      "summary": "ASOS Rebrands Face + Body Category as ASOS Beauty with London Pop-Up",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "Global Cosmetics News",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-11T06:00:47+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxON1pkcFJCNGY1T19VMmJOWXBOWHN6VGREYWxVS0hvNElyTno1d1haOW03RzhVNVdhVmhBeG9PSUJOQTl4d3E1aVhCZ0FjcUJwbW1WTnNSRy12S0xrb0ZPekFsZTQxdjZlRzFXU1ZhRVc4UlVkOU9FR2p4TnJ0OVQ1Q1ZTQ2ZPQk9GNk1qakRrTDhlcXRlZW5fYnFjeTVPTVR1dVlUTXRB?oc=5",
-      "companies": [],
-      "tags": [
-        "Global Cosmetics News",
         "自动采集"
       ],
       "baseScore": 60,
