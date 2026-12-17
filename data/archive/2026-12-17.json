@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "generatedAt": "2026-12-17T06:36:52.771425+00:00",
+  "generatedAt": "2026-12-17T10:58:06.216704+00:00",
   "items": [
     {
       "id": "ba92363ad53527",
@@ -32,6 +32,70 @@
         "china": 3,
         "novelty": 8,
         "actionability": 8
+      }
+    },
+    {
+      "id": "bb322f2596cf6a",
+      "title": "EXCLUSIVE: Melanie Martinez Turns Three ‘Portals’ Songs Into New Fragrances",
+      "titleOriginal": "EXCLUSIVE: Melanie Martinez Turns Three ‘Portals’ Songs Into New Fragrances",
+      "summary": "EXCLUSIVE: Melanie Martinez Turns Three ‘Portals’ Songs Into New Fragrances",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "WWD",
+      "sourceTier": "B",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-15T23:02:08+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYWdtTklpS3ptRGRhai12Um5FckoxeTdxVWJKTmZMY0VrWEJzSlRpNHRGeHEyVjlyeHZxcHB3cE5ZUThrUWU4bDdwTHA2cW9abUllTmk2RS1DZWlxRmdDV0I4RHFQX3pwTjY3ZV9BTDN6cTM2dTZLUXYzOE1nakw5NDlndjdJaEFaRGswbndLUjlLMW1VQzZKU1VGeldvVjQyZVAwZjJZbzEtV0tDamc?oc=5",
+      "companies": [],
+      "tags": [
+        "WWD",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 8,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "dafc15347eab91",
+      "title": "华伦天奴加码高端香氛？",
+      "titleOriginal": "华伦天奴加码高端香氛？",
+      "summary": "华伦天奴加码高端香氛？",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "聚美丽",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-15T22:45:51+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd041VkNrSmR1UUZyTk5vS0FhNUNrTUxZX1k5SmR4LUhoeHExU3J3VHh6RG1pU1pSamJmZndsbVl6ZS1YRVVab1lic0JPbEpNcUtLYlFSQUpmcXpFanZrT3o3bGpJZG1UenRJSjdDQW9MYmc1VjVUUHZQQmhISmpHbVVNWDlMNjAw?oc=5",
+      "companies": [],
+      "tags": [
+        "聚美丽",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
       }
     },
     {
@@ -87,6 +151,70 @@
       "companies": [],
       "tags": [
         "Beauty Packaging",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "bc006745af9850",
+      "title": "Estée Lauder Companies Nadine Graf elected VP of Cosmetics Europe",
+      "titleOriginal": "Estée Lauder Companies Nadine Graf elected VP of Cosmetics Europe",
+      "summary": "Estée Lauder Companies Nadine Graf elected VP of Cosmetics Europe",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "Cosmetics Business",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-15T12:28:59+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb21oQW55eGVCbmFhZjF3REttckc1andOUTZSZmZ4TC1sSWtiSVQzUmRJMXE1N1ZpMUs5NXJRLTVmQ2tIQ25FaDhPVG4xVmpwTXB0eWtlM1lqNlJmYjRqMVN1OHYzRDk4TS03Y2RrU25XMk5CMFhma3Q4RGpkN05MNk9XY285ZmJ4Q29TTjE4LXBCVkdGT0dxZGNpRl9pdw?oc=5",
+      "companies": [],
+      "tags": [
+        "Cosmetics Business",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "a1e8ccc995a847",
+      "title": "珀莱雅、缙嘉高管跳槽上美",
+      "titleOriginal": "珀莱雅、缙嘉高管跳槽上美",
+      "summary": "珀莱雅、缙嘉高管跳槽上美",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "聚美丽",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-11T08:40:13+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rZU5KUklFYzBsSUQwdDVUWVU2TER6anNHd3doT3hURV9yTHctRi00SzNFV1J5MTVBVWd6WjNROFAwWUVBQ1dyR2tNOEszRW5TUkVr?oc=5",
+      "companies": [],
+      "tags": [
+        "聚美丽",
         "自动采集"
       ],
       "baseScore": 60,
