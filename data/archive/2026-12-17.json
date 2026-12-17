@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "generatedAt": "2026-12-17T03:36:10.068253+00:00",
+  "generatedAt": "2026-12-17T06:02:16.839178+00:00",
   "items": [
     {
       "id": "ba92363ad53527",
@@ -32,6 +32,38 @@
         "china": 3,
         "novelty": 8,
         "actionability": 8
+      }
+    },
+    {
+      "id": "87c70ae7e86ff8",
+      "title": "Sol de Janeiro Embraces Vanilla-Maxxing",
+      "titleOriginal": "Sol de Janeiro Embraces Vanilla-Maxxing",
+      "summary": "Sol de Janeiro Embraces Vanilla-Maxxing",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "Beauty Packaging",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-15T13:38:00+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOXJzRklwVDdQSFZzU3RzWEhjTHk2ZWNnWTZQbWZONFNyWkNXQndTSUJzanAxcWFwSkR0X0ZDRTlnb1l5VVVBRE1qdlhBV1dwSEdvUlAwX05OaEtoSUJGRThsdGpLb2dueXEzQ3pKeUZOdEZZdXJWakxEbFYxTmgtWVJ5TU9aS21BSVNqTnBLQQ?oc=5",
+      "companies": [],
+      "tags": [
+        "Beauty Packaging",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
       }
     }
   ]
