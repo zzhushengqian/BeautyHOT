@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-18T17:43:29.198545+00:00",
+  "items": [
+    {
+      "id": "951016c12b08f7",
+      "title": "表演有效、组团出海，韩国美妆如何抢占美国市场？",
+      "titleOriginal": "表演有效、组团出海，韩国美妆如何抢占美国市场？",
+      "summary": "表演有效、组团出海，韩国美妆如何抢占美国市场？",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "36Kr",
+      "sourceTier": "B",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-17T18:11:00+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBZWDY2bHVTT2cwSUlKVWxYSFUwM2ZHVDVLdzdlLUlwcE15Q0VBMmVKSzJPcWEtT09aT3QwQ0tIQ3dwSUkwQ0EyT1pWYlVwdw?oc=5",
+      "companies": [],
+      "tags": [
+        "36Kr",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    }
+  ]
+}
