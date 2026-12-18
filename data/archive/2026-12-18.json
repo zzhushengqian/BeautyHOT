@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generatedAt": "2026-12-18T02:47:08.564429+00:00",
+  "generatedAt": "2026-12-18T05:32:36.844655+00:00",
   "items": [
     {
       "id": "034a9fdece9d79",
@@ -126,38 +126,6 @@
         "impact": 6,
         "magnitude": 6,
         "china": 10,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "33cf929a5224db",
-      "title": "South Korea Seeks Tariff Exemptions for Cosmetics Exports to Mexico",
-      "titleOriginal": "South Korea Seeks Tariff Exemptions for Cosmetics Exports to Mexico",
-      "summary": "South Korea Seeks Tariff Exemptions for Cosmetics Exports to Mexico",
-      "why": "该消息来自公开行业媒体，请查看原始来源了解详情。",
-      "analysis": {
-        "impact": "待进一步分析。",
-        "watch": "关注原始来源与后续进展。"
-      },
-      "category": "brands",
-      "source": "Global Cosmetics News",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-17T06:00:00+00:00",
-      "publishedLabel": "媒体原始发布时间",
-      "url": "https://www.globalcosmeticsnews.com/south-korea-seeks-tariff-exemptions-for-cosmetics-exports-to-mexico/",
-      "companies": [],
-      "tags": [
-        "Global Cosmetics News",
-        "媒体 RSS"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
         "novelty": 6,
         "actionability": 6
       }
