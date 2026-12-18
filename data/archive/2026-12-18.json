@@ -1,36 +1,68 @@
 {
   "date": "2026-12-18",
-  "generatedAt": "2026-12-18T05:54:26.500663+00:00",
+  "generatedAt": "2026-12-18T10:33:28.625086+00:00",
   "items": [
     {
-      "id": "034a9fdece9d79",
-      "title": "Kosé Confirms Customer Data Breach Following Cyberattack on Digital Consultation Service",
-      "titleOriginal": "Kosé Confirms Customer Data Breach Following Cyberattack on Digital Consultation Service",
-      "summary": "Kosé Confirms Customer Data Breach Following Cyberattack on Digital Consultation Service",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "id": "f840ceed134873",
+      "title": "Olive Young Global Surpasses 9 Million Monthly Active Users as K-Beauty Demand Accelerates",
+      "titleOriginal": "Olive Young Global Surpasses 9 Million Monthly Active Users as K-Beauty Demand Accelerates",
+      "summary": "Olive Young Global Surpasses 9 Million Monthly Active Users as K-Beauty Demand Accelerates",
+      "why": "该消息来自公开行业媒体，请查看原始来源了解详情。",
       "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+        "impact": "待进一步分析。",
+        "watch": "关注原始来源与后续进展。"
       },
-      "category": "channels",
+      "category": "brands",
       "source": "Global Cosmetics News",
       "sourceTier": "C",
       "verification": "reported",
       "sourceCount": 1,
-      "publishedAt": "2026-12-18T01:16:33+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS2JuSmJtNGgxX2JIRWFWaTk1TGdFVTJFOGZKQ21Fbmx0UTZtanVFUTB2a0hHdEd0c1p1QUVmWTdQdmlKT2kwR1pBNHlySHNoYlI4RW1kSVhEWFBGekY0RXcxaW5KVVNzcGpPMkEtLVFLRVV3WmUxNTJHa3VXWG5mR3pQTXVsbC1sa0c4RmtnUFhxdHNGWVZIQ3BGN2tpcTdJUzJlVGFFNXdOXzYtcUdEYVhTQ2M4YUx3b2Z5WnhKX1V2NTQ?oc=5",
+      "publishedAt": "2026-12-18T06:00:00+00:00",
+      "publishedLabel": "媒体原始发布时间",
+      "url": "https://www.globalcosmeticsnews.com/olive-young-global-surpasses-9-million-monthly-active-users-as-k-beauty-demand-accelerates/",
       "companies": [],
       "tags": [
         "Global Cosmetics News",
-        "自动采集"
+        "媒体 RSS"
       ],
       "baseScore": 60,
       "signals": {
         "impact": 6,
-        "magnitude": 6,
+        "magnitude": 9,
         "china": 3,
         "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "366e36c912cec0",
+      "title": "Sodalis Group Acquires Laboratoire Native to Expand Pharmacy-Led Cosmetics Business",
+      "titleOriginal": "Sodalis Group Acquires Laboratoire Native to Expand Pharmacy-Led Cosmetics Business",
+      "summary": "Sodalis Group Acquires Laboratoire Native to Expand Pharmacy-Led Cosmetics Business",
+      "why": "该消息来自公开行业媒体，请查看原始来源了解详情。",
+      "analysis": {
+        "impact": "待进一步分析。",
+        "watch": "关注原始来源与后续进展。"
+      },
+      "category": "deals",
+      "source": "Global Cosmetics News",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-18T06:00:00+00:00",
+      "publishedLabel": "媒体原始发布时间",
+      "url": "https://www.globalcosmeticsnews.com/sodalis-group-acquires-laboratoire-native-to-expand-pharmacy-led-cosmetics-business/",
+      "companies": [],
+      "tags": [
+        "Global Cosmetics News",
+        "媒体 RSS"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 8,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 8,
         "actionability": 8
       }
     },
@@ -49,7 +81,7 @@
       "sourceTier": "C",
       "verification": "reported",
       "sourceCount": 1,
-      "publishedAt": "2026-12-18T00:56:15+00:00",
+      "publishedAt": "2026-12-18T01:00:28+00:00",
       "publishedLabel": "最近 14 天",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOFRoZFg3eGZXYV9CYkJMMEtfc3h5Zms4S3pnNXpEX1lDMlB0VWNYTGJkNWZ5bWt0bTZPNExKcjA5c2k0SlF0OC1iSk5GR2hqVkx6Y3Q4WGZxTjN6NnJrZW5fSlQwS0VtcXVULXZxMGRaZUFxT00xdUtIZ2RVZlVBYk83eHoweDJ0a2M2elJpMGMwX1U0X25z?oc=5",
       "companies": [],
@@ -87,6 +119,38 @@
       "companies": [],
       "tags": [
         "BeautyMatter",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "951016c12b08f7",
+      "title": "表演有效、组团出海，韩国美妆如何抢占美国市场？",
+      "titleOriginal": "表演有效、组团出海，韩国美妆如何抢占美国市场？",
+      "summary": "表演有效、组团出海，韩国美妆如何抢占美国市场？",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "36Kr",
+      "sourceTier": "B",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-17T18:11:00+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBZWDY2bHVTT2cwSUlKVWxYSFUwM2ZHVDVLdzdlLUlwcE15Q0VBMmVKSzJPcWEtT09aT3QwQ0tIQ3dwSUkwQ0EyT1pWYlVwdw?oc=5",
+      "companies": [],
+      "tags": [
+        "36Kr",
         "自动采集"
       ],
       "baseScore": 60,
@@ -192,6 +256,38 @@
         "china": 3,
         "novelty": 6,
         "actionability": 6
+      }
+    },
+    {
+      "id": "73834e37d5c9eb",
+      "title": "Kosé Confirms Customer Data Breach Following Cyberattack on Digital Consultation Service",
+      "titleOriginal": "Kosé Confirms Customer Data Breach Following Cyberattack on Digital Consultation Service",
+      "summary": "Kosé Confirms Customer Data Breach Following Cyberattack on Digital Consultation Service",
+      "why": "该消息来自公开行业媒体，请查看原始来源了解详情。",
+      "analysis": {
+        "impact": "待进一步分析。",
+        "watch": "关注原始来源与后续进展。"
+      },
+      "category": "channels",
+      "source": "Global Cosmetics News",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-17T06:00:00+00:00",
+      "publishedLabel": "媒体原始发布时间",
+      "url": "https://www.globalcosmeticsnews.com/kose-confirms-customer-data-breach-following-cyberattack-on-digital-consultation-service/",
+      "companies": [],
+      "tags": [
+        "Global Cosmetics News",
+        "媒体 RSS"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 8
       }
     },
     {
