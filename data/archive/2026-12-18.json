@@ -1,7 +1,167 @@
 {
   "date": "2026-12-18",
-  "generatedAt": "2026-12-17T17:56:05.450779+00:00",
+  "generatedAt": "2026-12-18T02:47:08.564429+00:00",
   "items": [
+    {
+      "id": "034a9fdece9d79",
+      "title": "Kosé Confirms Customer Data Breach Following Cyberattack on Digital Consultation Service",
+      "titleOriginal": "Kosé Confirms Customer Data Breach Following Cyberattack on Digital Consultation Service",
+      "summary": "Kosé Confirms Customer Data Breach Following Cyberattack on Digital Consultation Service",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "channels",
+      "source": "Global Cosmetics News",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-18T01:16:33+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS2JuSmJtNGgxX2JIRWFWaTk1TGdFVTJFOGZKQ21Fbmx0UTZtanVFUTB2a0hHdEd0c1p1QUVmWTdQdmlKT2kwR1pBNHlySHNoYlI4RW1kSVhEWFBGekY0RXcxaW5KVVNzcGpPMkEtLVFLRVV3WmUxNTJHa3VXWG5mR3pQTXVsbC1sa0c4RmtnUFhxdHNGWVZIQ3BGN2tpcTdJUzJlVGFFNXdOXzYtcUdEYVhTQ2M4YUx3b2Z5WnhKX1V2NTQ?oc=5",
+      "companies": [],
+      "tags": [
+        "Global Cosmetics News",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 8
+      }
+    },
+    {
+      "id": "86cfd3d358b659",
+      "title": "The Beauty Gap: Where Skincare Claims Miss Consumer Demand",
+      "titleOriginal": "The Beauty Gap: Where Skincare Claims Miss Consumer Demand",
+      "summary": "The Beauty Gap: Where Skincare Claims Miss Consumer Demand",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "BeautyMatter",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-18T00:56:15+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOFRoZFg3eGZXYV9CYkJMMEtfc3h5Zms4S3pnNXpEX1lDMlB0VWNYTGJkNWZ5bWt0bTZPNExKcjA5c2k0SlF0OC1iSk5GR2hqVkx6Y3Q4WGZxTjN6NnJrZW5fSlQwS0VtcXVULXZxMGRaZUFxT00xdUtIZ2RVZlVBYk83eHoweDJ0a2M2elJpMGMwX1U0X25z?oc=5",
+      "companies": [],
+      "tags": [
+        "BeautyMatter",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "2927475d8cabd4",
+      "title": "What Will Be K-Beauty's Next Big Exports?",
+      "titleOriginal": "What Will Be K-Beauty's Next Big Exports?",
+      "summary": "What Will Be K-Beauty's Next Big Exports?",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "BeautyMatter",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-17T20:21:39+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85SkJSNVQ4TDd3Q0RrLXpmVmFPWmRTeUpKSUdLUEhZQkdnMTlsUnlYNnIySUJrdUdoNmg3a0p2dldsSWZDOHhBaDlmaEZoR2dNbTRqTTlhTHYtLU5kTEZoaVYxLUlhRWU2dUE?oc=5",
+      "companies": [],
+      "tags": [
+        "BeautyMatter",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "dc5f7b2e4c5026",
+      "title": "失意中国市场，K-beauty“西进”押注北美",
+      "titleOriginal": "失意中国市场，K-beauty“西进”押注北美",
+      "summary": "失意中国市场，K-beauty“西进”押注北美",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "第一财经",
+      "sourceTier": "B",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-17T11:52:59+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ZNWdUbjd6Y0pkcnZReXYyWWFmaFZSOEFCSFd1UV9KdXExTWVtcjlDcE1YVmNZdTlycm5TM1F2TDJyMGZreWJnQVVmWEhoSjRpNDRR?oc=5",
+      "companies": [],
+      "tags": [
+        "第一财经",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 10,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "33cf929a5224db",
+      "title": "South Korea Seeks Tariff Exemptions for Cosmetics Exports to Mexico",
+      "titleOriginal": "South Korea Seeks Tariff Exemptions for Cosmetics Exports to Mexico",
+      "summary": "South Korea Seeks Tariff Exemptions for Cosmetics Exports to Mexico",
+      "why": "该消息来自公开行业媒体，请查看原始来源了解详情。",
+      "analysis": {
+        "impact": "待进一步分析。",
+        "watch": "关注原始来源与后续进展。"
+      },
+      "category": "brands",
+      "source": "Global Cosmetics News",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-17T06:00:00+00:00",
+      "publishedLabel": "媒体原始发布时间",
+      "url": "https://www.globalcosmeticsnews.com/south-korea-seeks-tariff-exemptions-for-cosmetics-exports-to-mexico/",
+      "companies": [],
+      "tags": [
+        "Global Cosmetics News",
+        "媒体 RSS"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
     {
       "id": "3f9635b7cb54a0",
       "title": "NIQ Gen Alpha Beauty",
@@ -23,6 +183,38 @@
       "companies": [],
       "tags": [
         "CEW",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "eb2978c831dc38",
+      "title": "Sephoria 2027 Returns to Los Angeles With Beauty Metropolis",
+      "titleOriginal": "Sephoria 2027 Returns to Los Angeles With Beauty Metropolis",
+      "summary": "Sephoria 2027 Returns to Los Angeles With Beauty Metropolis",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "BeautyMatter",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-16T20:34:20+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMnV0VzBoUUp5ZkZtSk9RdVhCSE9MM21obGpadEpSUUl5YnFia2gzYWR2VGFUZ1NUdzBXNDRVWG80REZucVJreEdxcWhlVEtmWjd3SkFzX0JhcEtBdVdQYnFZV1N0Vk9MdkgxU3hNUGp0WTVrRTRQWVhrckZxV2VFWlBtYlpUU3BnMm5tNHliN2xvcHJx?oc=5",
+      "companies": [],
+      "tags": [
+        "BeautyMatter",
         "自动采集"
       ],
       "baseScore": 60,
