@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generatedAt": "2026-12-18T17:43:29.198545+00:00",
+  "generatedAt": "2026-12-19T02:43:50.144007+00:00",
   "items": [
     {
       "id": "951016c12b08f7",
@@ -24,6 +24,102 @@
       "tags": [
         "36Kr",
         "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "8739d7d34cb315",
+      "title": "Senior Engineer, Android - Sephora - 301108",
+      "titleOriginal": "Senior Engineer, Android - Sephora - 301108",
+      "summary": "Senior Engineer, Android - Sephora - 301108",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "channels",
+      "source": "LVMH",
+      "sourceTier": "A",
+      "verification": "official",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-17T11:17:00+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3MmlzSE80Y0UyTXM0THNUWFFlZEZib2Z5NGtVaVRVYVZDeHdGbjlBOF8yc19JdjA4NjdiSmZENHRqOUZnX1I0bWdTeDdid0hRcTJYc1VMN2JXYU1QTk50OTduaw?oc=5",
+      "companies": [],
+      "tags": [
+        "LVMH",
+        "官方信源"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 8
+      }
+    },
+    {
+      "id": "0af95dd59b276e",
+      "title": "宝洁拟收购皮肤学级护肤品牌",
+      "titleOriginal": "宝洁拟收购皮肤学级护肤品牌",
+      "summary": "宝洁拟收购皮肤学级护肤品牌",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "deals",
+      "source": "聚美丽",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-17T07:17:13+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uYXNCa0s5Z1QteFlzM0FwdmJ5M0hXVmpoR2tzdlNOQUYwZEtOemh5MHNwTWJGVk16Z3A2MHdIcS1JSWhWTHJsckJjUFQ2QVZSWHI0?oc=5",
+      "companies": [],
+      "tags": [
+        "聚美丽",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 8,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 8,
+        "actionability": 8
+      }
+    },
+    {
+      "id": "95ccb094df5470",
+      "title": "Boutique Proprietor-Rye - BeneFit Cosmetics - BEF...",
+      "titleOriginal": "Boutique Proprietor-Rye - BeneFit Cosmetics - BEF...",
+      "summary": "Boutique Proprietor-Rye - BeneFit Cosmetics - BEF...",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "LVMH",
+      "sourceTier": "A",
+      "verification": "official",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-07T08:00:00+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81TFVJVTdldV9ZQnNtZVp6ekI0TGdWQV9EbGItcll3YnBYQlZkeHJFVFpjdHVXbFVDeHp2bVdMR0xySzI0X2pla3BqQzZxSEtUWFpuT1hTYmNVM2ZnWVBHbURCcW0tV2hWdDZPdw?oc=5",
+      "companies": [],
+      "tags": [
+        "LVMH",
+        "官方信源"
       ],
       "baseScore": 60,
       "signals": {
