@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "generatedAt": "2026-12-20T10:08:47.139832+00:00",
+  "generatedAt": "2026-12-20T14:33:16.542883+00:00",
   "items": [
     {
       "id": "4038dd26160644",
@@ -24,6 +24,38 @@
       "tags": [
         "Global Cosmetics News",
         "媒体 RSS"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 8,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "75319859422ba3",
+      "title": "Ryanair due to receive first Boeing MAX 10 aircraft in January, CEO says",
+      "titleOriginal": "Ryanair due to receive first Boeing MAX 10 aircraft in January, CEO says",
+      "summary": "Ryanair due to receive first Boeing MAX 10 aircraft in January, CEO says",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "people",
+      "source": "Reuters",
+      "sourceTier": "B",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-18T10:17:29+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNWFWWUtrblVPZXpvV3FPYTJUWHEzRm55MlBQMnp2Y1d4Z2hIdVp5czB5Ti1PaUg5T180M2VhWXlydGV5eVhJd19NcTZwWUpWUHJCQmlWeFFPbGlTNVB3VG1wQU55NzhpYWdMRTBteVpLXzd2MEhUNFEzUkd6aE11d0ZsazdZam03VWVBV1pWM0ZoODhDR0IwU1F1QmgwMDdJVUhQNHNnZjFhdVl2eVRfOUVLYTc1TVdTWFl3WGJ2TndHemFFWnAw?oc=5",
+      "companies": [],
+      "tags": [
+        "Reuters",
+        "自动采集"
       ],
       "baseScore": 60,
       "signals": {
@@ -87,6 +119,38 @@
       "companies": [],
       "tags": [
         "聚美丽",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "ba4e12fd9c2740",
+      "title": "拳打雅诗兰黛、脚踢欧莱雅，又一个药企做护肤打入TOP5",
+      "titleOriginal": "拳打雅诗兰黛、脚踢欧莱雅，又一个药企做护肤打入TOP5",
+      "summary": "拳打雅诗兰黛、脚踢欧莱雅，又一个药企做护肤打入TOP5",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "品观",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-09T08:00:00+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBoV0ZGNDRlNHo2RUZpMzI2X3VPQjJlbXFZZUFKR0QzdzBBSmdWTzhkQXVraUthVkhTa2ZwSzdrNGQzU2hvN0g3bnBoN0s?oc=5",
+      "companies": [],
+      "tags": [
+        "品观",
         "自动采集"
       ],
       "baseScore": 60,
