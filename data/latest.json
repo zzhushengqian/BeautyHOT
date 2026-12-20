@@ -1,61 +1,29 @@
 {
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T14:11:46.157556+00:00",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T02:26:26.772961+00:00",
   "items": [
     {
-      "id": "c34f0ca05a9bf4",
-      "title": "今年，339批次化妆品登“黑榜”",
-      "titleOriginal": "今年，339批次化妆品登“黑榜”",
-      "summary": "今年，339批次化妆品登“黑榜”",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "id": "4038dd26160644",
+      "title": "Global Cosmetics News – Weekly Review | Week 51, December 2026",
+      "titleOriginal": "Global Cosmetics News – Weekly Review | Week 51, December 2026",
+      "summary": "Global Cosmetics News – Weekly Review | Week 51, December 2026",
+      "why": "该消息来自公开行业媒体，请查看原始来源了解详情。",
       "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+        "impact": "待进一步分析。",
+        "watch": "关注原始来源与后续进展。"
       },
       "category": "brands",
-      "source": "聚美丽",
+      "source": "Global Cosmetics News",
       "sourceTier": "C",
       "verification": "reported",
       "sourceCount": 1,
-      "publishedAt": "2026-12-17T13:20:34+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40RU9PRWtHMVNxNTVfQTJ3RXlVQjg2a3ltU1p3cXRxSlBRLTYxT0ZpUmVxTXBPbk9qOFV5RFBCYjZLYWRxZFhWc0x6U2FXNnhYSWVj?oc=5",
+      "publishedAt": "2026-12-19T06:00:00+00:00",
+      "publishedLabel": "媒体原始发布时间",
+      "url": "https://www.globalcosmeticsnews.com/global-cosmetics-news-weekly-review-week-51-december-2026/",
       "companies": [],
       "tags": [
-        "聚美丽",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "549f47569d7ddc",
-      "title": "16 of our favourite beauty launches from 2026",
-      "titleOriginal": "16 of our favourite beauty launches from 2026",
-      "summary": "16 of our favourite beauty launches from 2026",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "products",
-      "source": "Cosmetics Business",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-17T09:30:30+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMFptT2RfcHNQWlpqMXhmX29HdVowTWhQVUN3ZzI1cHFvN1NqYVdvaUdJbmpBVGpuRWZEZzlrZXBoOV9ZVHFtMmdNZ2R4UEZnMC1vVV83UUZXU1pnZzU5b2t4anN6UnBxRVRzVmJoa3pfZHd3UFVldktiTVFzbklVZUtIWVRmdEJmQVNz?oc=5",
-      "companies": [],
-      "tags": [
-        "Cosmetics Business",
-        "自动采集"
+        "Global Cosmetics News",
+        "媒体 RSS"
       ],
       "baseScore": 60,
       "signals": {
@@ -64,38 +32,6 @@
         "china": 3,
         "novelty": 8,
         "actionability": 6
-      }
-    },
-    {
-      "id": "0af95dd59b276e",
-      "title": "宝洁拟收购皮肤学级护肤品牌",
-      "titleOriginal": "宝洁拟收购皮肤学级护肤品牌",
-      "summary": "宝洁拟收购皮肤学级护肤品牌",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "deals",
-      "source": "聚美丽",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-17T07:17:13+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uYXNCa0s5Z1QteFlzM0FwdmJ5M0hXVmpoR2tzdlNOQUYwZEtOemh5MHNwTWJGVk16Z3A2MHdIcS1JSWhWTHJsckJjUFQ2QVZSWHI0?oc=5",
-      "companies": [],
-      "tags": [
-        "聚美丽",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 8,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 8,
-        "actionability": 8
       }
     }
   ]
