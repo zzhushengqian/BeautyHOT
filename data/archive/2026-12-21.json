@@ -1,7 +1,39 @@
 {
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T05:50:22.334239+00:00",
+  "generatedAt": "2026-12-21T06:18:53.680890+00:00",
   "items": [
+    {
+      "id": "6db5024e0ce9cf",
+      "title": "2026 in Review | L’Oréal: Acquisitions, Artificial Intelligence and the Convergence of Cosmetics and Medical Aesthetics",
+      "titleOriginal": "2026 in Review | L’Oréal: Acquisitions, Artificial Intelligence and the Convergence of Cosmetics and Medical Aesthetics",
+      "summary": "2026 in Review | L’Oréal: Acquisitions, Artificial Intelligence and the Convergence of Cosmetics and Medical Aesthetics",
+      "why": "该消息来自公开行业媒体，请查看原始来源了解详情。",
+      "analysis": {
+        "impact": "待进一步分析。",
+        "watch": "关注原始来源与后续进展。"
+      },
+      "category": "deals",
+      "source": "Global Cosmetics News",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-21T06:00:00+00:00",
+      "publishedLabel": "媒体原始发布时间",
+      "url": "https://www.globalcosmeticsnews.com/loreal-2026-in-review-acquisitions-artificial-intelligence-and-the-convergence-of-cosmetics-and-medical-aesthetics/",
+      "companies": [],
+      "tags": [
+        "Global Cosmetics News",
+        "媒体 RSS"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 8,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 8,
+        "actionability": 8
+      }
+    },
     {
       "id": "14e4cea6b65e58",
       "title": "2027，这批美妆原料商自研的中国成分要上桌了？",
