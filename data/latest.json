@@ -1,124 +1,60 @@
 {
-  "date": "2026-12-20",
-  "generatedAt": "2026-12-20T14:33:16.542883+00:00",
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T05:50:22.334239+00:00",
   "items": [
     {
-      "id": "4038dd26160644",
-      "title": "Global Cosmetics News – Weekly Review | Week 51, December 2026",
-      "titleOriginal": "Global Cosmetics News – Weekly Review | Week 51, December 2026",
-      "summary": "Global Cosmetics News – Weekly Review | Week 51, December 2026",
-      "why": "该消息来自公开行业媒体，请查看原始来源了解详情。",
-      "analysis": {
-        "impact": "待进一步分析。",
-        "watch": "关注原始来源与后续进展。"
-      },
-      "category": "brands",
-      "source": "Global Cosmetics News",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-19T06:00:00+00:00",
-      "publishedLabel": "媒体原始发布时间",
-      "url": "https://www.globalcosmeticsnews.com/global-cosmetics-news-weekly-review-week-51-december-2026/",
-      "companies": [],
-      "tags": [
-        "Global Cosmetics News",
-        "媒体 RSS"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 8,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "75319859422ba3",
-      "title": "Ryanair due to receive first Boeing MAX 10 aircraft in January, CEO says",
-      "titleOriginal": "Ryanair due to receive first Boeing MAX 10 aircraft in January, CEO says",
-      "summary": "Ryanair due to receive first Boeing MAX 10 aircraft in January, CEO says",
+      "id": "14e4cea6b65e58",
+      "title": "2027，这批美妆原料商自研的中国成分要上桌了？",
+      "titleOriginal": "2027，这批美妆原料商自研的中国成分要上桌了？",
+      "summary": "2027，这批美妆原料商自研的中国成分要上桌了？",
       "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
       "analysis": {
         "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
         "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
       },
-      "category": "people",
-      "source": "Reuters",
-      "sourceTier": "B",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-18T10:17:29+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNWFWWUtrblVPZXpvV3FPYTJUWHEzRm55MlBQMnp2Y1d4Z2hIdVp5czB5Ti1PaUg5T180M2VhWXlydGV5eVhJd19NcTZwWUpWUHJCQmlWeFFPbGlTNVB3VG1wQU55NzhpYWdMRTBteVpLXzd2MEhUNFEzUkd6aE11d0ZsazdZam03VWVBV1pWM0ZoODhDR0IwU1F1QmgwMDdJVUhQNHNnZjFhdVl2eVRfOUVLYTc1TVdTWFl3WGJ2TndHemFFWnAw?oc=5",
-      "companies": [],
-      "tags": [
-        "Reuters",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 8,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "fc64734cf5ca23",
-      "title": "EXCLUSIVE: Prequel to Launch at Ulta Beauty Nationwide",
-      "titleOriginal": "EXCLUSIVE: Prequel to Launch at Ulta Beauty Nationwide",
-      "summary": "EXCLUSIVE: Prequel to Launch at Ulta Beauty Nationwide",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "channels",
-      "source": "WWD",
-      "sourceTier": "B",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-17T22:45:47+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOUM3WEZnc1lpSk1hOEJfNk9KNkdVcUlaWVRyVXIxaTY1OUp3ckZITkhOSlliVE5tQ29GcjRjeThyeXhGdUVHTXR2VV9uV1VGLXJhdk1SZk1RQ0VkQVlZWjBkeG5kQ0dUWHNyMGJtVG94SEtYZk9hdEctZlpEWjFyMUN1SzNpOUVUN2RkMTdoRUJ0bHVyMGFnTVd5d1R1SThKWkw3X0lsVkNhblJOMWlCSG13?oc=5",
-      "companies": [],
-      "tags": [
-        "WWD",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 8,
-        "actionability": 8
-      }
-    },
-    {
-      "id": "58bb3d718aa7f8",
-      "title": "“护肤界爱马仕”换帅?",
-      "titleOriginal": "“护肤界爱马仕”换帅?",
-      "summary": "“护肤界爱马仕”换帅?",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
+      "category": "supply-chain",
       "source": "聚美丽",
       "sourceTier": "C",
       "verification": "reported",
       "sourceCount": 1,
-      "publishedAt": "2026-12-17T02:18:32+00:00",
+      "publishedAt": "2026-12-21T01:51:17+00:00",
       "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3Xzg5Y1RnN0Mzc3FHU0FUSGlkV25tTXphaExXTEZac3pLakgzR2t3bkhjSGpTR3QyOWdBcm4xbVRsZFgwR3YwV01DbVIxejdfZ2h1cHdR?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2YTByR0dwWTAybmxnMGg4SlJJczdLQ1F6RExoMnJ2OWxyNkxnTmNaVTNxVnoxY1JpR1hVbVdnX3YyM3ZUWTVTeXN3bW1uYkwtY3Fn?oc=5",
       "companies": [],
       "tags": [
         "聚美丽",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 10,
+        "novelty": 6,
+        "actionability": 8
+      }
+    },
+    {
+      "id": "1181c44d17b928",
+      "title": "2026 BeautyMatter Awards: Celebrating the Next Generation of Beauty Talent",
+      "titleOriginal": "2026 BeautyMatter Awards: Celebrating the Next Generation of Beauty Talent",
+      "summary": "2026 BeautyMatter Awards: Celebrating the Next Generation of Beauty Talent",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "BeautyMatter",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-21T00:37:10+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MUWltRzFGdGVSdmp3NklVbG80QUNvR1lhVXdIT3NZOVpuTjNfWmxpeXZCQmx6eDNTWEVGOVpvNXhhSnNiSFFjQTRrSzVwVnNXaDgtengzcVNJV1JXWkdOTWRaYUQxUXBIcUstTDJISzA3X3NjYWdjZGJQN2M4bzA?oc=5",
+      "companies": [],
+      "tags": [
+        "BeautyMatter",
         "自动采集"
       ],
       "baseScore": 60,
@@ -131,26 +67,90 @@
       }
     },
     {
-      "id": "ba4e12fd9c2740",
-      "title": "拳打雅诗兰黛、脚踢欧莱雅，又一个药企做护肤打入TOP5",
-      "titleOriginal": "拳打雅诗兰黛、脚踢欧莱雅，又一个药企做护肤打入TOP5",
-      "summary": "拳打雅诗兰黛、脚踢欧莱雅，又一个药企做护肤打入TOP5",
+      "id": "2d63cd274cae62",
+      "title": "The Six Standout Beauty Brand Collaborations of 2026",
+      "titleOriginal": "The Six Standout Beauty Brand Collaborations of 2026",
+      "summary": "The Six Standout Beauty Brand Collaborations of 2026",
       "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
       "analysis": {
         "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
         "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
       },
       "category": "brands",
-      "source": "品观",
+      "source": "BeautyMatter",
       "sourceTier": "C",
       "verification": "reported",
       "sourceCount": 1,
-      "publishedAt": "2026-12-09T08:00:00+00:00",
+      "publishedAt": "2026-12-20T20:32:54+00:00",
       "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBoV0ZGNDRlNHo2RUZpMzI2X3VPQjJlbXFZZUFKR0QzdzBBSmdWTzhkQXVraUthVkhTa2ZwSzdrNGQzU2hvN0g3bnBoN0s?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51bUNLa3BpVHFUbDIzMmxZcVF0bFVQckZxb1pObVRzRFRDMkg4TjJqUmxyUThvNzBvWUVEMnBLNWRWeUlzc0JVT0RMaDI5QldNU1MxRk9ELU56ZV9yRzQ5NEtSZ3E3RkhFbTJqTGRVcXlCTlhtZVNaTw?oc=5",
       "companies": [],
       "tags": [
-        "品观",
+        "BeautyMatter",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "e4e146ed5a8891",
+      "title": "Myer Expands Prestige Beauty Offering as Australia's Retail Landscape Shifts",
+      "titleOriginal": "Myer Expands Prestige Beauty Offering as Australia's Retail Landscape Shifts",
+      "summary": "Myer Expands Prestige Beauty Offering as Australia's Retail Landscape Shifts",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "channels",
+      "source": "BeautyMatter",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-20T20:32:53+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTkptYVotV1Z4T1dKREZlZDFPLWpSa1dtMW5qME00MnJ1UUhMdlVKT3VKMEw4MEZab2RiamMzY0xGcW9VSWs5OUdrNDBab0p2clVFaWh4M01xejRtSDZzWGQ3NnB6bGxNbE1hSlJfMWNlSlU3eGUybWZfaEVxVTFsbm5Gc0ROM0VLdUpHY3VITnpXU3NZWVNHdmptaw?oc=5",
+      "companies": [],
+      "tags": [
+        "BeautyMatter",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 8
+      }
+    },
+    {
+      "id": "73546239621c50",
+      "title": "Mintel's 2027 Beauty Predictions: From Products to Outcome-Driven Systems",
+      "titleOriginal": "Mintel's 2027 Beauty Predictions: From Products to Outcome-Driven Systems",
+      "summary": "Mintel's 2027 Beauty Predictions: From Products to Outcome-Driven Systems",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "BeautyMatter",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-20T20:15:36+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41MmtuSmJtQnlMRDZTREZ2ckNxc1R1akJwM082TmdMOFFfSlRBbEdzckI1RzRabURxSFJtWkN3UFZzTUlrdHlTYy1xRDQwM0x1ekEwemhMQ1JhZndldWlpRVluRnUzNmJSdUE?oc=5",
+      "companies": [],
+      "tags": [
+        "BeautyMatter",
         "自动采集"
       ],
       "baseScore": 60,
