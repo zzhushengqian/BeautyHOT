@@ -1,221 +1,29 @@
 {
-  "date": "2026-12-21",
-  "generatedAt": "2026-12-21T11:49:47.368616+00:00",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T06:49:00.036652+00:00",
   "items": [
     {
-      "id": "eb920b585cb128",
-      "title": "From first scent to first sale, start-ups need the right outsourcing partner for their fragrance journey",
-      "titleOriginal": "From first scent to first sale, start-ups need the right outsourcing partner for their fragrance journey",
-      "summary": "From first scent to first sale, start-ups need the right outsourcing partner for their fragrance journey",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "Cosmetics Business",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-21T11:14:00+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBnTnE3NUJPLVZzS2ZFcHlvZzcwdTI0c05XYWJBTVhiV0xFUXR2MUdUNUplWlVOWkMxdkR2NGZZNTJVSUVDaE5XbHF0Z2tvbWtCZWVKUkhuWUVURWhUR1NVenFnLVBMZ1dIRU5GZVk0WGVBWGd6Rkw3YXF3?oc=5",
-      "companies": [],
-      "tags": [
-        "Cosmetics Business",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 8,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "6db5024e0ce9cf",
-      "title": "2026 in Review | L’Oréal: Acquisitions, Artificial Intelligence and the Convergence of Cosmetics and Medical Aesthetics",
-      "titleOriginal": "2026 in Review | L’Oréal: Acquisitions, Artificial Intelligence and the Convergence of Cosmetics and Medical Aesthetics",
-      "summary": "2026 in Review | L’Oréal: Acquisitions, Artificial Intelligence and the Convergence of Cosmetics and Medical Aesthetics",
+      "id": "96b88ff64dc167",
+      "title": "2026 in Review | Unilever: Portfolio Transformation, Premiumisation and the Growing Focus on Cosmetics and Personal Care",
+      "titleOriginal": "2026 in Review | Unilever: Portfolio Transformation, Premiumisation and the Growing Focus on Cosmetics and Personal Care",
+      "summary": "2026 in Review | Unilever: Portfolio Transformation, Premiumisation and the Growing Focus on Cosmetics and Personal Care",
       "why": "该消息来自公开行业媒体，请查看原始来源了解详情。",
       "analysis": {
         "impact": "待进一步分析。",
         "watch": "关注原始来源与后续进展。"
       },
-      "category": "deals",
+      "category": "brands",
       "source": "Global Cosmetics News",
       "sourceTier": "C",
       "verification": "reported",
       "sourceCount": 1,
-      "publishedAt": "2026-12-21T06:00:00+00:00",
+      "publishedAt": "2026-12-22T06:00:00+00:00",
       "publishedLabel": "媒体原始发布时间",
-      "url": "https://www.globalcosmeticsnews.com/loreal-2026-in-review-acquisitions-artificial-intelligence-and-the-convergence-of-cosmetics-and-medical-aesthetics/",
+      "url": "https://www.globalcosmeticsnews.com/2026-in-review-unilever-portfolio-transformation-premiumisation-and-the-growing-focus-on-cosmetics-and-personal-care/",
       "companies": [],
       "tags": [
         "Global Cosmetics News",
         "媒体 RSS"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 8,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 8,
-        "actionability": 8
-      }
-    },
-    {
-      "id": "14e4cea6b65e58",
-      "title": "2027，这批美妆原料商自研的中国成分要上桌了？",
-      "titleOriginal": "2027，这批美妆原料商自研的中国成分要上桌了？",
-      "summary": "2027，这批美妆原料商自研的中国成分要上桌了？",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "supply-chain",
-      "source": "聚美丽",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-21T01:51:17+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2YTByR0dwWTAybmxnMGg4SlJJczdLQ1F6RExoMnJ2OWxyNkxnTmNaVTNxVnoxY1JpR1hVbVdnX3YyM3ZUWTVTeXN3bW1uYkwtY3Fn?oc=5",
-      "companies": [],
-      "tags": [
-        "聚美丽",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 10,
-        "novelty": 6,
-        "actionability": 8
-      }
-    },
-    {
-      "id": "1181c44d17b928",
-      "title": "2026 BeautyMatter Awards: Celebrating the Next Generation of Beauty Talent",
-      "titleOriginal": "2026 BeautyMatter Awards: Celebrating the Next Generation of Beauty Talent",
-      "summary": "2026 BeautyMatter Awards: Celebrating the Next Generation of Beauty Talent",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "BeautyMatter",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-21T00:37:10+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MUWltRzFGdGVSdmp3NklVbG80QUNvR1lhVXdIT3NZOVpuTjNfWmxpeXZCQmx6eDNTWEVGOVpvNXhhSnNiSFFjQTRrSzVwVnNXaDgtengzcVNJV1JXWkdOTWRaYUQxUXBIcUstTDJISzA3X3NjYWdjZGJQN2M4bzA?oc=5",
-      "companies": [],
-      "tags": [
-        "BeautyMatter",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "2d63cd274cae62",
-      "title": "The Six Standout Beauty Brand Collaborations of 2026",
-      "titleOriginal": "The Six Standout Beauty Brand Collaborations of 2026",
-      "summary": "The Six Standout Beauty Brand Collaborations of 2026",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "BeautyMatter",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-20T20:32:54+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51bUNLa3BpVHFUbDIzMmxZcVF0bFVQckZxb1pObVRzRFRDMkg4TjJqUmxyUThvNzBvWUVEMnBLNWRWeUlzc0JVT0RMaDI5QldNU1MxRk9ELU56ZV9yRzQ5NEtSZ3E3RkhFbTJqTGRVcXlCTlhtZVNaTw?oc=5",
-      "companies": [],
-      "tags": [
-        "BeautyMatter",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "e4e146ed5a8891",
-      "title": "Myer Expands Prestige Beauty Offering as Australia's Retail Landscape Shifts",
-      "titleOriginal": "Myer Expands Prestige Beauty Offering as Australia's Retail Landscape Shifts",
-      "summary": "Myer Expands Prestige Beauty Offering as Australia's Retail Landscape Shifts",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "channels",
-      "source": "BeautyMatter",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-20T20:32:53+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTkptYVotV1Z4T1dKREZlZDFPLWpSa1dtMW5qME00MnJ1UUhMdlVKT3VKMEw4MEZab2RiamMzY0xGcW9VSWs5OUdrNDBab0p2clVFaWh4M01xejRtSDZzWGQ3NnB6bGxNbE1hSlJfMWNlSlU3eGUybWZfaEVxVTFsbm5Gc0ROM0VLdUpHY3VITnpXU3NZWVNHdmptaw?oc=5",
-      "companies": [],
-      "tags": [
-        "BeautyMatter",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 8
-      }
-    },
-    {
-      "id": "73546239621c50",
-      "title": "Mintel's 2027 Beauty Predictions: From Products to Outcome-Driven Systems",
-      "titleOriginal": "Mintel's 2027 Beauty Predictions: From Products to Outcome-Driven Systems",
-      "summary": "Mintel's 2027 Beauty Predictions: From Products to Outcome-Driven Systems",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "BeautyMatter",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-20T20:15:36+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41MmtuSmJtQnlMRDZTREZ2ckNxc1R1akJwM082TmdMOFFfSlRBbEdzckI1RzRabURxSFJtWkN3UFZzTUlrdHlTYy1xRDQwM0x1ekEwemhMQ1JhZndldWlpRVluRnUzNmJSdUE?oc=5",
-      "companies": [],
-      "tags": [
-        "BeautyMatter",
-        "自动采集"
       ],
       "baseScore": 60,
       "signals": {
