@@ -1,93 +1,29 @@
 {
-  "date": "2026-12-22",
-  "generatedAt": "2026-12-22T15:53:25.548641+00:00",
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-22T19:20:53.592055+00:00",
   "items": [
     {
-      "id": "1167e2d059310c",
-      "title": "Creator Collective Personal Care Brand Tone Secures Credit Facility",
-      "titleOriginal": "Creator Collective Personal Care Brand Tone Secures Credit Facility",
-      "summary": "Creator Collective Personal Care Brand Tone Secures Credit Facility",
+      "id": "eadc39fb0c119e",
+      "title": "化妆品行业媒体科普宣传交流会在京召开",
+      "titleOriginal": "化妆品行业媒体科普宣传交流会在京召开",
+      "summary": "化妆品行业媒体科普宣传交流会在京召开",
       "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
       "analysis": {
         "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
         "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
       },
-      "category": "supply-chain",
-      "source": "BeautyMatter",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-22T14:34:32+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPemU1bnBCN3BaeXdYRTg4RDVBLXpYQTJZTTZnVnFGWFJmYmFyRGFIR2p1TXRfdkVrZHJqRFVfOXFyX2R3RHlGOGVEMUpKWkk5RUM2amdOQjVsbmhaU0NGeHFaTkRFRTRLOXRnTzlONHRFQVl1NDBQeVhDSUFaM3gtczV3NjVMb3RXVXpBaEhEZE41eDRJZGpWeTRpNWNBZ2t0UDVn?oc=5",
-      "companies": [],
-      "tags": [
-        "BeautyMatter",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 8
-      }
-    },
-    {
-      "id": "96b88ff64dc167",
-      "title": "2026 in Review | Unilever: Portfolio Transformation, Premiumisation and the Growing Focus on Cosmetics and Personal Care",
-      "titleOriginal": "2026 in Review | Unilever: Portfolio Transformation, Premiumisation and the Growing Focus on Cosmetics and Personal Care",
-      "summary": "2026 in Review | Unilever: Portfolio Transformation, Premiumisation and the Growing Focus on Cosmetics and Personal Care",
-      "why": "该消息来自公开行业媒体，请查看原始来源了解详情。",
-      "analysis": {
-        "impact": "待进一步分析。",
-        "watch": "关注原始来源与后续进展。"
-      },
       "category": "brands",
-      "source": "Global Cosmetics News",
+      "source": "品观",
       "sourceTier": "C",
       "verification": "reported",
       "sourceCount": 1,
-      "publishedAt": "2026-12-22T06:00:00+00:00",
-      "publishedLabel": "媒体原始发布时间",
-      "url": "https://www.globalcosmeticsnews.com/2026-in-review-unilever-portfolio-transformation-premiumisation-and-the-growing-focus-on-cosmetics-and-personal-care/",
+      "publishedAt": "2026-12-22T09:19:08+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41UWZxSjFBckJYdVZ2dWhIdnZFNWRaa3JPYVM2bmp3NDJKMmFRLVpaQkgzQ1lURjhtWjVCVDVQN19KVWdFMzVmNTFoZ2NIWlFZNGRZTFYxYlQ?oc=5",
       "companies": [],
       "tags": [
-        "Global Cosmetics News",
-        "媒体 RSS"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "999a64102d2ba0",
-      "title": "Allure Beauty Concepts Chief Human Resources Officer Candice Scott Named Cosmetic Executive Women (CEW) Mentor",
-      "titleOriginal": "Allure Beauty Concepts Chief Human Resources Officer Candice Scott Named Cosmetic Executive Women (CEW) Mentor",
-      "summary": "Allure Beauty Concepts Chief Human Resources Officer Candice Scott Named Cosmetic Executive Women (CEW) Mentor",
-      "why": "该消息来自公开行业媒体，请查看原始来源了解详情。",
-      "analysis": {
-        "impact": "待进一步分析。",
-        "watch": "关注原始来源与后续进展。"
-      },
-      "category": "people",
-      "source": "Global Cosmetic Industry",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-21T18:54:50+00:00",
-      "publishedLabel": "媒体原始发布时间",
-      "url": "https://www.gcimagazine.com/companies/news/22980467/allure-beauty-concepts-chief-human-resources-officer-candice-scott-named-cosmetic-executive-women-cew-mentor",
-      "companies": [],
-      "tags": [
-        "Global Cosmetic Industry",
-        "媒体 RSS"
+        "品观",
+        "自动采集"
       ],
       "baseScore": 60,
       "signals": {
