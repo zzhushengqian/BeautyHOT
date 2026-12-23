@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23T15:48:32.294793+00:00",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-23T19:00:18.093291+00:00",
   "items": [
     {
-      "id": "56c2c97950fed3",
-      "title": "雅诗兰黛也看上了皮肤学级护肤品牌？",
-      "titleOriginal": "雅诗兰黛也看上了皮肤学级护肤品牌？",
-      "summary": "雅诗兰黛也看上了皮肤学级护肤品牌？",
+      "id": "9aecbea0da7b1f",
+      "title": "花知晓",
+      "titleOriginal": "花知晓",
+      "summary": "花知晓",
       "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
       "analysis": {
         "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
@@ -17,9 +17,9 @@
       "sourceTier": "C",
       "verification": "reported",
       "sourceCount": 1,
-      "publishedAt": "2026-12-23T02:37:08+00:00",
+      "publishedAt": "2026-12-23T01:10:09+00:00",
       "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55MlhlVXdwa3paN0lzRGl4SjV6a0pxVUNTMlh5RXowelZ6amc2TU1RM19TS0FsZkRDa3ZMOG5TNHZ2RWpzSVZzVW1VMENpX0VKQl9N?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBvSmFsQWFOOC0zZWxmS2dlZDBzRkY5OEdZeFgtTmJMNDlwcHFaLW5sZUtIUC0zTWdaMnkxSEVGWWFocXV3S1VqTkpXTHR1NFVCZHRVRzZ5VlBKNlZUamdic3o2ME5OakREQ0M0WjhwSWxhaURVa2puOFZOOFY?oc=5",
       "companies": [],
       "tags": [
         "聚美丽",
@@ -35,74 +35,10 @@
       }
     },
     {
-      "id": "2df57ed34842b0",
-      "title": "奢侈品“最惨”一年，高端美妆却顺极了？",
-      "titleOriginal": "奢侈品“最惨”一年，高端美妆却顺极了？",
-      "summary": "奢侈品“最惨”一年，高端美妆却顺极了？",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "36Kr",
-      "sourceTier": "B",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-22T20:09:00+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBHdnJ2U0ZTLU1XcUhEYnBTRXVyMFBiUzF2RlJwZ2ljX3I0bjJCNkltaU5xX0xWaW4tanVuVHd5ZWVfTVJOOTZpbk44ZkdyUQ?oc=5",
-      "companies": [],
-      "tags": [
-        "36Kr",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "1304941dcbc997",
-      "title": "Cohere Beauty Acquires Velocity Production and Packaging",
-      "titleOriginal": "Cohere Beauty Acquires Velocity Production and Packaging",
-      "summary": "Cohere Beauty Acquires Velocity Production and Packaging",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "deals",
-      "source": "BeautyMatter",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-22T19:25:59+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNenJGeUNTS1pBTVBMb3YzQW5WbzJvN1VQWE9pbTRHNGwwVVNXbV91a0FXSXFSRklteWdPSElwN1hjWktXd1hFaFg5TEhwNldHbTN2azQ2XzZXVXA2NnNMaHJkU0lTVkZlNnNIbE5nX19Xa2RoaXVaVnJ5U1BvZ01sSjhycmpYblh0NXpNd0I1V1Q1bGVV?oc=5",
-      "companies": [],
-      "tags": [
-        "BeautyMatter",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 8,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 8,
-        "actionability": 8
-      }
-    },
-    {
-      "id": "2fb34b821e422d",
-      "title": "Gen Z Holiday Beauty Spending 2026: rhode and Makeup Lead Demand",
-      "titleOriginal": "Gen Z Holiday Beauty Spending 2026: rhode and Makeup Lead Demand",
-      "summary": "Gen Z Holiday Beauty Spending 2026: rhode and Makeup Lead Demand",
+      "id": "0e5b5e86cd40fd",
+      "title": "The Eight Standout Holiday Beauty Pop-Ups of 2026",
+      "titleOriginal": "The Eight Standout Holiday Beauty Pop-Ups of 2026",
+      "summary": "The Eight Standout Holiday Beauty Pop-Ups of 2026",
       "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
       "analysis": {
         "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
@@ -115,266 +51,10 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-22T19:25:58+00:00",
       "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vbWNnQlZ4ejhQTHpDZndpZ19mRFVHQm55MlVfQ3RRN2lqTGsyOGRDaDhKM1ZseUJjenNka2ZaNF9td2Y0UkpiWXd0LUF4a1RKckVpdElqa3VsMmplZzF1WVpzOVRIb0E?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fVS1KYmgxZmNzXy1RQy1KaXRzaVVvOXZDTDY5aGlGRkZ3LUFCdC1SQXlqNGRJdzdrZkpKU21IeHdPajVQUlZMODZBcWpVcUNHMFdEM1RxTUpoNEZBZGFiVHI2aGhmU1IwSksyVHpB?oc=5",
       "companies": [],
       "tags": [
         "BeautyMatter",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "29feabafd99be6",
-      "title": "AI and Amazon: How Conversational Commerce Is Reshaping Beauty Retail",
-      "titleOriginal": "AI and Amazon: How Conversational Commerce Is Reshaping Beauty Retail",
-      "summary": "AI and Amazon: How Conversational Commerce Is Reshaping Beauty Retail",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "channels",
-      "source": "BeautyMatter",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-22T19:25:57+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVXo3Rk1rSXg2YTVOX2taZF94LTNvSDhKaHk5UmxTOVcyemxhcjFTcjdzdUtMa1N5YW1DejNvU0JscjlJbUdUMF9yanpVUDdsQzdRcHlIMVE3Tlk3N0prZmlhdDNHTDNmWVFGX3FkYjFGY2cxNk9RU3lTcGZUTkVQUVBvbw?oc=5",
-      "companies": [],
-      "tags": [
-        "BeautyMatter",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 8
-      }
-    },
-    {
-      "id": "30b7364051c910",
-      "title": "The Best Beauty Pop-Ups of 2026: Experiential Marketing That Delivered Results",
-      "titleOriginal": "The Best Beauty Pop-Ups of 2026: Experiential Marketing That Delivered Results",
-      "summary": "The Best Beauty Pop-Ups of 2026: Experiential Marketing That Delivered Results",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "financials",
-      "source": "BeautyMatter",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-22T19:25:56+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTi1kM3F2cXFWQmZYN19zb0FZZm1RcFhaRDJJVWhiaHRseUFUWTlxVmVOMnJxeHprQ3ZIbFk1RmRYV0MxZlhXcll1Wk1xS0VmaGNVa2RnMFpYMlUxSjV6YnZfMjN0aFpETHJzUDd4VHEwanQ4V1ZYZjJvdjZUNUZvVE5acnZEQQ?oc=5",
-      "companies": [],
-      "tags": [
-        "BeautyMatter",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 8,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 8
-      }
-    },
-    {
-      "id": "48e6cf46085f3b",
-      "title": "Dove Turns 2027 Fashion and Culture Trends Into Four Fragrance Wardrobes",
-      "titleOriginal": "Dove Turns 2027 Fashion and Culture Trends Into Four Fragrance Wardrobes",
-      "summary": "Dove Turns 2027 Fashion and Culture Trends Into Four Fragrance Wardrobes",
-      "why": "该消息来自公开行业媒体，请查看原始来源了解详情。",
-      "analysis": {
-        "impact": "待进一步分析。",
-        "watch": "关注原始来源与后续进展。"
-      },
-      "category": "brands",
-      "source": "Global Cosmetic Industry",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-22T17:46:31+00:00",
-      "publishedLabel": "媒体原始发布时间",
-      "url": "https://www.gcimagazine.com/brands-products/fragrance-home/news/22980510/dove-turns-2027-fashion-and-culture-trends-into-four-fragrance-wardrobes",
-      "companies": [],
-      "tags": [
-        "Global Cosmetic Industry",
-        "媒体 RSS"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "eadc39fb0c119e",
-      "title": "化妆品行业媒体科普宣传交流会在京召开",
-      "titleOriginal": "化妆品行业媒体科普宣传交流会在京召开",
-      "summary": "化妆品行业媒体科普宣传交流会在京召开",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "品观",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-22T09:19:08+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41UWZxSjFBckJYdVZ2dWhIdnZFNWRaa3JPYVM2bmp3NDJKMmFRLVpaQkgzQ1lURjhtWjVCVDVQN19KVWdFMzVmNTFoZ2NIWlFZNGRZTFYxYlQ?oc=5",
-      "companies": [],
-      "tags": [
-        "品观",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "e5c7a52899709c",
-      "title": "千万级融资落地 儿童个护赛道新晋黑马品牌崛起引关注",
-      "titleOriginal": "千万级融资落地 儿童个护赛道新晋黑马品牌崛起引关注",
-      "summary": "千万级融资落地 儿童个护赛道新晋黑马品牌崛起引关注",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "deals",
-      "source": "36Kr",
-      "sourceTier": "B",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-22T09:00:00+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lbFpKTjc5djBzSWV0cmp1REFkYnRTcXE4b3FiRVJjSVhhWktRWWlYRGxMX1gzX1Z2QXgydGpRRWI2ZnR0OXctM0ZWWDlWbVU5UVVF?oc=5",
-      "companies": [],
-      "tags": [
-        "36Kr",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 8,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 8
-      }
-    },
-    {
-      "id": "5a501c033b6484",
-      "title": "Zendaya, Lady Gaga & More of the Top Red Carpet Beauty Moments of 2026",
-      "titleOriginal": "Zendaya, Lady Gaga & More of the Top Red Carpet Beauty Moments of 2026",
-      "summary": "Zendaya, Lady Gaga & More of the Top Red Carpet Beauty Moments of 2026",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "WWD",
-      "sourceTier": "B",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-22T05:02:32+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbU5Pb194NXpWQ2JXS3drcVltaVFPRm5ReVp1T2J0cWdOclhCWEc5UVlQNnY4OFVYbVJSWGlSUU5oZlgteElucWwxM09IZU1ubXlSZGF0SUlCNGNNSGt0NjFGcVZ1Yk9lRXV5d2w1eVVhS0pKZlFLQWUyNTJDRkpkckNoQXZ0VzVsTXhkcUlqV1I2d3VzU2FQWHZMZ0phN1RGNnlMTWd3?oc=5",
-      "companies": [],
-      "tags": [
-        "WWD",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "956af0514cb0c2",
-      "title": "The Beauty Launches That Headlined the Year, According to Ulta, Macy’s and other Retail Execs",
-      "titleOriginal": "The Beauty Launches That Headlined the Year, According to Ulta, Macy’s and other Retail Execs",
-      "summary": "The Beauty Launches That Headlined the Year, According to Ulta, Macy’s and other Retail Execs",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "channels",
-      "source": "WWD",
-      "sourceTier": "B",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-22T05:01:35+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ2JvdExiOWVkSDZ1TzBkOHlueVN6TXJOMm1VUDZfNjllcmgzX2NjTm14Y3Q4VW9aN09nS1JOWmp3VkVuUkgtb3U5Z3JTSVJDRzJhbnNscmdZNHNkQVpmOVhKZTVrS19XajlzUDFySl9tVndKWW9XSm5QVlpoMTJuRE1UQlczcUZPMFZjYW44b0daQS05dWsweUE1WXViLXZEVFJoeUZTa0ZhNFk?oc=5",
-      "companies": [],
-      "tags": [
-        "WWD",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 8,
-        "actionability": 8
-      }
-    },
-    {
-      "id": "770f443c061d60",
-      "title": "Fragrance in 2027: the rise of perfume as skin care and jewellery",
-      "titleOriginal": "Fragrance in 2027: the rise of perfume as skin care and jewellery",
-      "summary": "Fragrance in 2027: the rise of perfume as skin care and jewellery",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "Cosmetics Business",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-17T12:00:05+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE42dzFDZWs3dzUxQ3lHa3hnR3o1RlJiVnV2VVk0NlE4UkFzS1l6MUdabmZfM3VOQTE3OHNJRFJyYXRmQkF5SHJJMngwX1FCSEhobVpRR0NRRGZhX1BuSDdQMkZDNjFGWVpKVU1iX2UtV2xqSGlHWWYtZzRB?oc=5",
-      "companies": [],
-      "tags": [
-        "Cosmetics Business",
         "自动采集"
       ],
       "baseScore": 60,
