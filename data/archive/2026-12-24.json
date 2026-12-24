@@ -1,7 +1,39 @@
 {
   "date": "2026-12-24",
-  "generatedAt": "2026-12-24T03:44:06.364274+00:00",
+  "generatedAt": "2026-12-24T06:17:52.771357+00:00",
   "items": [
+    {
+      "id": "bddf5b56566b40",
+      "title": "2026 in Review | Amorepacific: Global Expansion, Artificial Intelligence and the Convergence of Cosmetics, Dermatology and Wellness",
+      "titleOriginal": "2026 in Review | Amorepacific: Global Expansion, Artificial Intelligence and the Convergence of Cosmetics, Dermatology and Wellness",
+      "summary": "2026 in Review | Amorepacific: Global Expansion, Artificial Intelligence and the Convergence of Cosmetics, Dermatology and Wellness",
+      "why": "该消息来自公开行业媒体，请查看原始来源了解详情。",
+      "analysis": {
+        "impact": "待进一步分析。",
+        "watch": "关注原始来源与后续进展。"
+      },
+      "category": "brands",
+      "source": "Global Cosmetics News",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-24T06:00:00+00:00",
+      "publishedLabel": "媒体原始发布时间",
+      "url": "https://www.globalcosmeticsnews.com/2026-in-review-amorepacific-global-expansion-artificial-intelligence-and-the-convergence-of-cosmetics-dermatology-and-wellness/",
+      "companies": [],
+      "tags": [
+        "Global Cosmetics News",
+        "媒体 RSS"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
     {
       "id": "ec0e4c4f29abc4",
       "title": "Bo Bragason’s Beauty in ‘The Legend of Zelda’ Is Ready for the Big Screen",
@@ -131,10 +163,10 @@
       }
     },
     {
-      "id": "48d2e52b15c130",
-      "title": "这家香水被欧莱雅/LVMH/Puig联合起诉了",
-      "titleOriginal": "这家香水被欧莱雅/LVMH/Puig联合起诉了",
-      "summary": "这家香水被欧莱雅/LVMH/Puig联合起诉了",
+      "id": "0047bc24d54a85",
+      "title": "虚构“诺奖共创”，美妆企业被重罚",
+      "titleOriginal": "虚构“诺奖共创”，美妆企业被重罚",
+      "summary": "虚构“诺奖共创”，美妆企业被重罚",
       "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
       "analysis": {
         "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
@@ -145,9 +177,9 @@
       "sourceTier": "C",
       "verification": "reported",
       "sourceCount": 1,
-      "publishedAt": "2026-12-16T02:30:49+00:00",
+      "publishedAt": "2026-12-15T13:59:55+00:00",
       "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qdnhmM1l4dG9VV3lnWDRucHJ0bmtoV3E3RzlxVDFPOHVsVG9yUGlNM0dJSzIyb3lwcU9ZU25RUUFJYVhRa2oxOGpMV2E2V2pSSmUtMw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94Q1A4M3lvVnY2VGE5bEVvOE1BUzlxUFZYQi1HVHhQSnRRWlFsa3hudWpYUDZnU1ZxcmlnbF9Xcm0zWTF1TEpkbFhRSVdXaGtwMVNFMQ?oc=5",
       "companies": [],
       "tags": [
         "聚美丽",
