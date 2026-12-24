@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "generatedAt": "2026-12-24T06:17:52.771357+00:00",
+  "generatedAt": "2026-12-24T06:42:46.821431+00:00",
   "items": [
     {
       "id": "bddf5b56566b40",
@@ -192,6 +192,38 @@
         "china": 3,
         "novelty": 6,
         "actionability": 6
+      }
+    },
+    {
+      "id": "58f6a0b34d07d3",
+      "title": "S2B2C共生DTC破局，珈蔻十周年重构美妆渠道新生态",
+      "titleOriginal": "S2B2C共生DTC破局，珈蔻十周年重构美妆渠道新生态",
+      "summary": "S2B2C共生DTC破局，珈蔻十周年重构美妆渠道新生态",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "channels",
+      "source": "品观",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-11T08:00:00+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1SS0kyeDRjZ2xic3p2R2xhUUxLRTVtQ19xOEVNeFBWYzd5VkZrdVg0ZHU2eUVNYkFrRmwxV00tVDA1c1JQQ3REdEppaFc?oc=5",
+      "companies": [],
+      "tags": [
+        "品观",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 8
       }
     }
   ]
