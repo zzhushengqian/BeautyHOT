@@ -1,7 +1,39 @@
 {
   "date": "2026-12-24",
-  "generatedAt": "2026-12-23T19:00:18.093291+00:00",
+  "generatedAt": "2026-12-24T03:44:06.364274+00:00",
   "items": [
+    {
+      "id": "ec0e4c4f29abc4",
+      "title": "Bo Bragason’s Beauty in ‘The Legend of Zelda’ Is Ready for the Big Screen",
+      "titleOriginal": "Bo Bragason’s Beauty in ‘The Legend of Zelda’ Is Ready for the Big Screen",
+      "summary": "Bo Bragason’s Beauty in ‘The Legend of Zelda’ Is Ready for the Big Screen",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "WWD",
+      "sourceTier": "B",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-23T23:41:43+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb1dkYS1FWEkzVGE2SDF5bjJXeTZnUElDdVlxOGFSMkh2dzRsUms0dWZ0YV9YYS1sX2M2YV8xYUowcHdweWlLM0hramhnb2ZoVEVWNkEwLUNJU2hyTG9CZUVqQWR5RGhkVzVRN2gycmJ6eXdGY1NiV01JdE90bmN4bW83ZVdubGJvU1MwWGhYSHJ0S2N1N0VmbXNhWjM4aHY5VGxFMjlGZnJubWFmeU1jY0ZR?oc=5",
+      "companies": [],
+      "tags": [
+        "WWD",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
     {
       "id": "9aecbea0da7b1f",
       "title": "花知晓",
@@ -55,6 +87,70 @@
       "companies": [],
       "tags": [
         "BeautyMatter",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "c96c313c4e57f0",
+      "title": "How Middle Eastern Fragrance Brands Are Disrupting the Global Perfume Market Through TikTok Shop",
+      "titleOriginal": "How Middle Eastern Fragrance Brands Are Disrupting the Global Perfume Market Through TikTok Shop",
+      "summary": "How Middle Eastern Fragrance Brands Are Disrupting the Global Perfume Market Through TikTok Shop",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "BeautyMatter",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-22T19:25:57+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLVlvMzE2UDhsclE3TTBHRUpzd2Y1YlZtU3VwNVcxaThRWXpWMGxneWZZOEM3U1pncllJdHFCQ2l3cFRHT3RsbzNONE4zQXlNUk5OYVdFUG9XNFRKU21WVVA2U3ppdjlrbGJyakpjd1lSTVpGUlFmcFNxMXVsNHR6cUZn?oc=5",
+      "companies": [],
+      "tags": [
+        "BeautyMatter",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "48d2e52b15c130",
+      "title": "这家香水被欧莱雅/LVMH/Puig联合起诉了",
+      "titleOriginal": "这家香水被欧莱雅/LVMH/Puig联合起诉了",
+      "summary": "这家香水被欧莱雅/LVMH/Puig联合起诉了",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "聚美丽",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-16T02:30:49+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qdnhmM1l4dG9VV3lnWDRucHJ0bmtoV3E3RzlxVDFPOHVsVG9yUGlNM0dJSzIyb3lwcU9ZU25RUUFJYVhRa2oxOGpMV2E2V2pSSmUtMw?oc=5",
+      "companies": [],
+      "tags": [
+        "聚美丽",
         "自动采集"
       ],
       "baseScore": 60,
