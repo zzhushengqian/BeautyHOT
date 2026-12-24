@@ -1,44 +1,12 @@
 {
-  "date": "2026-12-24",
-  "generatedAt": "2026-12-24T15:42:49.928369+00:00",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-24T18:45:33.504472+00:00",
   "items": [
     {
-      "id": "bddf5b56566b40",
-      "title": "2026 in Review | Amorepacific: Global Expansion, Artificial Intelligence and the Convergence of Cosmetics, Dermatology and Wellness",
-      "titleOriginal": "2026 in Review | Amorepacific: Global Expansion, Artificial Intelligence and the Convergence of Cosmetics, Dermatology and Wellness",
-      "summary": "2026 in Review | Amorepacific: Global Expansion, Artificial Intelligence and the Convergence of Cosmetics, Dermatology and Wellness",
-      "why": "该消息来自公开行业媒体，请查看原始来源了解详情。",
-      "analysis": {
-        "impact": "待进一步分析。",
-        "watch": "关注原始来源与后续进展。"
-      },
-      "category": "brands",
-      "source": "Global Cosmetics News",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-24T06:00:00+00:00",
-      "publishedLabel": "媒体原始发布时间",
-      "url": "https://www.globalcosmeticsnews.com/2026-in-review-amorepacific-global-expansion-artificial-intelligence-and-the-convergence-of-cosmetics-dermatology-and-wellness/",
-      "companies": [],
-      "tags": [
-        "Global Cosmetics News",
-        "媒体 RSS"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "2150cf18514113",
-      "title": "HBN首发REAL体系，国货护肤开始拼科研含“真”量",
-      "titleOriginal": "HBN首发REAL体系，国货护肤开始拼科研含“真”量",
-      "summary": "HBN首发REAL体系，国货护肤开始拼科研含“真”量",
+      "id": "0047bc24d54a85",
+      "title": "虚构“诺奖共创”，美妆企业被重罚",
+      "titleOriginal": "虚构“诺奖共创”，美妆企业被重罚",
+      "summary": "虚构“诺奖共创”，美妆企业被重罚",
       "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
       "analysis": {
         "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
@@ -49,137 +17,9 @@
       "sourceTier": "C",
       "verification": "reported",
       "sourceCount": 1,
-      "publishedAt": "2026-12-24T03:05:53+00:00",
+      "publishedAt": "2026-12-15T13:59:55+00:00",
       "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5emlVMVZlMEI3dmc4VVZET09yNDVyVmhBb3J5UUY2RXdMWVJZZU42eGdPd2pJdnlXeGdwcGJ6VFgta2JWaHhVVGU0dFlyR3RoVnlJ?oc=5",
-      "companies": [],
-      "tags": [
-        "聚美丽",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 10,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "ec0e4c4f29abc4",
-      "title": "Bo Bragason’s Beauty in ‘The Legend of Zelda’ Is Ready for the Big Screen",
-      "titleOriginal": "Bo Bragason’s Beauty in ‘The Legend of Zelda’ Is Ready for the Big Screen",
-      "summary": "Bo Bragason’s Beauty in ‘The Legend of Zelda’ Is Ready for the Big Screen",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "WWD",
-      "sourceTier": "B",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-23T23:41:43+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb1dkYS1FWEkzVGE2SDF5bjJXeTZnUElDdVlxOGFSMkh2dzRsUms0dWZ0YV9YYS1sX2M2YV8xYUowcHdweWlLM0hramhnb2ZoVEVWNkEwLUNJU2hyTG9CZUVqQWR5RGhkVzVRN2gycmJ6eXdGY1NiV01JdE90bmN4bW83ZVdubGJvU1MwWGhYSHJ0S2N1N0VmbXNhWjM4aHY5VGxFMjlGZnJubWFmeU1jY0ZR?oc=5",
-      "companies": [],
-      "tags": [
-        "WWD",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "9aecbea0da7b1f",
-      "title": "花知晓",
-      "titleOriginal": "花知晓",
-      "summary": "花知晓",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "聚美丽",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-23T01:10:09+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBvSmFsQWFOOC0zZWxmS2dlZDBzRkY5OEdZeFgtTmJMNDlwcHFaLW5sZUtIUC0zTWdaMnkxSEVGWWFocXV3S1VqTkpXTHR1NFVCZHRVRzZ5VlBKNlZUamdic3o2ME5OakREQ0M0WjhwSWxhaURVa2puOFZOOFY?oc=5",
-      "companies": [],
-      "tags": [
-        "聚美丽",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "c96c313c4e57f0",
-      "title": "How Middle Eastern Fragrance Brands Are Disrupting the Global Perfume Market Through TikTok Shop",
-      "titleOriginal": "How Middle Eastern Fragrance Brands Are Disrupting the Global Perfume Market Through TikTok Shop",
-      "summary": "How Middle Eastern Fragrance Brands Are Disrupting the Global Perfume Market Through TikTok Shop",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "BeautyMatter",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-22T19:25:57+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLVlvMzE2UDhsclE3TTBHRUpzd2Y1YlZtU3VwNVcxaThRWXpWMGxneWZZOEM3U1pncllJdHFCQ2l3cFRHT3RsbzNONE4zQXlNUk5OYVdFUG9XNFRKU21WVVA2U3ppdjlrbGJyakpjd1lSTVpGUlFmcFNxMXVsNHR6cUZn?oc=5",
-      "companies": [],
-      "tags": [
-        "BeautyMatter",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "48d2e52b15c130",
-      "title": "这家香水被欧莱雅/LVMH/Puig联合起诉了",
-      "titleOriginal": "这家香水被欧莱雅/LVMH/Puig联合起诉了",
-      "summary": "这家香水被欧莱雅/LVMH/Puig联合起诉了",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "聚美丽",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-16T02:30:49+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qdnhmM1l4dG9VV3lnWDRucHJ0bmtoV3E3RzlxVDFPOHVsVG9yUGlNM0dJSzIyb3lwcU9ZU25RUUFJYVhRa2oxOGpMV2E2V2pSSmUtMw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94Q1A4M3lvVnY2VGE5bEVvOE1BUzlxUFZYQi1HVHhQSnRRWlFsa3hudWpYUDZnU1ZxcmlnbF9Xcm0zWTF1TEpkbFhRSVdXaGtwMVNFMQ?oc=5",
       "companies": [],
       "tags": [
         "聚美丽",
