@@ -1,7 +1,135 @@
 {
   "date": "2026-12-25",
-  "generatedAt": "2026-12-25T06:57:44.872300+00:00",
+  "generatedAt": "2026-12-25T11:31:15.618424+00:00",
   "items": [
+    {
+      "id": "8820e8b644928d",
+      "title": "2026 in Review | Sephora: Global Retail Expansion, K-Beauty Partnerships and the Rise of AI-Powered Commerce",
+      "titleOriginal": "2026 in Review | Sephora: Global Retail Expansion, K-Beauty Partnerships and the Rise of AI-Powered Commerce",
+      "summary": "2026 in Review | Sephora: Global Retail Expansion, K-Beauty Partnerships and the Rise of AI-Powered Commerce",
+      "why": "该消息来自公开行业媒体，请查看原始来源了解详情。",
+      "analysis": {
+        "impact": "待进一步分析。",
+        "watch": "关注原始来源与后续进展。"
+      },
+      "category": "channels",
+      "source": "Global Cosmetics News",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-25T06:00:00+00:00",
+      "publishedLabel": "媒体原始发布时间",
+      "url": "https://www.globalcosmeticsnews.com/2026-in-review-sephora-global-retail-expansion-k-beauty-partnerships-and-the-rise-of-ai-powered-commerce/",
+      "companies": [],
+      "tags": [
+        "Global Cosmetics News",
+        "媒体 RSS"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 8
+      }
+    },
+    {
+      "id": "f19927a2b29ff2",
+      "title": "10亿级新锐美妆母公司侵权被判赔300万",
+      "titleOriginal": "10亿级新锐美妆母公司侵权被判赔300万",
+      "summary": "10亿级新锐美妆母公司侵权被判赔300万",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "聚美丽",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-25T05:30:34+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1sRWVKQzJRaWpvYUFuOEdTRnhWdXpvSUZWanJnTnVkVVFrMjVmVVFjamtlWXpFT0pKLTNtanRkb3RWZVU2MjY2c1lWYmtwckhxZmlN?oc=5",
+      "companies": [],
+      "tags": [
+        "聚美丽",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 9,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "4c8542ac38fb5a",
+      "title": "2026 Week 52: Beauty Brand and Product Launches",
+      "titleOriginal": "2026 Week 52: Beauty Brand and Product Launches",
+      "summary": "2026 Week 52: Beauty Brand and Product Launches",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "products",
+      "source": "BeautyMatter",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-24T19:03:53+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMGJybVFnTGFJbDRUX3NDMDZtY3QtZnRmaUNTT05rT284T1Q5Z1g4elE1aUlpZG5FV1Zoa3A5ai1QYkgtQmNhcGVHYVZWUVRQMTFVTTBQMUN1SGxiZGluS0tpdHFwMmYwa2xkRjZFRGVqN09id25PbGl6ZnJVVnJCMXZoWS1Gdjg?oc=5",
+      "companies": [],
+      "tags": [
+        "BeautyMatter",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 8,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "2b115dcc0496dc",
+      "title": "国际大牌补上电商课，国货美妆靠什么赢？",
+      "titleOriginal": "国际大牌补上电商课，国货美妆靠什么赢？",
+      "summary": "国际大牌补上电商课，国货美妆靠什么赢？",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "36Kr",
+      "sourceTier": "B",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-24T17:45:00+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0zUWV4azBteG8zUFpyWWFWOVp5T2EwNlVNZ0tjX215eGhYTW5uUXhXS2drb0JJSHZjLWJMeHRqS2dsS0xEZDNaY2VnVnhCdw?oc=5",
+      "companies": [],
+      "tags": [
+        "36Kr",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 10,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
     {
       "id": "171f979cda70fd",
       "title": "值得信赖的化妆品产业资源平台",
@@ -35,26 +163,26 @@
       }
     },
     {
-      "id": "a3f7e0a7fec203",
-      "title": "千万级融资，儿童个护赛道又跑出一匹黑马？",
-      "titleOriginal": "千万级融资，儿童个护赛道又跑出一匹黑马？",
-      "summary": "千万级融资，儿童个护赛道又跑出一匹黑马？",
+      "id": "0c0e5afd9d1e24",
+      "title": "EXCLUSIVE: Taika Waititi, Rita Ora Reveal Investment, Creative Input in Lab Atelier Brands, a Clean Fragrance House",
+      "titleOriginal": "EXCLUSIVE: Taika Waititi, Rita Ora Reveal Investment, Creative Input in Lab Atelier Brands, a Clean Fragrance House",
+      "summary": "EXCLUSIVE: Taika Waititi, Rita Ora Reveal Investment, Creative Input in Lab Atelier Brands, a Clean Fragrance House",
       "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
       "analysis": {
         "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
         "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
       },
       "category": "deals",
-      "source": "聚美丽",
-      "sourceTier": "C",
+      "source": "WWD",
+      "sourceTier": "B",
       "verification": "reported",
       "sourceCount": 1,
-      "publishedAt": "2026-12-23T03:44:25+00:00",
+      "publishedAt": "2026-12-23T05:02:13+00:00",
       "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9QS0ktYXdpRUhFX1pTX2hZaGZsbnM4bGNhMTFLYTBlVlhLd2hUZmltUTBtN0ZBbGFEYXpQcDBob3B3M0d2MVBGZVhqVWdwSTVJanJF?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb1JWSmU4NTFYWTZXX3N6Qmd3TkZGYlQtOGlpN2dFNHZwZEk0THExUjdTYmpjSFRzQUVEbWotUldURy1MQjFOdGFHaDlWaktFVEJXbkhPSVo2alhwd1JRa3RnWnJiS0FqTVBwVFc1am9pWHBsNGZVQWVya0VZRnNEV2N1ZHBiRWJUOFZKSXZjTE5yRDZhMjlka1NOTkRqemhLTE1lUjNxWEt6S3FWSGVzcTNVMmJFejFy?oc=5",
       "companies": [],
       "tags": [
-        "聚美丽",
+        "WWD",
         "自动采集"
       ],
       "baseScore": 60,
