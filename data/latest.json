@@ -1,7 +1,39 @@
 {
   "date": "2026-12-25",
-  "generatedAt": "2026-12-25T03:26:34.144751+00:00",
+  "generatedAt": "2026-12-25T06:20:13.572428+00:00",
   "items": [
+    {
+      "id": "8820e8b644928d",
+      "title": "2026 in Review | Sephora: Global Retail Expansion, K-Beauty Partnerships and the Rise of AI-Powered Commerce",
+      "titleOriginal": "2026 in Review | Sephora: Global Retail Expansion, K-Beauty Partnerships and the Rise of AI-Powered Commerce",
+      "summary": "2026 in Review | Sephora: Global Retail Expansion, K-Beauty Partnerships and the Rise of AI-Powered Commerce",
+      "why": "该消息来自公开行业媒体，请查看原始来源了解详情。",
+      "analysis": {
+        "impact": "待进一步分析。",
+        "watch": "关注原始来源与后续进展。"
+      },
+      "category": "channels",
+      "source": "Global Cosmetics News",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-25T06:00:00+00:00",
+      "publishedLabel": "媒体原始发布时间",
+      "url": "https://www.globalcosmeticsnews.com/2026-in-review-sephora-global-retail-expansion-k-beauty-partnerships-and-the-rise-of-ai-powered-commerce/",
+      "companies": [],
+      "tags": [
+        "Global Cosmetics News",
+        "媒体 RSS"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 8
+      }
+    },
     {
       "id": "84b5b80bdbc98d",
       "title": "The Beauty Influencers That Ruled 2026",
