@@ -1,33 +1,65 @@
 {
   "date": "2026-12-25",
-  "generatedAt": "2026-12-25T06:20:13.572428+00:00",
+  "generatedAt": "2026-12-25T06:57:44.872300+00:00",
   "items": [
     {
-      "id": "8820e8b644928d",
-      "title": "2026 in Review | Sephora: Global Retail Expansion, K-Beauty Partnerships and the Rise of AI-Powered Commerce",
-      "titleOriginal": "2026 in Review | Sephora: Global Retail Expansion, K-Beauty Partnerships and the Rise of AI-Powered Commerce",
-      "summary": "2026 in Review | Sephora: Global Retail Expansion, K-Beauty Partnerships and the Rise of AI-Powered Commerce",
-      "why": "该消息来自公开行业媒体，请查看原始来源了解详情。",
+      "id": "171f979cda70fd",
+      "title": "值得信赖的化妆品产业资源平台",
+      "titleOriginal": "值得信赖的化妆品产业资源平台",
+      "summary": "值得信赖的化妆品产业资源平台",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
       "analysis": {
-        "impact": "待进一步分析。",
-        "watch": "关注原始来源与后续进展。"
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
       },
-      "category": "channels",
-      "source": "Global Cosmetics News",
+      "category": "brands",
+      "source": "品观",
       "sourceTier": "C",
       "verification": "reported",
       "sourceCount": 1,
-      "publishedAt": "2026-12-25T06:00:00+00:00",
-      "publishedLabel": "媒体原始发布时间",
-      "url": "https://www.globalcosmeticsnews.com/2026-in-review-sephora-global-retail-expansion-k-beauty-partnerships-and-the-rise-of-ai-powered-commerce/",
+      "publishedAt": "2026-12-23T14:55:02+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE14Z3ZCUS1xS1BRcjN6eEZrdXFsazQydFNrb1Q5eVU2ZlgzZzZpWUl1QlBQRmNsSzZtLUUzT1FEQXBhMzhCVGt5Sjg4QmxDSjQtVUFUbFVLcnZ5bENxeV95a2J3REZxMXZSNGNKZHp1TFo4eENVZ3lHYg?oc=5",
       "companies": [],
       "tags": [
-        "Global Cosmetics News",
-        "媒体 RSS"
+        "品观",
+        "自动采集"
       ],
       "baseScore": 60,
       "signals": {
         "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "a3f7e0a7fec203",
+      "title": "千万级融资，儿童个护赛道又跑出一匹黑马？",
+      "titleOriginal": "千万级融资，儿童个护赛道又跑出一匹黑马？",
+      "summary": "千万级融资，儿童个护赛道又跑出一匹黑马？",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "deals",
+      "source": "聚美丽",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-23T03:44:25+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9QS0ktYXdpRUhFX1pTX2hZaGZsbnM4bGNhMTFLYTBlVlhLd2hUZmltUTBtN0ZBbGFEYXpQcDBob3B3M0d2MVBGZVhqVWdwSTVJanJF?oc=5",
+      "companies": [],
+      "tags": [
+        "聚美丽",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 8,
         "magnitude": 6,
         "china": 3,
         "novelty": 6,
