@@ -1,131 +1,35 @@
 {
-  "date": "2026-12-26",
-  "generatedAt": "2026-12-26T14:54:47.925783+00:00",
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-26T17:41:36.762046+00:00",
   "items": [
     {
-      "id": "2d7b5845c01c3c",
-      "title": "2026 in Review | Procter & Gamble: Portfolio Transformation, Artificial Intelligence and the Convergence of Cosmetics, Health and Wellness",
-      "titleOriginal": "2026 in Review | Procter & Gamble: Portfolio Transformation, Artificial Intelligence and the Convergence of Cosmetics, Health and Wellness",
-      "summary": "2026 in Review | Procter & Gamble: Portfolio Transformation, Artificial Intelligence and the Convergence of Cosmetics, Health and Wellness",
-      "why": "该消息来自公开行业媒体，请查看原始来源了解详情。",
-      "analysis": {
-        "impact": "待进一步分析。",
-        "watch": "关注原始来源与后续进展。"
-      },
-      "category": "brands",
-      "source": "Global Cosmetics News",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-26T06:13:00+00:00",
-      "publishedLabel": "媒体原始发布时间",
-      "url": "https://www.globalcosmeticsnews.com/2026-in-review-procter-gamble-portfolio-transformation-artificial-intelligence-and-the-convergence-of-cosmetics-health-and-wellness/",
-      "companies": [],
-      "tags": [
-        "Global Cosmetics News",
-        "媒体 RSS"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "8820e8b644928d",
-      "title": "2026 in Review | Sephora: Global Retail Expansion, K-Beauty Partnerships and the Rise of AI-Powered Commerce",
-      "titleOriginal": "2026 in Review | Sephora: Global Retail Expansion, K-Beauty Partnerships and the Rise of AI-Powered Commerce",
-      "summary": "2026 in Review | Sephora: Global Retail Expansion, K-Beauty Partnerships and the Rise of AI-Powered Commerce",
-      "why": "该消息来自公开行业媒体，请查看原始来源了解详情。",
-      "analysis": {
-        "impact": "待进一步分析。",
-        "watch": "关注原始来源与后续进展。"
-      },
-      "category": "channels",
-      "source": "Global Cosmetics News",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-25T06:00:00+00:00",
-      "publishedLabel": "媒体原始发布时间",
-      "url": "https://www.globalcosmeticsnews.com/2026-in-review-sephora-global-retail-expansion-k-beauty-partnerships-and-the-rise-of-ai-powered-commerce/",
-      "companies": [],
-      "tags": [
-        "Global Cosmetics News",
-        "媒体 RSS"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 8
-      }
-    },
-    {
-      "id": "165cf3010734d1",
-      "title": "EXCLUSIVE: Saltyface Enters Ulta Beauty Nationwide",
-      "titleOriginal": "EXCLUSIVE: Saltyface Enters Ulta Beauty Nationwide",
-      "summary": "EXCLUSIVE: Saltyface Enters Ulta Beauty Nationwide",
+      "id": "7fc33824091996",
+      "title": "国际大牌布局电商赛道 国货美妆凭什么突围胜出？",
+      "titleOriginal": "国际大牌布局电商赛道 国货美妆凭什么突围胜出？",
+      "summary": "国际大牌布局电商赛道 国货美妆凭什么突围胜出？",
       "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
       "analysis": {
         "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
         "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
       },
-      "category": "channels",
-      "source": "WWD",
+      "category": "brands",
+      "source": "36Kr",
       "sourceTier": "B",
       "verification": "reported",
       "sourceCount": 1,
-      "publishedAt": "2026-12-24T05:01:44+00:00",
+      "publishedAt": "2026-12-24T17:45:00+00:00",
       "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSXNPZXZtM2E4TlhFbDlxQUprLUFtbjB3R01NNmxNUUFxclpDQ0lPODY0NTFKemk0UlBwazIxV0RqcTVjSDMtdkNGMVZLZDlPY3NpcUhvMVFUXzk5aUdOTlQxdDdPTGlaY051WnFNMzgxWWk2V0s2aHJxTGlSYWNJYVlsekFmYl9qSFdoYTd3bXpDUkFQeUxfdXpGU3RhRG8?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5iVDhNVjgwLUQtX2s5cEFpanlHbFBXSjVINU5ZNHdVZHNUSW0tTmRpeVJUczYxNG1peXd2anV0MjFkZkxza0ROY2F5b0gzbGtJZmkw?oc=5",
       "companies": [],
       "tags": [
-        "WWD",
+        "36Kr",
         "自动采集"
       ],
       "baseScore": 60,
       "signals": {
         "impact": 6,
         "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 8
-      }
-    },
-    {
-      "id": "0e5b5e86cd40fd",
-      "title": "The Eight Standout Holiday Beauty Pop-Ups of 2026",
-      "titleOriginal": "The Eight Standout Holiday Beauty Pop-Ups of 2026",
-      "summary": "The Eight Standout Holiday Beauty Pop-Ups of 2026",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "BeautyMatter",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-22T19:25:58+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fVS1KYmgxZmNzXy1RQy1KaXRzaVVvOXZDTDY5aGlGRkZ3LUFCdC1SQXlqNGRJdzdrZkpKU21IeHdPajVQUlZMODZBcWpVcUNHMFdEM1RxTUpoNEZBZGFiVHI2aGhmU1IwSksyVHpB?oc=5",
-      "companies": [],
-      "tags": [
-        "BeautyMatter",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
+        "china": 10,
         "novelty": 6,
         "actionability": 6
       }
