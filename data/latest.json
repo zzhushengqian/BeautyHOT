@@ -1,7 +1,39 @@
 {
   "date": "2026-12-26",
-  "generatedAt": "2026-12-26T06:07:35.175910+00:00",
+  "generatedAt": "2026-12-26T06:38:37.364177+00:00",
   "items": [
+    {
+      "id": "2d7b5845c01c3c",
+      "title": "2026 in Review | Procter & Gamble: Portfolio Transformation, Artificial Intelligence and the Convergence of Cosmetics, Health and Wellness",
+      "titleOriginal": "2026 in Review | Procter & Gamble: Portfolio Transformation, Artificial Intelligence and the Convergence of Cosmetics, Health and Wellness",
+      "summary": "2026 in Review | Procter & Gamble: Portfolio Transformation, Artificial Intelligence and the Convergence of Cosmetics, Health and Wellness",
+      "why": "该消息来自公开行业媒体，请查看原始来源了解详情。",
+      "analysis": {
+        "impact": "待进一步分析。",
+        "watch": "关注原始来源与后续进展。"
+      },
+      "category": "brands",
+      "source": "Global Cosmetics News",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-26T06:13:00+00:00",
+      "publishedLabel": "媒体原始发布时间",
+      "url": "https://www.globalcosmeticsnews.com/2026-in-review-procter-gamble-portfolio-transformation-artificial-intelligence-and-the-convergence-of-cosmetics-health-and-wellness/",
+      "companies": [],
+      "tags": [
+        "Global Cosmetics News",
+        "媒体 RSS"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
     {
       "id": "8820e8b644928d",
       "title": "2026 in Review | Sephora: Global Retail Expansion, K-Beauty Partnerships and the Rise of AI-Powered Commerce",
