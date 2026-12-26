@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "generatedAt": "2026-12-25T18:43:56.568810+00:00",
+  "generatedAt": "2026-12-26T03:25:26.945559+00:00",
   "items": [
     {
       "id": "8820e8b644928d",
@@ -24,6 +24,38 @@
       "tags": [
         "Global Cosmetics News",
         "媒体 RSS"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 8
+      }
+    },
+    {
+      "id": "165cf3010734d1",
+      "title": "EXCLUSIVE: Saltyface Enters Ulta Beauty Nationwide",
+      "titleOriginal": "EXCLUSIVE: Saltyface Enters Ulta Beauty Nationwide",
+      "summary": "EXCLUSIVE: Saltyface Enters Ulta Beauty Nationwide",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "channels",
+      "source": "WWD",
+      "sourceTier": "B",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-24T05:01:44+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSXNPZXZtM2E4TlhFbDlxQUprLUFtbjB3R01NNmxNUUFxclpDQ0lPODY0NTFKemk0UlBwazIxV0RqcTVjSDMtdkNGMVZLZDlPY3NpcUhvMVFUXzk5aUdOTlQxdDdPTGlaY051WnFNMzgxWWk2V0s2aHJxTGlSYWNJYVlsekFmYl9qSFdoYTd3bXpDUkFQeUxfdXpGU3RhRG8?oc=5",
+      "companies": [],
+      "tags": [
+        "WWD",
+        "自动采集"
       ],
       "baseScore": 60,
       "signals": {
