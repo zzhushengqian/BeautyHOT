@@ -1,7 +1,39 @@
 {
   "date": "2026-12-27",
-  "generatedAt": "2026-12-26T17:41:36.762046+00:00",
+  "generatedAt": "2026-12-27T02:54:43.849275+00:00",
   "items": [
+    {
+      "id": "68e3c9efde83af",
+      "title": "Luxurious Makeup Packages for the Holiday Season",
+      "titleOriginal": "Luxurious Makeup Packages for the Holiday Season",
+      "summary": "Luxurious Makeup Packages for the Holiday Season",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "WWD",
+      "sourceTier": "B",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-25T05:05:15+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQczVfbVpCR1A1d1dsZThJR1pJSGRMeU0xSWZxaUpKdHdIcDNQc2ZQUkcxM3RPdVUzQzlpV05YV1NhVDZqSU5NeXUxdkNvcExsU20yLUtrdWRjeHRXMm1mUFJkVmFJNGM5RzhJbnZuZFhMRnlacVJOYngxb3NTOTI5alZFNDZ1dTh1N0xpSmc3VXhnYkFUVy00SjhVQVhNVC1pUVVjRENrak9seEY4Wi1vbQ?oc=5",
+      "companies": [],
+      "tags": [
+        "WWD",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
     {
       "id": "7fc33824091996",
       "title": "国际大牌布局电商赛道 国货美妆凭什么突围胜出？",
@@ -31,6 +63,38 @@
         "magnitude": 6,
         "china": 10,
         "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "3eb2fb557cb2dd",
+      "title": "Native Combines Trending Fragrances in a New Fusions Collection",
+      "titleOriginal": "Native Combines Trending Fragrances in a New Fusions Collection",
+      "summary": "Native Combines Trending Fragrances in a New Fusions Collection",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "Beauty Packaging",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-21T13:56:00+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUUY1Y25CcXN2WFdjNzBfWFlrc3lITWVBTU80NGxhaGJSZTFFWE1qRks0M296aURJTzA1ZHU0dnA3WXowYnF2SExMVm54Q3Rua0cyZUswSUl2WWhZZEdnTVVDdXhldjZlYVJDc2lPNkJZeEQ2ekNIdm9yMEZyRHB3Nnc3UWg5MldTRjJoYzY0UEJab3FmNFFtczB1d2tTdmhVME5YLWhxNmZkczk3UDE0?oc=5",
+      "companies": [],
+      "tags": [
+        "Beauty Packaging",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 8,
         "actionability": 6
       }
     }
