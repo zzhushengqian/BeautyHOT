@@ -1,60 +1,28 @@
 {
-  "date": "2026-12-27",
-  "generatedAt": "2026-12-27T15:21:43.921650+00:00",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-27T18:05:03.466586+00:00",
   "items": [
     {
-      "id": "29ef6b9120c50a",
-      "title": "2026 in Review | Shiseido: Corporate Restructuring, Scientific Innovation and the Return to Profit Growth",
-      "titleOriginal": "2026 in Review | Shiseido: Corporate Restructuring, Scientific Innovation and the Return to Profit Growth",
-      "summary": "2026 in Review | Shiseido: Corporate Restructuring, Scientific Innovation and the Return to Profit Growth",
-      "why": "该消息来自公开行业媒体，请查看原始来源了解详情。",
+      "id": "87c05a44e45734",
+      "title": "国际美妆TOP2投了这一个护品牌",
+      "titleOriginal": "国际美妆TOP2投了这一个护品牌",
+      "summary": "国际美妆TOP2投了这一个护品牌",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
       "analysis": {
-        "impact": "待进一步分析。",
-        "watch": "关注原始来源与后续进展。"
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
       },
-      "category": "financials",
-      "source": "Global Cosmetics News",
+      "category": "brands",
+      "source": "聚美丽",
       "sourceTier": "C",
       "verification": "reported",
       "sourceCount": 1,
-      "publishedAt": "2026-12-27T06:14:00+00:00",
-      "publishedLabel": "媒体原始发布时间",
-      "url": "https://www.globalcosmeticsnews.com/2026-in-review-shiseido-corporate-restructuring-scientific-innovation-and-the-return-to-profit-growth/",
-      "companies": [],
-      "tags": [
-        "Global Cosmetics News",
-        "媒体 RSS"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 8,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 8
-      }
-    },
-    {
-      "id": "68e3c9efde83af",
-      "title": "Luxurious Makeup Packages for the Holiday Season",
-      "titleOriginal": "Luxurious Makeup Packages for the Holiday Season",
-      "summary": "Luxurious Makeup Packages for the Holiday Season",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "WWD",
-      "sourceTier": "B",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-25T05:05:15+00:00",
+      "publishedAt": "2026-12-25T09:36:31+00:00",
       "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQczVfbVpCR1A1d1dsZThJR1pJSGRMeU0xSWZxaUpKdHdIcDNQc2ZQUkcxM3RPdVUzQzlpV05YV1NhVDZqSU5NeXUxdkNvcExsU20yLUtrdWRjeHRXMm1mUFJkVmFJNGM5RzhJbnZuZFhMRnlacVJOYngxb3NTOTI5alZFNDZ1dTh1N0xpSmc3VXhnYkFUVy00SjhVQVhNVC1pUVVjRENrak9seEY4Wi1vbQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1qdzhKYzhnakRfbC1NOTJhSFZMUWxyMGlNLW5NdnE4cHIxelFydlBHZjlTUzN2c3plWXpWbUpvQnkwTDFQVURPSjFzRUJZOEZUUm1pNg?oc=5",
       "companies": [],
       "tags": [
-        "WWD",
+        "聚美丽",
         "自动采集"
       ],
       "baseScore": 60,
@@ -63,102 +31,6 @@
         "magnitude": 6,
         "china": 3,
         "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "7fc33824091996",
-      "title": "国际大牌布局电商赛道 国货美妆凭什么突围胜出？",
-      "titleOriginal": "国际大牌布局电商赛道 国货美妆凭什么突围胜出？",
-      "summary": "国际大牌布局电商赛道 国货美妆凭什么突围胜出？",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "36Kr",
-      "sourceTier": "B",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-24T17:45:00+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5iVDhNVjgwLUQtX2s5cEFpanlHbFBXSjVINU5ZNHdVZHNUSW0tTmRpeVJUczYxNG1peXd2anV0MjFkZkxza0ROY2F5b0gzbGtJZmkw?oc=5",
-      "companies": [],
-      "tags": [
-        "36Kr",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 10,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "37715d16cdf3fe",
-      "title": "调节神经信号就能抗衰？2026全球美妆打响生物学靶点之战",
-      "titleOriginal": "调节神经信号就能抗衰？2026全球美妆打响生物学靶点之战",
-      "summary": "调节神经信号就能抗衰？2026全球美妆打响生物学靶点之战",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "界面新闻",
-      "sourceTier": "B",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-23T11:37:00+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84OTZTNmQweVZreWNwWW14RWhSc21QS05PZThTRDBoUE9IcmlXOE9iN0otaHhmSXpBcnh2VkFTN3IzVjAwZzAwZ0lVVWxWeDQ1OWRZVmJR?oc=5",
-      "companies": [],
-      "tags": [
-        "界面新闻",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "3eb2fb557cb2dd",
-      "title": "Native Combines Trending Fragrances in a New Fusions Collection",
-      "titleOriginal": "Native Combines Trending Fragrances in a New Fusions Collection",
-      "summary": "Native Combines Trending Fragrances in a New Fusions Collection",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "Beauty Packaging",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-21T13:56:00+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUUY1Y25CcXN2WFdjNzBfWFlrc3lITWVBTU80NGxhaGJSZTFFWE1qRks0M296aURJTzA1ZHU0dnA3WXowYnF2SExMVm54Q3Rua0cyZUswSUl2WWhZZEdnTVVDdXhldjZlYVJDc2lPNkJZeEQ2ekNIdm9yMEZyRHB3Nnc3UWg5MldTRjJoYzY0UEJab3FmNFFtczB1d2tTdmhVME5YLWhxNmZkczk3UDE0?oc=5",
-      "companies": [],
-      "tags": [
-        "Beauty Packaging",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 8,
         "actionability": 6
       }
     }
