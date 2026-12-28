@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "generatedAt": "2026-12-28T07:23:44.897181+00:00",
+  "generatedAt": "2026-12-28T13:06:48.756313+00:00",
   "items": [
     {
       "id": "ebfa4cf582a66a",
@@ -67,6 +67,38 @@
       }
     },
     {
+      "id": "25f52a1399440c",
+      "title": "药店“畅销”的护肤品牌又曝不合规",
+      "titleOriginal": "药店“畅销”的护肤品牌又曝不合规",
+      "summary": "药店“畅销”的护肤品牌又曝不合规",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "聚美丽",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-28T02:21:59+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wTzBGaUx0czRhSWNTQWVMSldxTGZIYlhBR0ZsN05NX1NaU25IYzdrTXhyQndqMDRURHJLV20yNnp0RXlIekJVQUpwNFBINVdFVlE4?oc=5",
+      "companies": [],
+      "tags": [
+        "聚美丽",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
       "id": "87c05a44e45734",
       "title": "国际美妆TOP2投了这一个护品牌",
       "titleOriginal": "国际美妆TOP2投了这一个护品牌",
@@ -87,6 +119,38 @@
       "companies": [],
       "tags": [
         "聚美丽",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "f2419e7cb0f201",
+      "title": "Every Air Jordan Sneaker Releasing in January 2027: What to Know",
+      "titleOriginal": "Every Air Jordan Sneaker Releasing in January 2027: What to Know",
+      "summary": "Every Air Jordan Sneaker Releasing in January 2027: What to Know",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "WWD",
+      "sourceTier": "B",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-24T07:40:58+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNzZtT05ZbHNNTEhfOE92aG5YaGc3NFA0SzdqaThHb0xGYnRDU0dtZkdOMEtUSUpFMkNYaUxEZU0zOUVhSENhMzRpeFlKUmRrNjg3RXFMWUVYeG1mSGFoUUE4UGpibEZRYVhQd1hnWEZWRkI5Vnd1YjJjWmRQLUdnRl80ZVpLZ29SdEoyYlBrem94d0RiMFY1VlRNQlJzMW9tcnc?oc=5",
+      "companies": [],
+      "tags": [
+        "WWD",
         "自动采集"
       ],
       "baseScore": 60,
