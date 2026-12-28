@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "generatedAt": "2026-12-28T06:51:36.236426+00:00",
+  "generatedAt": "2026-12-28T07:23:44.897181+00:00",
   "items": [
     {
       "id": "ebfa4cf582a66a",
@@ -24,6 +24,38 @@
       "tags": [
         "Global Cosmetics News",
         "媒体 RSS"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "4da691401190cf",
+      "title": "33+冲刺，12+离场：美妆上市的AB面",
+      "titleOriginal": "33+冲刺，12+离场：美妆上市的AB面",
+      "summary": "33+冲刺，12+离场：美妆上市的AB面",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "品观",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-28T03:22:13+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tbnkxclJvZXpjVk9aQ2w3TWJ3WXFLb1dfOWQ3bWNFeG1RUTVJWWM3djN1NGF0MWFHdS1qcm1DY0tTRTE5UTloQVZQTU15eWwwODZVZVJDUDM?oc=5",
+      "companies": [],
+      "tags": [
+        "品观",
+        "自动采集"
       ],
       "baseScore": 60,
       "signals": {
