@@ -1,7 +1,71 @@
 {
   "date": "2026-12-30",
-  "generatedAt": "2026-12-29T16:32:54.335770+00:00",
+  "generatedAt": "2026-12-29T19:58:43.523567+00:00",
   "items": [
+    {
+      "id": "dcabdc8c2b57fa",
+      "title": "化妆品新国标更趋人性化",
+      "titleOriginal": "化妆品新国标更趋人性化",
+      "summary": "化妆品新国标更趋人性化",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "第一财经",
+      "sourceTier": "B",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-29T13:37:51+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yMjItQUJaZl9FbDJnckN4eXo0c0FoVTBBclk4Z0N4UkRrNWg0QkNPRE1YeGhTMHZKMUIzemFfYW81T3RYOE82aHk1Y2djVFNJbVFaaQ?oc=5",
+      "companies": [],
+      "tags": [
+        "第一财经",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "316659061a90ec",
+      "title": "2027年，影响美妆行业的10大趋势",
+      "titleOriginal": "2027年，影响美妆行业的10大趋势",
+      "summary": "2027年，影响美妆行业的10大趋势",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "品观",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-29T12:20:06+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5uYi04aUI2NlZ6MjJKMlJ1RS1MN2VjRjI2V1lWb2JEeE1JQTdYeDRaTERQMm12akViSm42bUxwczFkZm9VX2MxNU5PYXg?oc=5",
+      "companies": [],
+      "tags": [
+        "品观",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
     {
       "id": "452625d4515224",
       "title": "毛戈平续签肖像权：年费不超1000万",
@@ -29,6 +93,38 @@
       "signals": {
         "impact": 6,
         "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "b7c751631b285f",
+      "title": "Beauty Blitz Parent, GBI Holdings, Raises $15 Million as Live-Selling Business Soars on WhatNot",
+      "titleOriginal": "Beauty Blitz Parent, GBI Holdings, Raises $15 Million as Live-Selling Business Soars on WhatNot",
+      "summary": "Beauty Blitz Parent, GBI Holdings, Raises $15 Million as Live-Selling Business Soars on WhatNot",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "WWD",
+      "sourceTier": "B",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-29T05:02:44+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTm9fQXcxdVVGMnk3anZaM19xc3Bhc0tzTEZiM3ExOHR2aXFqWWtwOVVUQmRsa3d1OGNEQTVHTXhyZ0d0VTV5NnJWeUtpYXVqSEF3MUpEODlsRlZscy1OLXQzck4zT01yUUNmVWVHS1hyVF9uX3NCX3hvSDJabk5GNzNEWnFucTdDR3h4T2tKeVk5eUxLckF3N2d2MjlYZC00b2h5RjA3WlpyRjBWcFJyX3hNMTAyN3lvUHc?oc=5",
+      "companies": [],
+      "tags": [
+        "WWD",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 9,
         "china": 3,
         "novelty": 6,
         "actionability": 6
