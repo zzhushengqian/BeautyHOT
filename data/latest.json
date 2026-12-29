@@ -1,7 +1,39 @@
 {
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T07:39:55.614177+00:00",
+  "generatedAt": "2026-12-29T12:32:50.451678+00:00",
   "items": [
+    {
+      "id": "117569651afa54",
+      "title": "继赵露思、孙俪后，权志龙也盯上了美妆生意",
+      "titleOriginal": "继赵露思、孙俪后，权志龙也盯上了美妆生意",
+      "summary": "继赵露思、孙俪后，权志龙也盯上了美妆生意",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "聚美丽",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-29T03:01:25+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5UX3dQYmJUajZNMVFLWmZKeVRwSHh0S2dHbEVmU1pmX3ZyTGR0RHNRWURlYVR6ZWVuR1RxektDSzlhaHRWZ0o2WWVTWl9PRkNla2c4?oc=5",
+      "companies": [],
+      "tags": [
+        "聚美丽",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
     {
       "id": "3a5bbaeec0419a",
       "title": "化妆品标签新国标今天发布，将于2029年实施",
@@ -191,6 +223,38 @@
         "magnitude": 6,
         "china": 3,
         "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "d3a6f5310cf2a8",
+      "title": "AI in Beauty Advertising: New Disclosure Laws and Legal Risks",
+      "titleOriginal": "AI in Beauty Advertising: New Disclosure Laws and Legal Risks",
+      "summary": "AI in Beauty Advertising: New Disclosure Laws and Legal Risks",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "BeautyMatter",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-17T08:00:00+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSVpaZDVXeW9FaUlPRmdBZTdpU05LTlZ5U3o1ek1iZnJtdEh4UTNPM3Y5TE5RbUc1djJXWlBWRlFwSjVlbi1Cb3pzWFZYSTNiZ1hRdGhhMDFadG1pNmNlT3IwRVhRelAwOGJMTGRqU2lINlozUjRQdUF2VlZxUnpFR3NR?oc=5",
+      "companies": [],
+      "tags": [
+        "BeautyMatter",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 8,
         "actionability": 6
       }
     }
