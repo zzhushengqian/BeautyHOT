@@ -1,7 +1,103 @@
 {
   "date": "2026-12-30",
-  "generatedAt": "2026-12-30T07:16:41.460757+00:00",
+  "generatedAt": "2026-12-30T11:52:56.311612+00:00",
   "items": [
+    {
+      "id": "e79f0654e1e726",
+      "title": "2026 in Review | Coty: Corporate Restructuring, Prestige Fragrance and AI-Driven Transformation",
+      "titleOriginal": "2026 in Review | Coty: Corporate Restructuring, Prestige Fragrance and AI-Driven Transformation",
+      "summary": "2026 in Review | Coty: Corporate Restructuring, Prestige Fragrance and AI-Driven Transformation",
+      "why": "该消息来自公开行业媒体，请查看原始来源了解详情。",
+      "analysis": {
+        "impact": "待进一步分析。",
+        "watch": "关注原始来源与后续进展。"
+      },
+      "category": "brands",
+      "source": "Global Cosmetics News",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-30T06:00:00+00:00",
+      "publishedLabel": "媒体原始发布时间",
+      "url": "https://www.globalcosmeticsnews.com/2026-in-review-coty-corporate-restructuring-prestige-fragrance-and-ai-driven-transformation/",
+      "companies": [],
+      "tags": [
+        "Global Cosmetics News",
+        "媒体 RSS"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "88dcb13a8af454",
+      "title": "美妆“最赚钱”渠道，竟是拼多多？",
+      "titleOriginal": "美妆“最赚钱”渠道，竟是拼多多？",
+      "summary": "美妆“最赚钱”渠道，竟是拼多多？",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "channels",
+      "source": "聚美丽",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-30T05:26:25+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Nd0ROOVJsQUxvYUxjS0hOVjBsS1NLa0ozRnJQWXo0VXdqT1hmVUpkWEx1Yzk4Q2ltN0Q5bE9NSmg1RGlvX3huU3NBckhCcElTTlJN?oc=5",
+      "companies": [],
+      "tags": [
+        "聚美丽",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 8
+      }
+    },
+    {
+      "id": "46b6940aee2a13",
+      "title": "刚刚！这家美妆直播电商公司获投",
+      "titleOriginal": "刚刚！这家美妆直播电商公司获投",
+      "summary": "刚刚！这家美妆直播电商公司获投",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "聚美丽",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-30T04:02:24+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1BZlIzMi1UOUx2NDZwdE1Zb2s0ZmVBRzBNRlBGbmZ3akl0dXlqRWRRLV94X2NnM0p3Z1VrcVZPalRuX2lpb0QxcFlTMFNNZFY2dDRJ?oc=5",
+      "companies": [],
+      "tags": [
+        "聚美丽",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
     {
       "id": "dcabdc8c2b57fa",
       "title": "化妆品新国标更趋人性化",
@@ -49,9 +145,9 @@
       "sourceTier": "C",
       "verification": "reported",
       "sourceCount": 1,
-      "publishedAt": "2026-12-29T09:27:28+00:00",
+      "publishedAt": "2026-12-29T12:20:06+00:00",
       "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oaVJGU1oxbkJGVC1odVZ0Qk1yTXJDMHZlajF2NDZSUUswMGwtb0ZZQW9jclRxcnNMUXVCdm5xbEJZTmt6YnhNUmZ4cjl2WHVJdl9LRnE1cVE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5uYi04aUI2NlZ6MjJKMlJ1RS1MN2VjRjI2V1lWb2JEeE1JQTdYeDRaTERQMm12akViSm42bUxwczFkZm9VX2MxNU5PYXg?oc=5",
       "companies": [],
       "tags": [
         "品观",
@@ -67,26 +163,26 @@
       }
     },
     {
-      "id": "92b7432b190506",
-      "title": "国家药监局：佐润颜莹润水光隔离霜等48批次化妆品不符合规定",
-      "titleOriginal": "国家药监局：佐润颜莹润水光隔离霜等48批次化妆品不符合规定",
-      "summary": "国家药监局：佐润颜莹润水光隔离霜等48批次化妆品不符合规定",
+      "id": "452625d4515224",
+      "title": "毛戈平续签肖像权：年费不超1000万",
+      "titleOriginal": "毛戈平续签肖像权：年费不超1000万",
+      "summary": "毛戈平续签肖像权：年费不超1000万",
       "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
       "analysis": {
         "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
         "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
       },
       "category": "brands",
-      "source": "界面新闻",
-      "sourceTier": "B",
+      "source": "品观",
+      "sourceTier": "C",
       "verification": "reported",
       "sourceCount": 1,
-      "publishedAt": "2026-12-29T09:00:43+00:00",
+      "publishedAt": "2026-12-29T07:27:28+00:00",
       "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MYVRranNXWEpBamU3b3ZRbXU3c21neUdrTHZCbkZUejFZOTFGOFZBWXJiRDFaeUdKT0l6c2xrdS13TThBaFJMbUVVZFd5YUdQelhsa3p5cFY?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85c0JnZUlDTzVud1R6M0h5UHhzZ0VWZDFYVE5ucEtIY1Q4S1Fpd2VPVmpIc1hBSmhSejN1SUZsRW4wSkZMOHI1VTNTaFVtLW51VENvYllxOEU?oc=5",
       "companies": [],
       "tags": [
-        "界面新闻",
+        "品观",
         "自动采集"
       ],
       "baseScore": 60,
@@ -159,6 +255,38 @@
         "magnitude": 6,
         "china": 3,
         "novelty": 8,
+        "actionability": 6
+      }
+    },
+    {
+      "id": "4fbeb7e6227290",
+      "title": "In 2026, Walmart became a destination for beauty shoppers",
+      "titleOriginal": "In 2026, Walmart became a destination for beauty shoppers",
+      "summary": "In 2026, Walmart became a destination for beauty shoppers",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "Glossy",
+      "sourceTier": "B",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-28T12:34:14+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSWtvck4wVHZHdmJVcDd5V19vY3dfTlJzZmV6SENtOUdsdnNrTDBzd3ZQWFA0alJwdzdvSjN4YjZUNkNRUkJOUVRRZ0xub1Ztcl94RVlaMTFJNU9tQzJUR3hOemVpMUlWd2RwQ216QndsU1ZmemgzRnoxcnE2OTJLNkhGUjhEZ2hva2JNaWQxMA?oc=5",
+      "companies": [],
+      "tags": [
+        "Glossy",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
         "actionability": 6
       }
     }
