@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "generatedAt": "2026-12-29T19:58:43.523567+00:00",
+  "generatedAt": "2026-12-30T03:47:44.048435+00:00",
   "items": [
     {
       "id": "dcabdc8c2b57fa",
@@ -131,26 +131,26 @@
       }
     },
     {
-      "id": "b164ecfc3e31f9",
-      "title": "国家药监局：佐润颜莹润水光隔离霜等48批次化妆品不符合规定",
-      "titleOriginal": "国家药监局：佐润颜莹润水光隔离霜等48批次化妆品不符合规定",
-      "summary": "国家药监局：佐润颜莹润水光隔离霜等48批次化妆品不符合规定",
+      "id": "4f1ca91d37f6f7",
+      "title": "5 New Milky Beauty Launches: Haus Labs, E.l.f. and More",
+      "titleOriginal": "5 New Milky Beauty Launches: Haus Labs, E.l.f. and More",
+      "summary": "5 New Milky Beauty Launches: Haus Labs, E.l.f. and More",
       "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
       "analysis": {
         "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
         "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
       },
-      "category": "brands",
-      "source": "36Kr",
+      "category": "products",
+      "source": "WWD",
       "sourceTier": "B",
       "verification": "reported",
       "sourceCount": 1,
-      "publishedAt": "2026-12-28T16:51:00+00:00",
+      "publishedAt": "2026-12-29T05:01:06+00:00",
       "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5reXpGSVNjSmJPNnJLZEJjZHVyQUJrZThfZGRMbUUzamtNZnI3OTM1OVdmcHBKTW5RcTVjT1lxeERMMnRMTFYyZmRoajBNTi1jcWZvRmtDX3YweFU?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ0tBVWJiRHZTUUZhS2w1eElCYXF5M040RnNKbFUxZXIwZllrekdTYndNOEdjdVd2SW42TmFmcEtTX1NmRmhxTVpaR2RpdXBvU1ZmMjVLQzN2QzlJZmNuejYzdmxJeDJBa0MwaTlzQlpESm9sWFRvX2FkcU1XYlFVRWFEbGpRQWVxbGs1RXh0UjA1MzZtamRtNHF0cjN5bWs?oc=5",
       "companies": [],
       "tags": [
-        "36Kr",
+        "WWD",
         "自动采集"
       ],
       "baseScore": 60,
@@ -158,7 +158,7 @@
         "impact": 6,
         "magnitude": 6,
         "china": 3,
-        "novelty": 6,
+        "novelty": 8,
         "actionability": 6
       }
     }
