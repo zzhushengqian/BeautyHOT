@@ -1,39 +1,7 @@
 {
   "date": "2026-12-30",
-  "generatedAt": "2026-12-30T06:43:20.777770+00:00",
+  "generatedAt": "2026-12-30T07:16:41.460757+00:00",
   "items": [
-    {
-      "id": "e79f0654e1e726",
-      "title": "2026 in Review | Coty: Corporate Restructuring, Prestige Fragrance and AI-Driven Transformation",
-      "titleOriginal": "2026 in Review | Coty: Corporate Restructuring, Prestige Fragrance and AI-Driven Transformation",
-      "summary": "2026 in Review | Coty: Corporate Restructuring, Prestige Fragrance and AI-Driven Transformation",
-      "why": "该消息来自公开行业媒体，请查看原始来源了解详情。",
-      "analysis": {
-        "impact": "待进一步分析。",
-        "watch": "关注原始来源与后续进展。"
-      },
-      "category": "brands",
-      "source": "Global Cosmetics News",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-30T06:00:00+00:00",
-      "publishedLabel": "媒体原始发布时间",
-      "url": "https://www.globalcosmeticsnews.com/2026-in-review-coty-corporate-restructuring-prestige-fragrance-and-ai-driven-transformation/",
-      "companies": [],
-      "tags": [
-        "Global Cosmetics News",
-        "媒体 RSS"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
     {
       "id": "dcabdc8c2b57fa",
       "title": "化妆品新国标更趋人性化",
@@ -67,6 +35,38 @@
       }
     },
     {
+      "id": "316659061a90ec",
+      "title": "2027年，影响美妆行业的10大趋势",
+      "titleOriginal": "2027年，影响美妆行业的10大趋势",
+      "summary": "2027年，影响美妆行业的10大趋势",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "品观",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-29T09:27:28+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oaVJGU1oxbkJGVC1odVZ0Qk1yTXJDMHZlajF2NDZSUUswMGwtb0ZZQW9jclRxcnNMUXVCdm5xbEJZTmt6YnhNUmZ4cjl2WHVJdl9LRnE1cVE?oc=5",
+      "companies": [],
+      "tags": [
+        "品观",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
+    {
       "id": "92b7432b190506",
       "title": "国家药监局：佐润颜莹润水光隔离霜等48批次化妆品不符合规定",
       "titleOriginal": "国家药监局：佐润颜莹润水光隔离霜等48批次化妆品不符合规定",
@@ -87,38 +87,6 @@
       "companies": [],
       "tags": [
         "界面新闻",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "452625d4515224",
-      "title": "毛戈平续签肖像权：年费不超1000万",
-      "titleOriginal": "毛戈平续签肖像权：年费不超1000万",
-      "summary": "毛戈平续签肖像权：年费不超1000万",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "品观",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-29T07:27:28+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85c0JnZUlDTzVud1R6M0h5UHhzZ0VWZDFYVE5ucEtIY1Q4S1Fpd2VPVmpIc1hBSmhSejN1SUZsRW4wSkZMOHI1VTNTaFVtLW51VENvYllxOEU?oc=5",
-      "companies": [],
-      "tags": [
-        "品观",
         "自动采集"
       ],
       "baseScore": 60,
