@@ -1,7 +1,39 @@
 {
   "date": "2026-12-31",
-  "generatedAt": "2026-12-31T03:55:05.602028+00:00",
+  "generatedAt": "2026-12-31T06:41:24.808621+00:00",
   "items": [
+    {
+      "id": "c6c4b5d3a9fd50",
+      "title": "2026 in Review | Nykaa: Premiumisation, Strategic Acquisitions and the Transformation of India’s Cosmetics Retail Market",
+      "titleOriginal": "2026 in Review | Nykaa: Premiumisation, Strategic Acquisitions and the Transformation of India’s Cosmetics Retail Market",
+      "summary": "2026 in Review | Nykaa: Premiumisation, Strategic Acquisitions and the Transformation of India’s Cosmetics Retail Market",
+      "why": "该消息来自公开行业媒体，请查看原始来源了解详情。",
+      "analysis": {
+        "impact": "待进一步分析。",
+        "watch": "关注原始来源与后续进展。"
+      },
+      "category": "deals",
+      "source": "Global Cosmetics News",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-31T06:00:00+00:00",
+      "publishedLabel": "媒体原始发布时间",
+      "url": "https://www.globalcosmeticsnews.com/2026-in-review-nykaa-premiumisation-strategic-acquisitions-and-the-transformation-of-indias-cosmetics-retail-market/",
+      "companies": [],
+      "tags": [
+        "Global Cosmetics News",
+        "媒体 RSS"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 8,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 8,
+        "actionability": 8
+      }
+    },
     {
       "id": "fdb83061ba2d75",
       "title": "James Harden's Adidas Sneaker Gets a Pan-African Makeup Through a Paris Creative Studio Collab",
