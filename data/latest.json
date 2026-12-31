@@ -1,7 +1,39 @@
 {
   "date": "2026-12-31",
-  "generatedAt": "2026-12-30T19:33:26.594184+00:00",
+  "generatedAt": "2026-12-31T03:55:05.602028+00:00",
   "items": [
+    {
+      "id": "fdb83061ba2d75",
+      "title": "James Harden's Adidas Sneaker Gets a Pan-African Makeup Through a Paris Creative Studio Collab",
+      "titleOriginal": "James Harden's Adidas Sneaker Gets a Pan-African Makeup Through a Paris Creative Studio Collab",
+      "summary": "James Harden's Adidas Sneaker Gets a Pan-African Makeup Through a Paris Creative Studio Collab",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "WWD",
+      "sourceTier": "B",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-29T20:44:01+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNDF3OU9aRkFPUGY2QnpwbjZuU01Zd0NUbW90RGk3MVZyMF9jLUN4eUM2RUk0ZUo2aDhDOEtTSHFtMktyUk91Vnl0X1FhZG9JQXB1ZFNaUGlnUkc5RHBvSjRTV1l1MGxjVnQxZXkyMjlUb05jV1R1VE9CcEI4UDFhN2xpUUI1bnN2RWZUVUhKcHhYY0lqOVFIUjk3R1lYMkN4dEpoZVlB?oc=5",
+      "companies": [],
+      "tags": [
+        "WWD",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 6,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
     {
       "id": "c6c688b6228d01",
       "title": "美妆行业这一年：品牌的钱都花哪儿了？",
@@ -35,26 +67,26 @@
       }
     },
     {
-      "id": "92b7432b190506",
-      "title": "国家药监局：佐润颜莹润水光隔离霜等48批次化妆品不符合规定",
-      "titleOriginal": "国家药监局：佐润颜莹润水光隔离霜等48批次化妆品不符合规定",
-      "summary": "国家药监局：佐润颜莹润水光隔离霜等48批次化妆品不符合规定",
+      "id": "b959d660c0ea95",
+      "title": "要做“全国第一OEM”的化妆品工厂成“老赖”？",
+      "titleOriginal": "要做“全国第一OEM”的化妆品工厂成“老赖”？",
+      "summary": "要做“全国第一OEM”的化妆品工厂成“老赖”？",
       "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
       "analysis": {
         "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
         "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
       },
-      "category": "brands",
-      "source": "界面新闻",
-      "sourceTier": "B",
+      "category": "supply-chain",
+      "source": "聚美丽",
+      "sourceTier": "C",
       "verification": "reported",
       "sourceCount": 1,
-      "publishedAt": "2026-12-29T09:00:43+00:00",
+      "publishedAt": "2026-12-18T12:46:21+00:00",
       "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MYVRranNXWEpBamU3b3ZRbXU3c21neUdrTHZCbkZUejFZOTFGOFZBWXJiRDFaeUdKT0l6c2xrdS13TThBaFJMbUVVZFd5YUdQelhsa3p5cFY?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Bek5VbmpNaFVaQ09LN2FvLU5MYXVQcG5lci0wMUZBc1ZtWjVCWmRQeTFZY293N1RMN0xMZktqazJJaW1RMXo4OGRlSXpzQ0FuU1E?oc=5",
       "companies": [],
       "tags": [
-        "界面新闻",
+        "聚美丽",
         "自动采集"
       ],
       "baseScore": 60,
@@ -63,7 +95,7 @@
         "magnitude": 6,
         "china": 3,
         "novelty": 6,
-        "actionability": 6
+        "actionability": 8
       }
     }
   ]
