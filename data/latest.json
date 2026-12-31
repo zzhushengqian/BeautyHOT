@@ -1,7 +1,39 @@
 {
   "date": "2027-01-01",
-  "generatedAt": "2026-12-31T16:25:44.515737+00:00",
+  "generatedAt": "2026-12-31T19:52:17.821266+00:00",
   "items": [
+    {
+      "id": "3e264471bde496",
+      "title": "无一幸免！化妆品行业市值全年蒸发近1000亿",
+      "titleOriginal": "无一幸免！化妆品行业市值全年蒸发近1000亿",
+      "summary": "无一幸免！化妆品行业市值全年蒸发近1000亿",
+      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
+      "analysis": {
+        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
+        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
+      },
+      "category": "brands",
+      "source": "聚美丽",
+      "sourceTier": "C",
+      "verification": "reported",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-31T12:34:24+00:00",
+      "publishedLabel": "最近 14 天",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qcm5oVGxyZ3dhMmZWb2tvTzFnYU41N3FUSkhxZUlIZmVwX01FZUhzSlBjSU5MR1F6SzVYR1Y5dDVJU3pCYVdJelg5VnNTR3R5NnZV?oc=5",
+      "companies": [],
+      "tags": [
+        "聚美丽",
+        "自动采集"
+      ],
+      "baseScore": 60,
+      "signals": {
+        "impact": 6,
+        "magnitude": 9,
+        "china": 3,
+        "novelty": 6,
+        "actionability": 6
+      }
+    },
     {
       "id": "c6c4b5d3a9fd50",
       "title": "2026 in Review | Nykaa: Premiumisation, Strategic Acquisitions and the Transformation of India’s Cosmetics Retail Market",
