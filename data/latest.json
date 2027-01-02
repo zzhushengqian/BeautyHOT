@@ -1,76 +1,12 @@
 {
-  "date": "2027-01-01",
-  "generatedAt": "2027-01-01T12:49:32.688438+00:00",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T03:43:47.398644+00:00",
   "items": [
     {
-      "id": "b0decf9a2d71af",
-      "title": "Predictions for 2027: The Trends, Technologies and Commercial Opportunities Shaping the Global Cosmetics Industry",
-      "titleOriginal": "Predictions for 2027: The Trends, Technologies and Commercial Opportunities Shaping the Global Cosmetics Industry",
-      "summary": "Predictions for 2027: The Trends, Technologies and Commercial Opportunities Shaping the Global Cosmetics Industry",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "Global Cosmetics News",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2027-01-01T06:02:39+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUGpreFpMYUVlbjBmSzEteF82cmJ1ZTFXMnhzbHNsRkFHa01BX09YSlVVWXFBdE93dGRGNDNud093bGpxdlQweG5neEhkN2lhWGhWLWUzejlmdWZSdk9yTkE5ZlIxYjhpcVJSNWhwSUt0UnE2YzZydWpFT2VZUmxiSHdxeGZJZ0NGb3BnQVJIWGcxLVlEc0Z4UjNEUnU4TUhaNEhKeDM0QUwwRGhzeWVudVhVdm42d3hEQ2dQZmNhS3ZpalBfUVNBeWcwT2I3OFA3blQ4SUdvNTRvbXhYS3B4eEZR?oc=5",
-      "companies": [],
-      "tags": [
-        "Global Cosmetics News",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "3e264471bde496",
-      "title": "无一幸免！化妆品行业市值全年蒸发近1000亿",
-      "titleOriginal": "无一幸免！化妆品行业市值全年蒸发近1000亿",
-      "summary": "无一幸免！化妆品行业市值全年蒸发近1000亿",
-      "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
-      "analysis": {
-        "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
-        "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
-      },
-      "category": "brands",
-      "source": "聚美丽",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-31T12:34:24+00:00",
-      "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qcm5oVGxyZ3dhMmZWb2tvTzFnYU41N3FUSkhxZUlIZmVwX01FZUhzSlBjSU5MR1F6SzVYR1Y5dDVJU3pCYVdJelg5VnNTR3R5NnZV?oc=5",
-      "companies": [],
-      "tags": [
-        "聚美丽",
-        "自动采集"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 6,
-        "magnitude": 9,
-        "china": 3,
-        "novelty": 6,
-        "actionability": 6
-      }
-    },
-    {
-      "id": "ee57a6c416fa26",
-      "title": "’90s Golden Globes Beauty: Best Hair and Makeup Looks",
-      "titleOriginal": "’90s Golden Globes Beauty: Best Hair and Makeup Looks",
-      "summary": "’90s Golden Globes Beauty: Best Hair and Makeup Looks",
+      "id": "cd695eb9e460da",
+      "title": "GloRilla’s Plan to Make GloVerse the ‘DoorDash’ of Beauty Service Bookings",
+      "titleOriginal": "GloRilla’s Plan to Make GloVerse the ‘DoorDash’ of Beauty Service Bookings",
+      "summary": "GloRilla’s Plan to Make GloVerse the ‘DoorDash’ of Beauty Service Bookings",
       "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
       "analysis": {
         "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
@@ -81,9 +17,9 @@
       "sourceTier": "B",
       "verification": "reported",
       "sourceCount": 1,
-      "publishedAt": "2026-12-31T06:00:10+00:00",
+      "publishedAt": "2027-01-01T05:02:15+00:00",
       "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZFM2QUpESXIzbFNqbm0wMjIyTGFQd3I3MmlyRVJlbUFZdGtFV0VfOHV4Y1ZEel91U21xeFM3c0hMZXhTSmx5TjlRa19WcmYtYi1UWG1RaVFwOXR3UTNNWjBvZW94NVpkTmpWWktabVpLU1lEQ0hFWkJQaTBKbXE3YUVPUkFheUduUWItMzdubWlBbkc3Z1ZOU1oxcmNObFhNdGJzZWN0MHFFdlJLNDR4VnVB?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQm9JdzVacEtwcmgzb1QyeWN2Y2NGXzRuQWktUXVUWFBrUlgwemNBOXJQOG1WdmEwSkxwc1dJSGkwRU5nWjRxMTRyc0VYVjNBeWN5Q1I3bHNld3JFQ0JXY1dldUFUSEhZNEdkakJrdHRxbUpKUmZYOVJzV0VqbHdlNlFXUUNPTkpyVW5YZGV0MjJuNEFicGd6R0pELVN3dTBLeDNDOVd1YTZEQVpEb3hQZQ?oc=5",
       "companies": [],
       "tags": [
         "WWD",
@@ -99,55 +35,23 @@
       }
     },
     {
-      "id": "c6c4b5d3a9fd50",
-      "title": "2026 in Review | Nykaa: Premiumisation, Strategic Acquisitions and the Transformation of India’s Cosmetics Retail Market",
-      "titleOriginal": "2026 in Review | Nykaa: Premiumisation, Strategic Acquisitions and the Transformation of India’s Cosmetics Retail Market",
-      "summary": "2026 in Review | Nykaa: Premiumisation, Strategic Acquisitions and the Transformation of India’s Cosmetics Retail Market",
-      "why": "该消息来自公开行业媒体，请查看原始来源了解详情。",
-      "analysis": {
-        "impact": "待进一步分析。",
-        "watch": "关注原始来源与后续进展。"
-      },
-      "category": "deals",
-      "source": "Global Cosmetics News",
-      "sourceTier": "C",
-      "verification": "reported",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-31T06:00:00+00:00",
-      "publishedLabel": "媒体原始发布时间",
-      "url": "https://www.globalcosmeticsnews.com/2026-in-review-nykaa-premiumisation-strategic-acquisitions-and-the-transformation-of-indias-cosmetics-retail-market/",
-      "companies": [],
-      "tags": [
-        "Global Cosmetics News",
-        "媒体 RSS"
-      ],
-      "baseScore": 60,
-      "signals": {
-        "impact": 8,
-        "magnitude": 6,
-        "china": 3,
-        "novelty": 8,
-        "actionability": 8
-      }
-    },
-    {
-      "id": "b0bc55a0b9b23b",
-      "title": "Step Into Perfumer Henry Jacques’ New Store in Milan",
-      "titleOriginal": "Step Into Perfumer Henry Jacques’ New Store in Milan",
-      "summary": "Step Into Perfumer Henry Jacques’ New Store in Milan",
+      "id": "f7c059aa839d35",
+      "title": "Y2K Golden Globes Beauty Looks Worth Revisiting: Frosted Eye Shadow, Glossy Lips and More",
+      "titleOriginal": "Y2K Golden Globes Beauty Looks Worth Revisiting: Frosted Eye Shadow, Glossy Lips and More",
+      "summary": "Y2K Golden Globes Beauty Looks Worth Revisiting: Frosted Eye Shadow, Glossy Lips and More",
       "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
       "analysis": {
         "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
         "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
       },
-      "category": "channels",
+      "category": "brands",
       "source": "WWD",
       "sourceTier": "B",
       "verification": "reported",
       "sourceCount": 1,
-      "publishedAt": "2026-12-30T05:02:22+00:00",
+      "publishedAt": "2026-12-30T06:01:15+00:00",
       "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbFN4SDBYYTRGVFZzMlRWTXY3Ulg1YXJEQ20xeWtWY0t0bEt5UFZ6U1VrNEJ5bEM0OC1pQjYyZkVIalFnTVhNa2hvQjl5NlFtdzVxX0xNcnh0c1dfUTRDcDBtM1loUUphdktzWFZLV193SlZqQzRSd0dPcHZaa3Utb1gyMm5BVmF4MDJjT19ZSllXNmZzcWl6SVFTdl9DQjFFQlZxMG1rUEpoX2d5VlFEY2FRWFZubW1m?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVlBQeS1LdjlEazVWWFQwZUk5ZnBrWmRYZDFCUWNGT0hXWTc3dEJOOGJZa2pRR0o3VmhuQVlWRm1zUFRtUlJOdkdQTGR4TU5PMm00VXlFRk4wbVlvcks0QlVxQ1d5MG9uOUVEOV9VZTUyZ1BKY2VtTi1fUG9QR21ZSVQyeWRjNEtxMmtnd19ib24yRkJJQ1lDZmJVYw?oc=5",
       "companies": [],
       "tags": [
         "WWD",
@@ -158,31 +62,31 @@
         "impact": 6,
         "magnitude": 6,
         "china": 3,
-        "novelty": 8,
-        "actionability": 8
+        "novelty": 6,
+        "actionability": 6
       }
     },
     {
-      "id": "aec535daec751f",
-      "title": "四年增长12倍的新锐美妆获投了",
-      "titleOriginal": "四年增长12倍的新锐美妆获投了",
-      "summary": "四年增长12倍的新锐美妆获投了",
+      "id": "b4e3eb2290aa1e",
+      "title": "Drake's Better World Fragrance House Teams With Candlelight Concerts",
+      "titleOriginal": "Drake's Better World Fragrance House Teams With Candlelight Concerts",
+      "summary": "Drake's Better World Fragrance House Teams With Candlelight Concerts",
       "why": "该事件进入今日公开信源候选池，后续将结合行业影响、信源等级和中国相关性生成编辑分析。",
       "analysis": {
         "impact": "待 AI 生成：判断它影响品牌、渠道、资本、人事或监管的哪一环。",
         "watch": "待 AI 生成：观察是否有官方确认、财务数据、渠道反馈或后续交易节点。"
       },
       "category": "brands",
-      "source": "聚美丽",
-      "sourceTier": "C",
+      "source": "WWD",
+      "sourceTier": "B",
       "verification": "reported",
       "sourceCount": 1,
-      "publishedAt": "2026-12-23T08:00:00+00:00",
+      "publishedAt": "2026-12-29T05:00:13+00:00",
       "publishedLabel": "最近 14 天",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55RmpUM0YxREJnVmlRc293aUcwc1ZYRUJkUzVTbzF2WmtLM3NHRnJyank2d3kxei1fM29UZkhNYnFZcVBOU3g1QlBZeTZ6UFpUSTB0eg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdFBpWXJXVjZLMkNVd1lTeWFyeWlCZE9QeFhBRF90MlVzaEJJSXhwSHM1Wi15dWNIdUptQS1yT2U2R0s3SjV6MXJDTnFlV0FhTDVISTBPTkJfMFJqYVRrby1mMjEybVBrb0xrckhhdlNrX0FHSWE3NGw2QjdYTWY1M3Jna2xMcV84OXN3dHBFUTBVbGk0a09iSm1EMWF3TS1z?oc=5",
       "companies": [],
       "tags": [
-        "聚美丽",
+        "WWD",
         "自动采集"
       ],
       "baseScore": 60,
